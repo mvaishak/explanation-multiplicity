@@ -1,0 +1,11 @@
+{
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "python": "3.13.7",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "xlrd": "2.0.2",
+  "toy_seconds": 0.007288416964001954,
+  "synthetic_seconds": 5.435673624975607,
+  "real_seconds": 5.629254625004251,
+  "figures_seconds": 0.8573784159962088
+}

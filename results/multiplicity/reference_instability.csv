@@ -1,0 +1,541 @@
+seed_a,seed_b,gamma,noise,model,source,mask_b,disagreement
+29101,29101,0,0,Linear,noise_mask,2,0.0
+29101,29101,0,0,Linear + product,noise_mask,2,0.0
+29101,29101,0,0,Depth-2 tree,noise_mask,2,0.0
+29101,29101,0,0.05,Linear,noise_mask,2,0.045875
+29101,29101,0,0.05,Linear + product,noise_mask,2,0.11875
+29101,29101,0,0.05,Depth-2 tree,noise_mask,2,0.0895
+29101,29101,0,0.15,Linear,noise_mask,2,0.0
+29101,29101,0,0.15,Linear + product,noise_mask,2,0.150625
+29101,29101,0,0.15,Depth-2 tree,noise_mask,2,0.19225
+29101,29101,0,0.3,Linear,noise_mask,2,0.061625
+29101,29101,0,0.3,Linear + product,noise_mask,2,0.10825
+29101,29101,0,0.3,Depth-2 tree,noise_mask,2,0.20975
+29101,29101,1,0,Linear,noise_mask,2,0.0
+29101,29101,1,0,Linear + product,noise_mask,2,0.0
+29101,29101,1,0,Depth-2 tree,noise_mask,2,0.0
+29101,29101,1,0.05,Linear,noise_mask,2,0.045875
+29101,29101,1,0.05,Linear + product,noise_mask,2,0.066625
+29101,29101,1,0.05,Depth-2 tree,noise_mask,2,0.15425
+29101,29101,1,0.15,Linear,noise_mask,2,0.0
+29101,29101,1,0.15,Linear + product,noise_mask,2,0.0
+29101,29101,1,0.15,Depth-2 tree,noise_mask,2,0.19225
+29101,29101,1,0.3,Linear,noise_mask,2,0.126125
+29101,29101,1,0.3,Linear + product,noise_mask,2,0.10775
+29101,29101,1,0.3,Depth-2 tree,noise_mask,2,0.06425
+29101,29101,2,0,Linear,noise_mask,2,0.0
+29101,29101,2,0,Linear + product,noise_mask,2,0.0
+29101,29101,2,0,Depth-2 tree,noise_mask,2,0.0
+29101,29101,2,0.05,Linear,noise_mask,2,0.1105
+29101,29101,2,0.05,Linear + product,noise_mask,2,0.0
+29101,29101,2,0.05,Depth-2 tree,noise_mask,2,0.165375
+29101,29101,2,0.15,Linear,noise_mask,2,0.03375
+29101,29101,2,0.15,Linear + product,noise_mask,2,0.0
+29101,29101,2,0.15,Depth-2 tree,noise_mask,2,0.086875
+29101,29101,2,0.3,Linear,noise_mask,2,0.03375
+29101,29101,2,0.3,Linear + product,noise_mask,2,0.085875
+29101,29101,2,0.3,Depth-2 tree,noise_mask,2,0.151125
+29102,29102,0,0,Linear,noise_mask,2,0.0
+29102,29102,0,0,Linear + product,noise_mask,2,0.0
+29102,29102,0,0,Depth-2 tree,noise_mask,2,0.0
+29102,29102,0,0.05,Linear,noise_mask,2,0.0
+29102,29102,0,0.05,Linear + product,noise_mask,2,0.058375
+29102,29102,0,0.05,Depth-2 tree,noise_mask,2,0.0
+29102,29102,0,0.15,Linear,noise_mask,2,0.0
+29102,29102,0,0.15,Linear + product,noise_mask,2,0.0
+29102,29102,0,0.15,Depth-2 tree,noise_mask,2,0.194375
+29102,29102,0,0.3,Linear,noise_mask,2,0.090875
+29102,29102,0,0.3,Linear + product,noise_mask,2,0.12925
+29102,29102,0,0.3,Depth-2 tree,noise_mask,2,0.24225
+29102,29102,1,0,Linear,noise_mask,2,0.0
+29102,29102,1,0,Linear + product,noise_mask,2,0.0
+29102,29102,1,0,Depth-2 tree,noise_mask,2,0.0
+29102,29102,1,0.05,Linear,noise_mask,2,0.0
+29102,29102,1,0.05,Linear + product,noise_mask,2,0.129375
+29102,29102,1,0.05,Depth-2 tree,noise_mask,2,0.188375
+29102,29102,1,0.15,Linear,noise_mask,2,0.0
+29102,29102,1,0.15,Linear + product,noise_mask,2,0.10575
+29102,29102,1,0.15,Depth-2 tree,noise_mask,2,0.1705
+29102,29102,1,0.3,Linear,noise_mask,2,0.287625
+29102,29102,1,0.3,Linear + product,noise_mask,2,0.231375
+29102,29102,1,0.3,Depth-2 tree,noise_mask,2,0.277875
+29102,29102,2,0,Linear,noise_mask,2,0.0
+29102,29102,2,0,Linear + product,noise_mask,2,0.0
+29102,29102,2,0,Depth-2 tree,noise_mask,2,0.0
+29102,29102,2,0.05,Linear,noise_mask,2,0.064875
+29102,29102,2,0.05,Linear + product,noise_mask,2,0.0
+29102,29102,2,0.05,Depth-2 tree,noise_mask,2,0.128
+29102,29102,2,0.15,Linear,noise_mask,2,0.064875
+29102,29102,2,0.15,Linear + product,noise_mask,2,0.0
+29102,29102,2,0.15,Depth-2 tree,noise_mask,2,0.0
+29102,29102,2,0.3,Linear,noise_mask,2,0.0325
+29102,29102,2,0.3,Linear + product,noise_mask,2,0.18775
+29102,29102,2,0.3,Depth-2 tree,noise_mask,2,0.23375
+29103,29103,0,0,Linear,noise_mask,2,0.0
+29103,29103,0,0,Linear + product,noise_mask,2,0.0
+29103,29103,0,0,Depth-2 tree,noise_mask,2,0.0
+29103,29103,0,0.05,Linear,noise_mask,2,0.050125
+29103,29103,0,0.05,Linear + product,noise_mask,2,0.0995
+29103,29103,0,0.05,Depth-2 tree,noise_mask,2,0.0
+29103,29103,0,0.15,Linear,noise_mask,2,0.11875
+29103,29103,0,0.15,Linear + product,noise_mask,2,0.03975
+29103,29103,0,0.15,Depth-2 tree,noise_mask,2,0.0
+29103,29103,0,0.3,Linear,noise_mask,2,0.082
+29103,29103,0,0.3,Linear + product,noise_mask,2,0.129125
+29103,29103,0,0.3,Depth-2 tree,noise_mask,2,0.15525
+29103,29103,1,0,Linear,noise_mask,2,0.0
+29103,29103,1,0,Linear + product,noise_mask,2,0.0
+29103,29103,1,0,Depth-2 tree,noise_mask,2,0.0
+29103,29103,1,0.05,Linear,noise_mask,2,0.050125
+29103,29103,1,0.05,Linear + product,noise_mask,2,0.0
+29103,29103,1,0.05,Depth-2 tree,noise_mask,2,0.0
+29103,29103,1,0.15,Linear,noise_mask,2,0.138625
+29103,29103,1,0.15,Linear + product,noise_mask,2,0.057875
+29103,29103,1,0.15,Depth-2 tree,noise_mask,2,0.179875
+29103,29103,1,0.3,Linear,noise_mask,2,0.064875
+29103,29103,1,0.3,Linear + product,noise_mask,2,0.129125
+29103,29103,1,0.3,Depth-2 tree,noise_mask,2,0.054375
+29103,29103,2,0,Linear,noise_mask,2,0.0
+29103,29103,2,0,Linear + product,noise_mask,2,0.0
+29103,29103,2,0,Depth-2 tree,noise_mask,2,0.0
+29103,29103,2,0.05,Linear,noise_mask,2,0.0
+29103,29103,2,0.05,Linear + product,noise_mask,2,0.054375
+29103,29103,2,0.05,Depth-2 tree,noise_mask,2,0.072375
+29103,29103,2,0.15,Linear,noise_mask,2,0.0
+29103,29103,2,0.15,Linear + product,noise_mask,2,0.125625
+29103,29103,2,0.15,Depth-2 tree,noise_mask,2,0.249875
+29103,29103,2,0.3,Linear,noise_mask,2,0.10825
+29103,29103,2,0.3,Linear + product,noise_mask,2,0.115375
+29103,29103,2,0.3,Depth-2 tree,noise_mask,2,0.161375
+29104,29104,0,0,Linear,noise_mask,2,0.0
+29104,29104,0,0,Linear + product,noise_mask,2,0.0
+29104,29104,0,0,Depth-2 tree,noise_mask,2,0.0
+29104,29104,0,0.05,Linear,noise_mask,2,0.075625
+29104,29104,0,0.05,Linear + product,noise_mask,2,0.025125
+29104,29104,0,0.05,Depth-2 tree,noise_mask,2,0.0
+29104,29104,0,0.15,Linear,noise_mask,2,0.0
+29104,29104,0,0.15,Linear + product,noise_mask,2,0.0
+29104,29104,0,0.15,Depth-2 tree,noise_mask,2,0.19225
+29104,29104,0,0.3,Linear,noise_mask,2,0.342125
+29104,29104,0,0.3,Linear + product,noise_mask,2,0.39675
+29104,29104,0,0.3,Depth-2 tree,noise_mask,2,0.319125
+29104,29104,1,0,Linear,noise_mask,2,0.0
+29104,29104,1,0,Linear + product,noise_mask,2,0.0
+29104,29104,1,0,Depth-2 tree,noise_mask,2,0.0
+29104,29104,1,0.05,Linear,noise_mask,2,0.0
+29104,29104,1,0.05,Linear + product,noise_mask,2,0.040875
+29104,29104,1,0.05,Depth-2 tree,noise_mask,2,0.0
+29104,29104,1,0.15,Linear,noise_mask,2,0.0
+29104,29104,1,0.15,Linear + product,noise_mask,2,0.1005
+29104,29104,1,0.15,Depth-2 tree,noise_mask,2,0.217875
+29104,29104,1,0.3,Linear,noise_mask,2,0.05725
+29104,29104,1,0.3,Linear + product,noise_mask,2,0.125125
+29104,29104,1,0.3,Depth-2 tree,noise_mask,2,0.5205
+29104,29104,2,0,Linear,noise_mask,2,0.0
+29104,29104,2,0,Linear + product,noise_mask,2,0.0
+29104,29104,2,0,Depth-2 tree,noise_mask,2,0.0
+29104,29104,2,0.05,Linear,noise_mask,2,0.130875
+29104,29104,2,0.05,Linear + product,noise_mask,2,0.043125
+29104,29104,2,0.05,Depth-2 tree,noise_mask,2,0.19125
+29104,29104,2,0.15,Linear,noise_mask,2,0.08375
+29104,29104,2,0.15,Linear + product,noise_mask,2,0.043125
+29104,29104,2,0.15,Depth-2 tree,noise_mask,2,0.263875
+29104,29104,2,0.3,Linear,noise_mask,2,0.17775
+29104,29104,2,0.3,Linear + product,noise_mask,2,0.258
+29104,29104,2,0.3,Depth-2 tree,noise_mask,2,0.434625
+29105,29105,0,0,Linear,noise_mask,2,0.0
+29105,29105,0,0,Linear + product,noise_mask,2,0.0
+29105,29105,0,0,Depth-2 tree,noise_mask,2,0.0
+29105,29105,0,0.05,Linear,noise_mask,2,0.172625
+29105,29105,0,0.05,Linear + product,noise_mask,2,0.0
+29105,29105,0,0.05,Depth-2 tree,noise_mask,2,0.0
+29105,29105,0,0.15,Linear,noise_mask,2,0.152875
+29105,29105,0,0.15,Linear + product,noise_mask,2,0.0365
+29105,29105,0,0.15,Depth-2 tree,noise_mask,2,0.192
+29105,29105,0,0.3,Linear,noise_mask,2,0.138375
+29105,29105,0,0.3,Linear + product,noise_mask,2,0.0515
+29105,29105,0,0.3,Depth-2 tree,noise_mask,2,0.2565
+29105,29105,1,0,Linear,noise_mask,2,0.0
+29105,29105,1,0,Linear + product,noise_mask,2,0.0
+29105,29105,1,0,Depth-2 tree,noise_mask,2,0.0
+29105,29105,1,0.05,Linear,noise_mask,2,0.060125
+29105,29105,1,0.05,Linear + product,noise_mask,2,0.0
+29105,29105,1,0.05,Depth-2 tree,noise_mask,2,0.128
+29105,29105,1,0.15,Linear,noise_mask,2,0.03375
+29105,29105,1,0.15,Linear + product,noise_mask,2,0.056125
+29105,29105,1,0.15,Depth-2 tree,noise_mask,2,0.190125
+29105,29105,1,0.3,Linear,noise_mask,2,0.125
+29105,29105,1,0.3,Linear + product,noise_mask,2,0.116625
+29105,29105,1,0.3,Depth-2 tree,noise_mask,2,0.0
+29105,29105,2,0,Linear,noise_mask,2,0.0
+29105,29105,2,0,Linear + product,noise_mask,2,0.0
+29105,29105,2,0,Depth-2 tree,noise_mask,2,0.0
+29105,29105,2,0.05,Linear,noise_mask,2,0.071875
+29105,29105,2,0.05,Linear + product,noise_mask,2,0.0
+29105,29105,2,0.05,Depth-2 tree,noise_mask,2,0.201
+29105,29105,2,0.15,Linear,noise_mask,2,0.071875
+29105,29105,2,0.15,Linear + product,noise_mask,2,0.103
+29105,29105,2,0.15,Depth-2 tree,noise_mask,2,0.218875
+29105,29105,2,0.3,Linear,noise_mask,2,0.125
+29105,29105,2,0.3,Linear + product,noise_mask,2,0.103625
+29105,29105,2,0.3,Depth-2 tree,noise_mask,2,0.135875
+29101,29102,0,0,Linear,training_draw,1,0.155875
+29101,29103,0,0,Linear,training_draw,1,0.145375
+29101,29104,0,0,Linear,training_draw,1,0.082125
+29101,29105,0,0,Linear,training_draw,1,0.135625
+29102,29103,0,0,Linear,training_draw,1,0.10775
+29102,29104,0,0,Linear,training_draw,1,0.074
+29102,29105,0,0,Linear,training_draw,1,0.09775
+29103,29104,0,0,Linear,training_draw,1,0.09825
+29103,29105,0,0,Linear,training_draw,1,0.0125
+29104,29105,0,0,Linear,training_draw,1,0.08575
+29101,29102,0,0,Linear + product,training_draw,1,0.1575
+29101,29103,0,0,Linear + product,training_draw,1,0.141375
+29101,29104,0,0,Linear + product,training_draw,1,0.091875
+29101,29105,0,0,Linear + product,training_draw,1,0.152125
+29102,29103,0,0,Linear + product,training_draw,1,0.073125
+29102,29104,0,0,Linear + product,training_draw,1,0.221125
+29102,29105,0,0,Linear + product,training_draw,1,0.163625
+29103,29104,0,0,Linear + product,training_draw,1,0.1765
+29103,29105,0,0,Linear + product,training_draw,1,0.091
+29104,29105,0,0,Linear + product,training_draw,1,0.196
+29101,29102,0,0,Depth-2 tree,training_draw,1,0.19125
+29101,29103,0,0,Depth-2 tree,training_draw,1,0.078125
+29101,29104,0,0,Depth-2 tree,training_draw,1,0.0
+29101,29105,0,0,Depth-2 tree,training_draw,1,0.198125
+29102,29103,0,0,Depth-2 tree,training_draw,1,0.188625
+29102,29104,0,0,Depth-2 tree,training_draw,1,0.19125
+29102,29105,0,0,Depth-2 tree,training_draw,1,0.062125
+29103,29104,0,0,Depth-2 tree,training_draw,1,0.078125
+29103,29105,0,0,Depth-2 tree,training_draw,1,0.1955
+29104,29105,0,0,Depth-2 tree,training_draw,1,0.198125
+29101,29102,0,0.05,Linear,training_draw,1,0.155875
+29101,29103,0,0.05,Linear,training_draw,1,0.1045
+29101,29104,0,0.05,Linear,training_draw,1,0.082
+29101,29105,0,0.05,Linear,training_draw,1,0.0735
+29102,29103,0,0.05,Linear,training_draw,1,0.079125
+29102,29104,0,0.05,Linear,training_draw,1,0.138875
+29102,29105,0,0.05,Linear,training_draw,1,0.229125
+29103,29104,0,0.05,Linear,training_draw,1,0.0615
+29103,29105,0,0.05,Linear,training_draw,1,0.156
+29104,29105,0,0.05,Linear,training_draw,1,0.10725
+29101,29102,0,0.05,Linear + product,training_draw,1,0.1575
+29101,29103,0,0.05,Linear + product,training_draw,1,0.11875
+29101,29104,0,0.05,Linear + product,training_draw,1,0.11875
+29101,29105,0,0.05,Linear + product,training_draw,1,0.152125
+29102,29103,0,0.05,Linear + product,training_draw,1,0.1635
+29102,29104,0,0.05,Linear + product,training_draw,1,0.1635
+29102,29105,0,0.05,Linear + product,training_draw,1,0.163625
+29103,29104,0,0.05,Linear + product,training_draw,1,0.0
+29103,29105,0,0.05,Linear + product,training_draw,1,0.137625
+29104,29105,0,0.05,Linear + product,training_draw,1,0.137625
+29101,29102,0,0.05,Depth-2 tree,training_draw,1,0.19125
+29101,29103,0,0.05,Depth-2 tree,training_draw,1,0.078125
+29101,29104,0,0.05,Depth-2 tree,training_draw,1,0.0
+29101,29105,0,0.05,Depth-2 tree,training_draw,1,0.198125
+29102,29103,0,0.05,Depth-2 tree,training_draw,1,0.188625
+29102,29104,0,0.05,Depth-2 tree,training_draw,1,0.19125
+29102,29105,0,0.05,Depth-2 tree,training_draw,1,0.062125
+29103,29104,0,0.05,Depth-2 tree,training_draw,1,0.078125
+29103,29105,0,0.05,Depth-2 tree,training_draw,1,0.1955
+29104,29105,0,0.05,Depth-2 tree,training_draw,1,0.198125
+29101,29102,0,0.15,Linear,training_draw,1,0.147125
+29101,29103,0,0.15,Linear,training_draw,1,0.1055
+29101,29104,0,0.15,Linear,training_draw,1,0.03825
+29101,29105,0,0.15,Linear,training_draw,1,0.147125
+29102,29103,0,0.15,Linear,training_draw,1,0.102625
+29102,29104,0,0.15,Linear,training_draw,1,0.138875
+29102,29105,0,0.15,Linear,training_draw,1,0.0
+29103,29104,0,0.15,Linear,training_draw,1,0.13475
+29103,29105,0,0.15,Linear,training_draw,1,0.102625
+29104,29105,0,0.15,Linear,training_draw,1,0.138875
+29101,29102,0,0.15,Linear + product,training_draw,1,0.156875
+29101,29103,0,0.15,Linear + product,training_draw,1,0.1155
+29101,29104,0,0.15,Linear + product,training_draw,1,0.081625
+29101,29105,0,0.15,Linear + product,training_draw,1,0.156875
+29102,29103,0,0.15,Linear + product,training_draw,1,0.129375
+29102,29104,0,0.15,Linear + product,training_draw,1,0.12425
+29102,29105,0,0.15,Linear + product,training_draw,1,0.0
+29103,29104,0,0.15,Linear + product,training_draw,1,0.123875
+29103,29105,0,0.15,Linear + product,training_draw,1,0.129375
+29104,29105,0,0.15,Linear + product,training_draw,1,0.12425
+29101,29102,0,0.15,Depth-2 tree,training_draw,1,0.14325
+29101,29103,0,0.15,Depth-2 tree,training_draw,1,0.078125
+29101,29104,0,0.15,Depth-2 tree,training_draw,1,0.19225
+29101,29105,0,0.15,Depth-2 tree,training_draw,1,0.19125
+29102,29103,0,0.15,Depth-2 tree,training_draw,1,0.065125
+29102,29104,0,0.15,Depth-2 tree,training_draw,1,0.17925
+29102,29105,0,0.15,Depth-2 tree,training_draw,1,0.219
+29103,29104,0,0.15,Depth-2 tree,training_draw,1,0.114125
+29103,29105,0,0.15,Depth-2 tree,training_draw,1,0.188625
+29104,29105,0,0.15,Depth-2 tree,training_draw,1,0.19525
+29101,29102,0,0.3,Linear,training_draw,1,0.269875
+29101,29103,0,0.3,Linear,training_draw,1,0.061625
+29101,29104,0,0.3,Linear,training_draw,1,0.073875
+29101,29105,0,0.3,Linear,training_draw,1,0.19025
+29102,29103,0,0.3,Linear,training_draw,1,0.20825
+29102,29104,0,0.3,Linear,training_draw,1,0.2995
+29102,29105,0,0.3,Linear,training_draw,1,0.080375
+29103,29104,0,0.3,Linear,training_draw,1,0.10725
+29103,29105,0,0.3,Linear,training_draw,1,0.128625
+29104,29105,0,0.3,Linear,training_draw,1,0.219375
+29101,29102,0,0.3,Linear + product,training_draw,1,0.238
+29101,29103,0,0.3,Linear + product,training_draw,1,0.0825
+29101,29104,0,0.3,Linear + product,training_draw,1,0.128375
+29101,29105,0,0.3,Linear + product,training_draw,1,0.137
+29102,29103,0,0.3,Linear + product,training_draw,1,0.3205
+29102,29104,0,0.3,Linear + product,training_draw,1,0.153375
+29102,29105,0,0.3,Linear + product,training_draw,1,0.10225
+29103,29104,0,0.3,Linear + product,training_draw,1,0.208125
+29103,29105,0,0.3,Linear + product,training_draw,1,0.2195
+29104,29105,0,0.3,Linear + product,training_draw,1,0.137875
+29101,29102,0,0.3,Depth-2 tree,training_draw,1,0.272875
+29101,29103,0,0.3,Depth-2 tree,training_draw,1,0.105125
+29101,29104,0,0.3,Depth-2 tree,training_draw,1,0.18975
+29101,29105,0,0.3,Depth-2 tree,training_draw,1,0.18975
+29102,29103,0,0.3,Depth-2 tree,training_draw,1,0.3045
+29102,29104,0,0.3,Depth-2 tree,training_draw,1,0.219875
+29102,29105,0,0.3,Depth-2 tree,training_draw,1,0.219875
+29103,29104,0,0.3,Depth-2 tree,training_draw,1,0.084625
+29103,29105,0,0.3,Depth-2 tree,training_draw,1,0.084625
+29104,29105,0,0.3,Depth-2 tree,training_draw,1,0.0
+29101,29102,1,0,Linear,training_draw,1,0.155875
+29101,29103,1,0,Linear,training_draw,1,0.064875
+29101,29104,1,0,Linear,training_draw,1,0.082
+29101,29105,1,0,Linear,training_draw,1,0.064875
+29102,29103,1,0,Linear,training_draw,1,0.216
+29102,29104,1,0,Linear,training_draw,1,0.138875
+29102,29105,1,0,Linear,training_draw,1,0.216
+29103,29104,1,0,Linear,training_draw,1,0.077875
+29103,29105,1,0,Linear,training_draw,1,0.0
+29104,29105,1,0,Linear,training_draw,1,0.077875
+29101,29102,1,0,Linear + product,training_draw,1,0.098625
+29101,29103,1,0,Linear + product,training_draw,1,0.066625
+29101,29104,1,0,Linear + product,training_draw,1,0.054
+29101,29105,1,0,Linear + product,training_draw,1,0.043875
+29102,29103,1,0,Linear + product,training_draw,1,0.03975
+29102,29104,1,0,Linear + product,training_draw,1,0.079875
+29102,29105,1,0,Linear + product,training_draw,1,0.1245
+29103,29104,1,0,Linear + product,training_draw,1,0.040875
+29103,29105,1,0,Linear + product,training_draw,1,0.08925
+29104,29105,1,0,Linear + product,training_draw,1,0.081375
+29101,29102,1,0,Depth-2 tree,training_draw,1,0.0
+29101,29103,1,0,Depth-2 tree,training_draw,1,0.114125
+29101,29104,1,0,Depth-2 tree,training_draw,1,0.188375
+29101,29105,1,0,Depth-2 tree,training_draw,1,0.15675
+29102,29103,1,0,Depth-2 tree,training_draw,1,0.114125
+29102,29104,1,0,Depth-2 tree,training_draw,1,0.188375
+29102,29105,1,0,Depth-2 tree,training_draw,1,0.15675
+29103,29104,1,0,Depth-2 tree,training_draw,1,0.18175
+29103,29105,1,0,Depth-2 tree,training_draw,1,0.188625
+29104,29105,1,0,Depth-2 tree,training_draw,1,0.062125
+29101,29102,1,0.05,Linear,training_draw,1,0.155875
+29101,29103,1,0.05,Linear,training_draw,1,0.145375
+29101,29104,1,0.05,Linear,training_draw,1,0.082
+29101,29105,1,0.05,Linear,training_draw,1,0.064875
+29102,29103,1,0.05,Linear,training_draw,1,0.10775
+29102,29104,1,0.05,Linear,training_draw,1,0.138875
+29102,29105,1,0.05,Linear,training_draw,1,0.216
+29103,29104,1,0.05,Linear,training_draw,1,0.070375
+29103,29105,1,0.05,Linear,training_draw,1,0.14675
+29104,29105,1,0.05,Linear,training_draw,1,0.077875
+29101,29102,1,0.05,Linear + product,training_draw,1,0.15225
+29101,29103,1,0.05,Linear + product,training_draw,1,0.066625
+29101,29104,1,0.05,Linear + product,training_draw,1,0.054
+29101,29105,1,0.05,Linear + product,training_draw,1,0.043875
+29102,29103,1,0.05,Linear + product,training_draw,1,0.105625
+29102,29104,1,0.05,Linear + product,training_draw,1,0.10425
+29102,29105,1,0.05,Linear + product,training_draw,1,0.185625
+29103,29104,1,0.05,Linear + product,training_draw,1,0.040875
+29103,29105,1,0.05,Linear + product,training_draw,1,0.08925
+29104,29105,1,0.05,Linear + product,training_draw,1,0.081375
+29101,29102,1,0.05,Depth-2 tree,training_draw,1,0.19225
+29101,29103,1,0.05,Depth-2 tree,training_draw,1,0.078125
+29101,29104,1,0.05,Depth-2 tree,training_draw,1,0.243625
+29101,29105,1,0.05,Depth-2 tree,training_draw,1,0.19125
+29102,29103,1,0.05,Depth-2 tree,training_draw,1,0.114125
+29102,29104,1,0.05,Depth-2 tree,training_draw,1,0.089875
+29102,29105,1,0.05,Depth-2 tree,training_draw,1,0.15675
+29103,29104,1,0.05,Depth-2 tree,training_draw,1,0.1655
+29103,29105,1,0.05,Depth-2 tree,training_draw,1,0.188625
+29104,29105,1,0.05,Depth-2 tree,training_draw,1,0.219625
+29101,29102,1,0.15,Linear,training_draw,1,0.147125
+29101,29103,1,0.15,Linear,training_draw,1,0.068875
+29101,29104,1,0.15,Linear,training_draw,1,0.03825
+29101,29105,1,0.15,Linear,training_draw,1,0.068875
+29102,29103,1,0.15,Linear,training_draw,1,0.216
+29102,29104,1,0.15,Linear,training_draw,1,0.138875
+29102,29105,1,0.15,Linear,training_draw,1,0.216
+29103,29104,1,0.15,Linear,training_draw,1,0.077875
+29103,29105,1,0.15,Linear,training_draw,1,0.0
+29104,29105,1,0.15,Linear,training_draw,1,0.077875
+29101,29102,1,0.15,Linear + product,training_draw,1,0.10925
+29101,29103,1,0.15,Linear + product,training_draw,1,0.064
+29101,29104,1,0.15,Linear + product,training_draw,1,0.03375
+29101,29105,1,0.15,Linear + product,training_draw,1,0.048125
+29102,29103,1,0.15,Linear + product,training_draw,1,0.098
+29102,29104,1,0.15,Linear + product,training_draw,1,0.1395
+29102,29105,1,0.15,Linear + product,training_draw,1,0.107875
+29103,29104,1,0.15,Linear + product,training_draw,1,0.07675
+29103,29105,1,0.15,Linear + product,training_draw,1,0.056875
+29104,29105,1,0.15,Linear + product,training_draw,1,0.045875
+29101,29102,1,0.15,Depth-2 tree,training_draw,1,0.208
+29101,29103,1,0.15,Depth-2 tree,training_draw,1,0.19125
+29101,29104,1,0.15,Depth-2 tree,training_draw,1,0.243625
+29101,29105,1,0.15,Depth-2 tree,training_draw,1,0.184375
+29102,29103,1,0.15,Depth-2 tree,training_draw,1,0.245
+29102,29104,1,0.15,Depth-2 tree,training_draw,1,0.260375
+29102,29105,1,0.15,Depth-2 tree,training_draw,1,0.276625
+29103,29104,1,0.15,Depth-2 tree,training_draw,1,0.219625
+29103,29105,1,0.15,Depth-2 tree,training_draw,1,0.062125
+29104,29105,1,0.15,Depth-2 tree,training_draw,1,0.1575
+29101,29102,1,0.3,Linear,training_draw,1,0.345625
+29101,29103,1,0.3,Linear,training_draw,1,0.03375
+29101,29104,1,0.3,Linear,training_draw,1,0.134125
+29101,29105,1,0.3,Linear,training_draw,1,0.073875
+29102,29103,1,0.3,Linear,training_draw,1,0.379375
+29102,29104,1,0.3,Linear,training_draw,1,0.45625
+29102,29105,1,0.3,Linear,training_draw,1,0.41925
+29103,29104,1,0.3,Linear,training_draw,1,0.105125
+29103,29105,1,0.3,Linear,training_draw,1,0.040125
+29104,29105,1,0.3,Linear,training_draw,1,0.07975
+29101,29102,1,0.3,Linear + product,training_draw,1,0.254875
+29101,29103,1,0.3,Linear + product,training_draw,1,0.052375
+29101,29104,1,0.3,Linear + product,training_draw,1,0.15575
+29101,29105,1,0.3,Linear + product,training_draw,1,0.15725
+29102,29103,1,0.3,Linear + product,training_draw,1,0.2765
+29102,29104,1,0.3,Linear + product,training_draw,1,0.279875
+29102,29105,1,0.3,Linear + product,training_draw,1,0.133125
+29103,29104,1,0.3,Linear + product,training_draw,1,0.208125
+29103,29105,1,0.3,Linear + product,training_draw,1,0.179625
+29104,29105,1,0.3,Linear + product,training_draw,1,0.20275
+29101,29102,1,0.3,Depth-2 tree,training_draw,1,0.23275
+29101,29103,1,0.3,Depth-2 tree,training_draw,1,0.093
+29101,29104,1,0.3,Depth-2 tree,training_draw,1,0.208125
+29101,29105,1,0.3,Depth-2 tree,training_draw,1,0.282125
+29102,29103,1,0.3,Depth-2 tree,training_draw,1,0.26825
+29102,29104,1,0.3,Depth-2 tree,training_draw,1,0.413875
+29102,29105,1,0.3,Depth-2 tree,training_draw,1,0.314125
+29103,29104,1,0.3,Depth-2 tree,training_draw,1,0.145625
+29103,29105,1,0.3,Depth-2 tree,training_draw,1,0.219625
+29104,29105,1,0.3,Depth-2 tree,training_draw,1,0.182
+29101,29102,2,0,Linear,training_draw,1,0.03375
+29101,29103,2,0,Linear,training_draw,1,0.0375
+29101,29104,2,0,Linear,training_draw,1,0.058125
+29101,29105,2,0,Linear,training_draw,1,0.03375
+29102,29103,2,0,Linear,training_draw,1,0.0375
+29102,29104,2,0,Linear,training_draw,1,0.068875
+29102,29105,2,0,Linear,training_draw,1,0.0
+29103,29104,2,0,Linear,training_draw,1,0.091375
+29103,29105,2,0,Linear,training_draw,1,0.0375
+29104,29105,2,0,Linear,training_draw,1,0.068875
+29101,29102,2,0,Linear + product,training_draw,1,0.1
+29101,29103,2,0,Linear + product,training_draw,1,0.1
+29101,29104,2,0,Linear + product,training_draw,1,0.09075
+29101,29105,2,0,Linear + product,training_draw,1,0.116875
+29102,29103,2,0,Linear + product,training_draw,1,0.0
+29102,29104,2,0,Linear + product,training_draw,1,0.10975
+29102,29105,2,0,Linear + product,training_draw,1,0.054375
+29103,29104,2,0,Linear + product,training_draw,1,0.10975
+29103,29105,2,0,Linear + product,training_draw,1,0.054375
+29104,29105,2,0,Linear + product,training_draw,1,0.157625
+29101,29102,2,0,Depth-2 tree,training_draw,1,0.293375
+29101,29103,2,0,Depth-2 tree,training_draw,1,0.165375
+29101,29104,2,0,Depth-2 tree,training_draw,1,0.093
+29101,29105,2,0,Depth-2 tree,training_draw,1,0.165375
+29102,29103,2,0,Depth-2 tree,training_draw,1,0.128
+29102,29104,2,0,Depth-2 tree,training_draw,1,0.200375
+29102,29105,2,0,Depth-2 tree,training_draw,1,0.128
+29103,29104,2,0,Depth-2 tree,training_draw,1,0.072375
+29103,29105,2,0,Depth-2 tree,training_draw,1,0.0
+29104,29105,2,0,Depth-2 tree,training_draw,1,0.072375
+29101,29102,2,0.05,Linear,training_draw,1,0.03375
+29101,29103,2,0.05,Linear,training_draw,1,0.03375
+29101,29104,2,0.05,Linear,training_draw,1,0.058125
+29101,29105,2,0.05,Linear,training_draw,1,0.070875
+29102,29103,2,0.05,Linear,training_draw,1,0.0
+29102,29104,2,0.05,Linear,training_draw,1,0.068875
+29102,29105,2,0.05,Linear,training_draw,1,0.047875
+29103,29104,2,0.05,Linear,training_draw,1,0.068875
+29103,29105,2,0.05,Linear,training_draw,1,0.047875
+29104,29105,2,0.05,Linear,training_draw,1,0.11675
+29101,29102,2,0.05,Linear + product,training_draw,1,0.1
+29101,29103,2,0.05,Linear + product,training_draw,1,0.1
+29101,29104,2,0.05,Linear + product,training_draw,1,0.052125
+29101,29105,2,0.05,Linear + product,training_draw,1,0.116875
+29102,29103,2,0.05,Linear + product,training_draw,1,0.0
+29102,29104,2,0.05,Linear + product,training_draw,1,0.076875
+29102,29105,2,0.05,Linear + product,training_draw,1,0.054375
+29103,29104,2,0.05,Linear + product,training_draw,1,0.076875
+29103,29105,2,0.05,Linear + product,training_draw,1,0.054375
+29104,29105,2,0.05,Linear + product,training_draw,1,0.11875
+29101,29102,2,0.05,Depth-2 tree,training_draw,1,0.293375
+29101,29103,2,0.05,Depth-2 tree,training_draw,1,0.093
+29101,29104,2,0.05,Depth-2 tree,training_draw,1,0.15425
+29101,29105,2,0.05,Depth-2 tree,training_draw,1,0.093
+29102,29103,2,0.05,Depth-2 tree,training_draw,1,0.200375
+29102,29104,2,0.05,Depth-2 tree,training_draw,1,0.293375
+29102,29105,2,0.05,Depth-2 tree,training_draw,1,0.200375
+29103,29104,2,0.05,Depth-2 tree,training_draw,1,0.19125
+29103,29105,2,0.05,Depth-2 tree,training_draw,1,0.0
+29104,29105,2,0.05,Depth-2 tree,training_draw,1,0.19125
+29101,29102,2,0.15,Linear,training_draw,1,0.03375
+29101,29103,2,0.15,Linear,training_draw,1,0.03375
+29101,29104,2,0.15,Linear,training_draw,1,0.058125
+29101,29105,2,0.15,Linear,training_draw,1,0.070875
+29102,29103,2,0.15,Linear,training_draw,1,0.0
+29102,29104,2,0.15,Linear,training_draw,1,0.068875
+29102,29105,2,0.15,Linear,training_draw,1,0.047875
+29103,29104,2,0.15,Linear,training_draw,1,0.068875
+29103,29105,2,0.15,Linear,training_draw,1,0.047875
+29104,29105,2,0.15,Linear,training_draw,1,0.11675
+29101,29102,2,0.15,Linear + product,training_draw,1,0.0845
+29101,29103,2,0.15,Linear + product,training_draw,1,0.0855
+29101,29104,2,0.15,Linear + product,training_draw,1,0.050375
+29101,29105,2,0.15,Linear + product,training_draw,1,0.038125
+29102,29103,2,0.15,Linear + product,training_draw,1,0.08075
+29102,29104,2,0.15,Linear + product,training_draw,1,0.076875
+29102,29105,2,0.15,Linear + product,training_draw,1,0.081125
+29103,29104,2,0.15,Linear + product,training_draw,1,0.038625
+29103,29105,2,0.15,Linear + product,training_draw,1,0.052875
+29104,29105,2,0.15,Linear + product,training_draw,1,0.03525
+29101,29102,2,0.15,Depth-2 tree,training_draw,1,0.1275
+29101,29103,2,0.15,Depth-2 tree,training_draw,1,0.179875
+29101,29104,2,0.15,Depth-2 tree,training_draw,1,0.2395
+29101,29105,2,0.15,Depth-2 tree,training_draw,1,0.25575
+29102,29103,2,0.15,Depth-2 tree,training_draw,1,0.249875
+29102,29104,2,0.15,Depth-2 tree,training_draw,1,0.2515
+29102,29105,2,0.15,Depth-2 tree,training_draw,1,0.26775
+29103,29104,2,0.15,Depth-2 tree,training_draw,1,0.263875
+29103,29105,2,0.15,Depth-2 tree,training_draw,1,0.106375
+29104,29105,2,0.15,Depth-2 tree,training_draw,1,0.1575
+29101,29102,2,0.3,Linear,training_draw,1,0.085125
+29101,29103,2,0.3,Linear,training_draw,1,0.070875
+29101,29104,2,0.3,Linear,training_draw,1,0.109875
+29101,29105,2,0.3,Linear,training_draw,1,0.073875
+29102,29103,2,0.3,Linear,training_draw,1,0.149
+29102,29104,2,0.3,Linear,training_draw,1,0.16
+29102,29105,2,0.3,Linear,training_draw,1,0.159
+29103,29104,2,0.3,Linear,training_draw,1,0.0555
+29103,29105,2,0.3,Linear,training_draw,1,0.0425
+29104,29105,2,0.3,Linear,training_draw,1,0.098
+29101,29102,2,0.3,Linear + product,training_draw,1,0.182625
+29101,29103,2,0.3,Linear + product,training_draw,1,0.06825
+29101,29104,2,0.3,Linear + product,training_draw,1,0.30175
+29101,29105,2,0.3,Linear + product,training_draw,1,0.132625
+29102,29103,2,0.3,Linear + product,training_draw,1,0.222875
+29102,29104,2,0.3,Linear + product,training_draw,1,0.354625
+29102,29105,2,0.3,Linear + product,training_draw,1,0.06
+29103,29104,2,0.3,Linear + product,training_draw,1,0.246
+29103,29105,2,0.3,Linear + product,training_draw,1,0.172875
+29104,29105,2,0.3,Linear + product,training_draw,1,0.365875
+29101,29102,2,0.3,Depth-2 tree,training_draw,1,0.163875
+29101,29103,2,0.3,Depth-2 tree,training_draw,1,0.179875
+29101,29104,2,0.3,Depth-2 tree,training_draw,1,0.295
+29101,29105,2,0.3,Depth-2 tree,training_draw,1,0.2395
+29102,29103,2,0.3,Depth-2 tree,training_draw,1,0.28625
+29102,29104,2,0.3,Depth-2 tree,training_draw,1,0.431875
+29102,29105,2,0.3,Depth-2 tree,training_draw,1,0.287875
+29103,29104,2,0.3,Depth-2 tree,training_draw,1,0.145625
+29103,29105,2,0.3,Depth-2 tree,training_draw,1,0.263875
+29104,29105,2,0.3,Depth-2 tree,training_draw,1,0.22625

@@ -1,0 +1,85 @@
+model,epsilon_bp,status,cap_type,trial,metric,point,lo,hi
+Linear,0,exact,relative,,ambiguity,0.0,0.0,0.0
+Linear,0,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,0,exact,relative,,discrepancy,0.0,0.0,0.0
+Linear,0,sampled,relative,0,ambiguity,0.0,0.0,0.0
+Linear,0,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,0,sampled,relative,0,discrepancy,0.0,0.0,0.0
+Linear,0,exact,common,,ambiguity,0.0,0.0,0.0
+Linear,0,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,0,exact,common,,discrepancy,0.0,0.0,0.0
+Linear,100,exact,relative,,ambiguity,0.060833333333333336,0.054999999701976776,0.06700000166893005
+Linear,100,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,100,exact,relative,,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear,100,sampled,relative,0,ambiguity,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear,100,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,100,sampled,relative,0,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear,100,exact,common,,ambiguity,0.060833333333333336,0.054999999701976776,0.06700000166893005
+Linear,100,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,100,exact,common,,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear,200,exact,relative,,ambiguity,0.12766666666666668,0.1194916632026434,0.13650000095367432
+Linear,200,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,200,exact,relative,,discrepancy,0.059,0.05366666615009308,0.0651666671037674
+Linear,200,sampled,relative,0,ambiguity,0.0745,0.06800000369548798,0.0808333307504654
+Linear,200,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,200,sampled,relative,0,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear,200,exact,common,,ambiguity,0.12766666666666668,0.1194916632026434,0.13650000095367432
+Linear,200,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,200,exact,common,,discrepancy,0.059,0.05366666615009308,0.0651666671037674
+Linear,400,exact,relative,,ambiguity,0.2733333333333333,0.26247498840093614,0.2843499854207039
+Linear,400,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,400,exact,relative,,discrepancy,0.122,0.11416666954755783,0.12983334064483643
+Linear,400,sampled,relative,0,ambiguity,0.267,0.25632498860359193,0.2783333361148834
+Linear,400,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,400,sampled,relative,0,discrepancy,0.1075,0.1014999970793724,0.11584166772663593
+Linear,400,exact,common,,ambiguity,0.2733333333333333,0.26247498840093614,0.2843499854207039
+Linear,400,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear,400,exact,common,,discrepancy,0.122,0.11416666954755783,0.12983334064483643
+Linear + product,0,exact,relative,,ambiguity,0.0,0.0,0.0
+Linear + product,0,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,0,exact,relative,,discrepancy,0.0,0.0,0.0
+Linear + product,0,sampled,relative,0,ambiguity,0.0,0.0,0.0
+Linear + product,0,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,0,sampled,relative,0,discrepancy,0.0,0.0,0.0
+Linear + product,0,exact,common,,ambiguity,0.0,0.0,0.0
+Linear + product,0,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,0,exact,common,,discrepancy,0.0,0.0,0.0
+Linear + product,0,exact,common_shared_ref,,ambiguity,0.0,0.0,0.0
+Linear + product,0,exact,common_shared_ref,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,0,exact,common_shared_ref,,discrepancy,0.0,0.0,0.0
+Linear + product,100,exact,relative,,ambiguity,0.0945,0.08699999749660492,0.10166666656732559
+Linear + product,100,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,100,exact,relative,,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear + product,100,sampled,relative,0,ambiguity,0.0,0.0,0.0
+Linear + product,100,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,100,sampled,relative,0,discrepancy,0.0,0.0,0.0
+Linear + product,100,exact,common,,ambiguity,0.0945,0.08699999749660492,0.10166666656732559
+Linear + product,100,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,100,exact,common,,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear + product,100,exact,common_shared_ref,,ambiguity,0.0945,0.08699999749660492,0.10166666656732559
+Linear + product,100,exact,common_shared_ref,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,100,exact,common_shared_ref,,discrepancy,0.049666666666666665,0.04416666552424431,0.05500833299010991
+Linear + product,200,exact,relative,,ambiguity,0.19216666666666668,0.18215833231806755,0.20200000703334808
+Linear + product,200,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,200,exact,relative,,discrepancy,0.07516666666666667,0.06966666877269745,0.08266666531562805
+Linear + product,200,sampled,relative,0,ambiguity,0.0,0.0,0.0
+Linear + product,200,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,200,sampled,relative,0,discrepancy,0.0,0.0,0.0
+Linear + product,200,exact,common,,ambiguity,0.19216666666666668,0.18215833231806755,0.20200000703334808
+Linear + product,200,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,200,exact,common,,discrepancy,0.07516666666666667,0.06966666877269745,0.08266666531562805
+Linear + product,200,exact,common_shared_ref,,ambiguity,0.19216666666666668,0.18215833231806755,0.20200000703334808
+Linear + product,200,exact,common_shared_ref,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,200,exact,common_shared_ref,,discrepancy,0.07516666666666667,0.06966666877269745,0.08266666531562805
+Linear + product,400,exact,relative,,ambiguity,0.35033333333333333,0.3383250042796135,0.36200832277536393
+Linear + product,400,exact,relative,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,400,exact,relative,,discrepancy,0.12233333333333334,0.1145000010728836,0.1301666647195816
+Linear + product,400,sampled,relative,0,ambiguity,0.11283333333333333,0.10533333569765091,0.12099999934434891
+Linear + product,400,sampled,relative,0,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,400,sampled,relative,0,discrepancy,0.08633333333333333,0.07948333062231541,0.09350000321865082
+Linear + product,400,exact,common,,ambiguity,0.35033333333333333,0.3383250042796135,0.36200832277536393
+Linear + product,400,exact,common,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,400,exact,common,,discrepancy,0.12233333333333334,0.1145000010728836,0.1301666647195816
+Linear + product,400,exact,common_shared_ref,,ambiguity,0.35033333333333333,0.3383250042796135,0.36200832277536393
+Linear + product,400,exact,common_shared_ref,,accuracy,0.8175,0.8083333373069763,0.8275083184242249
+Linear + product,400,exact,common_shared_ref,,discrepancy,0.12233333333333334,0.1145000010728836,0.1301666647195816

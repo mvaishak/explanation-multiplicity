@@ -1,0 +1,19 @@
+WARN `--no-project` was provided, but no project was found
+Exact coverage: 9,856 cells across 491 cases with all masks and memberships checked
+Pilot parity: 220 original cells, including shared-reference discrepancy and membership
+Credit split audit: 21 source partitions reconstructed and checked
+Sampling: 204,800 unique comparisons {'credit': 102400, 'synthetic': 102400}, 25,600 full-coverage paired recoveries, strict reversals {'ambiguity': 38120, 'discrepancy': 32029}
+Sampling summaries: counts and mean underestimation independently reproduced
+Dense independent enumeration: ('synthetic', 'bridge', 'half', 29101, 2.0, 0.0, 0, 'primary'), 16 exact cells
+Dense independent enumeration: ('synthetic', 'new', 'quarter', 29201, 0.0, 0.0, 0, 'primary'), 24 exact cells
+Dense proposal replay: 192 budget comparisons
+Dense independent enumeration: ('synthetic', 'new', 'quarter', 29201, 2.0, 0.0, 0, 'primary'), 24 exact cells
+Dense proposal replay: 192 budget comparisons
+Dense independent enumeration: ('synthetic', 'new', 'quarter', 29201, 2.0, 0.3, 2, 'primary'), 24 exact cells
+Dense independent enumeration: ('synthetic', 'new', 'quarter', 29201, 2.0, 0.0, 0, 'secondary'), 4 exact cells
+Dense independent enumeration: ('synthetic', 'new', 'eighth', 29201, 2.0, 0.0, 0, 'primary'), 16 exact cells
+Dense independent enumeration: ('credit', 'bridge', 'half', 29107, None, 0.0, 0, 'primary'), 16 exact cells
+Dense independent enumeration: ('credit', 'new', 'quarter', 29401, None, 0.0, 0, 'primary'), 16 exact cells
+Dense proposal replay: 192 budget comparisons
+Paired summaries: 45 writing-decision and Credit estimates independently reproduced
+Clean rerun: 3 scientific files byte-identical, 20,777 NPZ members byte-identical

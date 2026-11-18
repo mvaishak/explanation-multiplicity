@@ -1,0 +1,146 @@
+WARN `--no-project` was provided, but no project was found
+synthetic half new primary 29201
+synthetic half new primary 29202
+synthetic half new primary 29203
+synthetic half new primary 29204
+synthetic half new primary 29205
+synthetic half new primary 29206
+synthetic half new primary 29207
+synthetic half new primary 29208
+synthetic half new primary 29209
+synthetic half new primary 29210
+synthetic half new primary 29211
+synthetic half new primary 29212
+synthetic half new primary 29213
+synthetic half new primary 29214
+synthetic half new primary 29215
+synthetic half new primary 29216
+synthetic half new primary 29217
+synthetic half new primary 29218
+synthetic half new primary 29219
+synthetic half new primary 29220
+synthetic half bridge primary 29101
+synthetic half bridge primary 29102
+synthetic half bridge primary 29103
+synthetic half bridge primary 29104
+synthetic half bridge primary 29105
+credit half new 29401
+credit half new 29402
+credit half new 29403
+credit half new 29404
+credit half new 29405
+credit half new 29406
+credit half new 29407
+credit half new 29408
+credit half new 29409
+credit half new 29410
+credit half new 29411
+credit half new 29412
+credit half new 29413
+credit half new 29414
+credit half new 29415
+credit half new 29416
+credit half new 29417
+credit half new 29418
+credit half new 29419
+credit half new 29420
+credit half bridge 29107
+synthetic quarter new primary 29201
+synthetic quarter new primary 29202
+synthetic quarter new primary 29203
+synthetic quarter new primary 29204
+synthetic quarter new primary 29205
+synthetic quarter new primary 29206
+synthetic quarter new primary 29207
+synthetic quarter new primary 29208
+synthetic quarter new primary 29209
+synthetic quarter new primary 29210
+synthetic quarter new primary 29211
+synthetic quarter new primary 29212
+synthetic quarter new primary 29213
+synthetic quarter new primary 29214
+synthetic quarter new primary 29215
+synthetic quarter new primary 29216
+synthetic quarter new primary 29217
+synthetic quarter new primary 29218
+synthetic quarter new primary 29219
+synthetic quarter new primary 29220
+synthetic quarter new secondary 29201
+synthetic quarter new secondary 29202
+synthetic quarter new secondary 29203
+synthetic quarter new secondary 29204
+synthetic quarter new secondary 29205
+synthetic quarter new secondary 29206
+synthetic quarter new secondary 29207
+synthetic quarter new secondary 29208
+synthetic quarter new secondary 29209
+synthetic quarter new secondary 29210
+synthetic quarter new secondary 29211
+synthetic quarter new secondary 29212
+synthetic quarter new secondary 29213
+synthetic quarter new secondary 29214
+synthetic quarter new secondary 29215
+synthetic quarter new secondary 29216
+synthetic quarter new secondary 29217
+synthetic quarter new secondary 29218
+synthetic quarter new secondary 29219
+synthetic quarter new secondary 29220
+credit quarter new 29401
+credit quarter new 29402
+credit quarter new 29403
+credit quarter new 29404
+credit quarter new 29405
+credit quarter new 29406
+credit quarter new 29407
+credit quarter new 29408
+credit quarter new 29409
+credit quarter new 29410
+credit quarter new 29411
+credit quarter new 29412
+credit quarter new 29413
+credit quarter new 29414
+credit quarter new 29415
+credit quarter new 29416
+credit quarter new 29417
+credit quarter new 29418
+credit quarter new 29419
+credit quarter new 29420
+synthetic eighth new primary 29201
+synthetic eighth new primary 29202
+synthetic eighth new primary 29203
+synthetic eighth new primary 29204
+synthetic eighth new primary 29205
+synthetic eighth new primary 29206
+synthetic eighth new primary 29207
+synthetic eighth new primary 29208
+synthetic eighth new primary 29209
+synthetic eighth new primary 29210
+synthetic eighth new primary 29211
+synthetic eighth new primary 29212
+synthetic eighth new primary 29213
+synthetic eighth new primary 29214
+synthetic eighth new primary 29215
+synthetic eighth new primary 29216
+synthetic eighth new primary 29217
+synthetic eighth new primary 29218
+synthetic eighth new primary 29219
+synthetic eighth new primary 29220
+finished 9856 exact cells in 207.7s
+      208.61 real       202.45 user         3.89 sys
+          1264680960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1349321  page reclaims
+                  70  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                  17  voluntary context switches
+              173028  involuntary context switches
+           211672106  instructions retired
+            99304699  cycles elapsed
+            42418704  peak memory footprint

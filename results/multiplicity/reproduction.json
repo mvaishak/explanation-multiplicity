@@ -1,0 +1,23 @@
+{
+  "verified_artifacts": 28,
+  "byte_differences": 0,
+  "synthetic_rows_checked_per_run": 2160,
+  "excluded_from_byte_comparison": [
+    "runtime.json",
+    "protocol.sha256",
+    "reproduction.json"
+  ],
+  "replicate_runtime": {
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.7",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "xlrd": "2.0.2",
+    "toy_seconds": 0.007319584023207426,
+    "synthetic_seconds": 5.188747334002983,
+    "real_seconds": 5.125146583013702,
+    "figures_seconds": 0.7635365829919465
+  },
+  "focused_tests_passed": 19,
+  "repository_tests_passed": 44
+}

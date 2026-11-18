@@ -1,0 +1,118 @@
+{
+  "train_3_cap_0": {
+    "best_training_errors": 0,
+    "training_errors": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "ids": [
+      0,
+      1
+    ],
+    "mask": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "pairwise_error_counts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "ambiguity": 0.25,
+    "discrepancy": 0.25
+  },
+  "train_4_cap_1": {
+    "best_training_errors": 0,
+    "training_errors": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      3,
+      1,
+      2,
+      2,
+      3,
+      2,
+      3,
+      3,
+      4
+    ],
+    "ids": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "pairwise_error_counts": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        0
+      ]
+    ],
+    "ambiguity": 1.0,
+    "discrepancy": 0.25
+  }
+}

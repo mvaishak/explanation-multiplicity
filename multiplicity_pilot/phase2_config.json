@@ -1,0 +1,19 @@
+{
+  "pilot_config": "multiplicity_pilot/config.json",
+  "new_synthetic_seeds": [29201, 29220],
+  "new_credit_seeds": [29401, 29420],
+  "evaluation_seed": 29301,
+  "secondary_evaluation_seed": 29302,
+  "grid_radius": {"half": 4, "quarter": 8, "eighth": 16},
+  "clean_strengths": [0, 0.5, 1, 1.5, 2],
+  "noise_strengths": [0, 2],
+  "noise_rates": [0.05, 0.15, 0.30],
+  "noise_mask_streams": [0, 2],
+  "search_master_seed": 29501,
+  "search_replicates": 40,
+  "search_budgets": [20, 100, 400, 1600],
+  "search_fractions": [0.01, 0.05, 0.25, 1.0],
+  "ranking_practical_margin": 0.005,
+  "primary_material_ambiguity": 0.05,
+  "credit_source_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602"
+}

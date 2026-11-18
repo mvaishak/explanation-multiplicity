@@ -1,0 +1,14 @@
+paired_draws.csv: byte-identical
+paired_summary.csv: byte-identical
+noise_draws.csv: byte-identical
+noise_summary.csv: byte-identical
+sampling_summary.csv: byte-identical
+noise_interaction_summary.csv: byte-identical
+interaction_contrast.csv: byte-identical
+grid_sensitivity.csv: byte-identical
+bayes_panels.csv: byte-identical
+cap_and_resolution.png: byte-identical
+interaction_and_noise.png: byte-identical
+disagreement_regions.png: byte-identical
+credit_search_coverage.png: byte-identical
+13 derived files reproduced byte for byte
