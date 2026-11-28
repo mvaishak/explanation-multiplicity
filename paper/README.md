@@ -3,6 +3,7 @@
 **How Training-Error Caps Shape Predictive Multiplicity Across Nested Classifiers**
 
 - [Compiled paper](main.pdf), [LaTeX source](main.tex), [bibliography](references.bib)
+- [Pre-revision PDF](versions/pre-revision-4f54777/main.pdf), [pre-revision source](versions/pre-revision-4f54777/main.tex), [revision log](../docs/paper_revision_log.md), [final review](../docs/paper_final_review.md)
 - [Scientific audit](../docs/final_scientific_audit.md), [frozen claim ledger](../docs/final_claim_ledger.md), [literature comparison](../docs/final_related_work.md), [evidence map](../docs/final_evidence_map.md)
 - [Paper figures, table rows, and recalculated values](artifacts/)
 
@@ -29,7 +30,7 @@ uv run --no-project --python 3.13.7 \
   python paper/build_artifacts.py
 ~~~
 
-The builder reads exact.csv and sampling.csv.gz from [the Phase 2 directory](../results/multiplicity_phase2/), recalculates paired effects and search comparisons, and writes the paper assets. It copies the original verified spatial map. The [evidence map](../docs/final_evidence_map.md) gives the filters and source paths for each exhibit.
+The builder reads exact.csv and sampling.csv.gz from [the Phase 2 directory](../results/multiplicity_phase2/), recalculates paired effects and search comparisons, and writes the paper assets. It redraws the spatial map from the archived evaluation coordinates and verified per-draw ambiguity masks. The [evidence map](../docs/final_evidence_map.md) gives the filters and source paths for each exhibit.
 
 ## Reproduce the study in a fresh directory
 

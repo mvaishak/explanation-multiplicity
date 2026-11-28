@@ -1,8 +1,9 @@
-Clean latexmk/pdfLaTeX and BibTeX build completed. Delivered PDF matches the clean build.
-7 pages, US Letter, including 5 main-body/reference pages and 2 appendix pages.
+Final latexmk, pdfLaTeX and BibTeX build completed. Delivered PDF matches the verified build.
+8 pages, US Letter. Main text and references span pages 1–6. Appendix spans pages 7–8.
 Required bibliography entries present. 10 cited entries resolved.
-Final-pass LaTeX log has zero warnings, errors, unresolved references, or overfull boxes.
-All 7 pages rendered and visually inspected for figure, table, and text layout.
-Key typeset values, figures, local document links, and copied Phase 2 assets verified.
-Independent Phase 2 verifier passed and all 46 repository tests passed.
-Paper SHA-256 a11e2e0ed6e16f50f7dc743bf58e8193cb27504afa2593cfa167ad88f01f56b7
+Final log has no LaTeX warnings, errors, unresolved references, or overfull boxes.
+All pages rendered and visually inspected. Remaining underfull boxes occur during page layout.
+Table estimates, new quoted intervals, key typeset values, local links, and original backups checked.
+Frozen results, protocols, and experiment code match the pre-revision commit.
+Fresh Phase 2 verification passed. All 46 repository tests passed.
+Paper SHA-256 f633215d6c603f2dc9d4a8b5772b317faaf6ab11b58638a1a5c014d5fd4ff134

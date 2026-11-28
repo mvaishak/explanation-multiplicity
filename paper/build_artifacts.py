@@ -11,6 +11,11 @@ from statistics import mean, stdev
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+from matplotlib.patheffects import withStroke
+from scipy.special import expit, logit
 from scipy.stats import t
 
 PAPER = Path(__file__).resolve().parent
@@ -176,22 +181,29 @@ def stats_text(entry):
 def write_tables(stats, noise, search):
     primary = stats["synthetic/quarter/primary/2/200"]
     credit = stats["credit/quarter/primary//200"]
-    entries = [
-        ("Synthetic", "Clean accuracy gain", primary["accuracy"]),
-        ("", "Ambiguity gain, common cap", primary["gain"]),
-        ("", "Ambiguity removed by tightening", primary["tightening"]),
-        ("", "Ambiguity gain, relative caps", primary["relative"]),
-        ("Credit", "Ambiguity gain, either cap", credit["relative"]),
-        ("", "Discrepancy gain, either cap", credit["d_relative"]),
+    synthetic_entries = [
+        ("Clean accuracy gain", primary["accuracy"]),
+        ("Ambiguity gain, common cap", primary["gain"]),
+        ("Ambiguity removed by tightening", primary["tightening"]),
+        ("Ambiguity gain, relative caps", primary["relative"]),
+    ]
+    credit_entries = [
+        ("Ambiguity gain, either cap", credit["relative"]),
+        ("Discrepancy gain, either cap", credit["d_relative"]),
     ]
     end = " " + chr(92) * 2 + "\n"
 
     def table(name, rows):
         (OUT / name).write_text("".join(rows) + r"\bottomrule" + "\n")
 
-    table("main_table.tex", (
-        " & ".join((suite, label, stats_text(value))) + end for suite, label, value in entries
-    ))
+    main_rows = [r"\textbf{Synthetic} & & \textbf{Paired 95\% \(t\) CI}" + end]
+    main_rows.extend(f" & {label} & {stats_text(value)}{end}"
+                     for label, value in synthetic_entries)
+    main_rows.append(r"\addlinespace" + "\n")
+    main_rows.append(r"\textbf{Credit} & & \textbf{Observed split range}" + end)
+    main_rows.extend(f" & {label} & {stats_text(value)}{end}"
+                     for label, value in credit_entries)
+    table("main_table.tex", main_rows)
     grids = [("Half-step", "half/primary"), ("Quarter-step", "quarter/primary"),
              ("Eighth-step", "eighth/primary"), ("Quarter-step, second panel", "quarter/secondary")]
     table("grid_table.tex", (
@@ -213,7 +225,71 @@ def write_tables(stats, noise, search):
     ))
 
 
-def figures(stats, search):
+def spatial_figure(rows):
+    phase2 = json.loads((PAPER.parent / "multiplicity_pilot/phase2_config.json").read_text())
+    pilot = json.loads((PAPER.parent / phase2["pilot_config"]).read_text())
+    signal1, signal2 = pilot["linear_signal"]
+    gamma = 2
+    margin = pilot["bayes_probability_margin"]
+    bins = np.linspace(-2.8, 2.8, 29)
+    points = np.linspace(bins[0], bins[-1], 160)
+    xx, yy = np.meshgrid(points, points)
+
+    missing_color = "#DEDEDE"
+    boundary_color = "#50E0EC"
+    boundary_stroke = [withStroke(linewidth=2.2, foreground="#15566A")]
+    margin_stroke = [withStroke(linewidth=1.6, foreground="#15566A")]
+    fig, axes = plt.subplots(1, 3, figsize=(7.25, 2.95), layout="constrained",
+                             sharex=True, sharey=True)
+    cmap = matplotlib.colormaps["magma"].with_extremes(bad=missing_color)
+    with np.load(DATA / "exact_arrays.npz", allow_pickle=False) as archive:
+        x1, x2 = archive["evaluation_primary_x"].T
+        archived_p = archive[f"evaluation_primary_p_{gamma}"]
+        scores = signal1 * x1 + signal2 * x2 + gamma * x1 * x2
+        # Recover the known intercept from the archived probabilities at moderate scores.
+        interior = np.abs(archived_p - .5) <= margin
+        intercept = np.median(logit(archived_p[interior]) - scores[interior])
+        np.testing.assert_allclose(expit(intercept + scores), archived_p, rtol=0, atol=1e-12)
+        probabilities = expit(intercept + signal1 * xx + signal2 * yy + gamma * xx * yy)
+        counts, *_ = np.histogram2d(x1, x2, bins=[bins, bins])
+
+        for ax, model, cap, label in zip(
+            axes, ("linear", "product", "product"), ("relative", "relative", "common"),
+            ("Linear", "Product, relative cap", "Product, common cap"),
+        ):
+            cells = [r for r in rows if
+                     (r["suite"], r["cohort"], r["grid"], r["gamma"], r["panel"],
+                      r["epsilon_bp"], float(r["noise"]), r["model"], r["cap"]) ==
+                     ("synthetic", "new", "quarter", str(gamma), "primary", "200", 0, model, cap)]
+            assert len(cells) == len({r["seed"] for r in cells}) == 20
+            masks = np.array([np.unpackbits(archive[f'{r["cell"]}_mask'], count=len(x1))
+                              for r in cells])
+            np.testing.assert_array_equal(masks.sum(axis=1), [int(r["a"]) for r in cells])
+            weights, *_ = np.histogram2d(x1, x2, bins=[bins, bins], weights=masks.mean(axis=0))
+            cell_mean = np.divide(weights, counts, out=np.full_like(weights, np.nan), where=counts >= 3)
+            heatmap = ax.pcolormesh(bins, bins, 100 * cell_mean.T, vmin=0, vmax=100, cmap=cmap)
+            band = ax.contour(xx, yy, probabilities, levels=[.5 - margin, .5 + margin],
+                              colors=[boundary_color], linestyles="--", linewidths=.9)
+            bayes = ax.contour(xx, yy, probabilities, levels=[.5],
+                               colors=[boundary_color], linewidths=1.35)
+            band.set_path_effects(margin_stroke)
+            bayes.set_path_effects(boundary_stroke)
+            ax.set(title=label, xlabel="Feature 1", aspect="equal")
+    axes[0].set_ylabel("Feature 2")
+    fig.colorbar(heatmap, ax=axes, label="Ambiguity frequency (%)", ticks=[0, 25, 50, 75, 100],
+                 shrink=.83, pad=.02)
+    fig.legend(handles=[
+        Line2D([], [], color=boundary_color, linewidth=1.35, path_effects=boundary_stroke,
+               label="Bayes boundary ($p=0.5$)"),
+        Line2D([], [], color=boundary_color, linestyle="--", linewidth=.9, path_effects=margin_stroke,
+               label=r"Low-margin edges ($p=0.4,\,0.6$)"),
+        Patch(facecolor=missing_color, label="Fewer than 3 inputs"),
+    ], frameon=False, loc="outside lower center", ncols=3, fontsize=9)
+    fig.savefig(OUT / "disagreement_regions.png", dpi=300)
+    plt.close(fig)
+
+
+def figures(rows, stats, search):
     colors = ("#1D6095", "#B23A28", "#137956")
     eps = [0, 1, 2, 4]
     with plt.rc_context({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
@@ -233,15 +309,15 @@ def figures(stats, search):
 
         budgets = [20, 100, 400, 1600]
         points = [search[f"count/{b}"] for b in budgets]
-        fig, (ax, rank) = plt.subplots(1, 2, figsize=(7.1, 2.9), layout="constrained")
+        fig, (ax, rank) = plt.subplots(1, 2, figsize=(7.1, 3.15), layout="constrained")
         for name, color, marker in zip(("linear", "product"), colors, ("o", "s")):
             ax.plot(budgets, [r[name] for r in points], color=color, marker=marker,
                     label=f"{name.capitalize()}, sampled")
             ax.axhline(points[0][f"exact_{name}"], color=color, ls="--",
                        label=f"{name.capitalize()}, exact")
-        rank.plot(budgets, [r["reverse"] / 8 for r in points], color="#582B68", marker="D",
+        rank.plot(budgets, [100 * r["reverse"] / r["n"] for r in points], color="#582B68", marker="D",
                   label="Strict reversal")
-        rank.plot(budgets, [r["missed"] / 8 for r in points], color="#53565A", marker="v",
+        rank.plot(budgets, [100 * r["missed"] / r["n"] for r in points], color="#53565A", marker="v",
                   label="Sampled tie")
         for panel in (ax, rank):
             panel.set(xscale="log", xlabel="Additional proposals per class", ylim=(0, None))
@@ -250,9 +326,15 @@ def figures(stats, search):
         rank.set(ylabel="Share of paired searches (%)", ylim=(0, 100))
         ax.legend(frameon=False, fontsize=8, ncols=2, loc="upper left", bbox_to_anchor=(0, 1.24))
         rank.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0, 1.16))
+        coverage = search["count/400"]
+        fig.supxlabel(
+            f'Coverage at 400 proposals per class   '
+            f'Linear {pp(coverage["coverage_linear"])}%   ·   Product {pp(coverage["coverage_product"])}%',
+            fontsize=9,
+        )
         fig.savefig(OUT / "sampling_reliability.pdf")
         plt.close(fig)
-    copyfile(DATA / "disagreement_regions.png", OUT / "disagreement_regions.png")
+        spatial_figure(rows)
     copyfile(DATA / "interaction_and_noise.png", OUT / "interaction_and_noise.png")
 
 
@@ -273,7 +355,7 @@ def main():
     (OUT / "verified_values.json").write_text(
         json.dumps({"clean": stats, "noise": noise, "credit_search": search}, indent=2) + "\n")
     write_tables(stats, noise, search)
-    figures(stats, search)
+    figures(rows, stats, search)
     print("Verified primary paired intervals, Credit contrasts, sampling reversals and full coverage.")
     print(f"Generated paper exhibits in {OUT}")
 

@@ -1,0 +1,214 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hyperfootnotes=false]{hyperref}
+\usepackage[preprint]{icml2026}
+\usepackage{amsmath,amssymb}
+
+\icmltitlerunning{Training-Error Caps and Predictive Multiplicity}
+\begin{document}
+\twocolumn[
+\icmltitle{How Training-Error Caps Shape Predictive Multiplicity Across Nested Classifiers}
+\begin{icmlauthorlist}
+\icmlauthor{Vaishak Menon}{ucsd}
+\end{icmlauthorlist}
+\icmlaffiliation{ucsd}{University of California San Diego}
+\icmlcorrespondingauthor{Vaishak Menon}{vamenon@ucsd.edu}
+\icmlkeywords{predictive multiplicity, Rashomon sets, interpretable machine learning}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+Comparing predictive multiplicity across model classes requires deciding which classifiers count as near-optimal. We enumerate two nested classes of binary classifiers that differ by a single interaction feature, and compare a shared absolute training-error cap with caps anchored to each class's own optimum. Across 20 independent synthetic development draws with a true interaction, adding the feature improved clean test accuracy by 3.12 percentage points and increased ambiguity by 42.31 points at a shared cap. Tightening the expanded class's cap removed 31.30 points of ambiguity, leaving an 11.01-point increase. On a two-feature Credit Default task, both classes produced identical held-out reference predictions, yet their exact ambiguity differed and uniform fixed-count search frequently reversed the ranking. The findings concern the declared finite classes, evaluation inputs, and proposal scheme.
+\end{abstract}
+
+\section{Introduction}
+Classifiers that make the same number of errors can make them on different examples. Predictive multiplicity measures the scope for those differences among models with nearly the same loss \citep{marx2020}. When comparing a simple classifier with a more flexible one, the loss threshold can depend on which class sets the benchmark.
+
+Consider adding an interaction term to a linear score. With a common absolute training-error cap, the expanded class can retain every eligible linear model and add new predictions. If the product feature reduces minimum training error, a fixed excess allowance above the new optimum imposes a tighter cap. The ambiguity contrast at class-relative caps combines the additional predictions attainable at the common cap with the ambiguity removed by tightening it.
+
+We estimate these two terms in the same nested finite classes, holding the data fixed within each comparison. A controlled synthetic interaction lets us measure where disagreement changes relative to a known Bayes boundary. Exhaustive enumeration also gives a reference for testing how often incomplete uniform search misorders the classes, including on a restricted real-data task.
+
+\section{Background and Related Work}
+\citet{marx2020} define ambiguity and discrepancy for binary classifiers within an empirical error tolerance and use integer programming to measure them. Their comparison with a penalized-logistic model pool already shows that incomplete search can understate multiplicity. \citet{hsu2022} extend multiplicity to probability outputs with an information-theoretic measure and include monotonicity in the eligible set as a desideratum. \citet{watsondaniels2023} use convex optimization to bound probabilistic predictions under loss constraints and study how variability concentrates near decision boundaries and outliers. Recent work improves exploration with dropout ensembles or characterizes sampling barriers for extreme predictions in regression \citep{hsu2024,nguyen2026}. We measure conflicting hard labels. \citet{brunet2022} study variation in explanations, which can persist when predictive behavior is similar.
+
+Different definitions of near-optimality already appear in research on Rashomon sets \citep{fisher2019}. \citet{ewald2026} anchor a multi-family search to a cross-class optimum, compare against within-class tree sets, and discuss how reference performance changes the effective tolerance and probabilistic multiplicity. Our comparison uses the same two nested finite classes, 0--1 loss, and evaluation examples while changing the threshold applied to the expanded class. In the search audit we vary the coverage of both classes with known eligibility thresholds and measure false orderings against the exact comparison.
+
+\section{Methodology}
+\subsection{Finite Classes and Eligibility}
+Let \(\mathcal H_L\) contain the classifiers obtained by thresholding \(\beta_0+\beta_1x_1+\beta_2x_2\) at zero, assigning class 1 at equality. Let \(\mathcal H_P\) add \(\beta_3x_1x_2\). Each coefficient ranges over a grid on \([-2,2]\). The primary step is \(1/4\), with \(1/2\) and \(1/8\) used for sensitivity checks. We normalize positive scalar multiples to the same primitive integer coefficient vector and merge the zero score with the positive constant. We retain distinct canonical vectors even if their predictions coincide on the observed rows. The three grids have 578, 4,034, and 29,378 linear candidates and 5,856, 76,256, and 1,085,440 product candidates, respectively. Setting \(\beta_3=0\) embeds the linear class in the product class.
+
+Let \(e(h)\) count training errors on \(n\) examples and \(e_j^*=\min_{h\in\mathcal H_j}e(h)\). The reference \(h_j^*\) minimizes training errors, then validation errors among training ties, then uses the first canonical coefficient vector in lexicographic order. For integer cap \(c\), let \(S_j(c)=\{h\in\mathcal H_j:e(h)\le c\}\). With excess tolerance \(\epsilon\in\{0,.01,.02,.04\}\), the class-relative cap is \(c_j=e_j^*+\lfloor n\epsilon\rfloor\). The common cap is \(c_L\) for both classes. The product reference remains fixed as its cap changes. We enumerate every candidate and apply the inclusive integer threshold.
+
+\subsection{Disagreement and Cap Decomposition}
+For an evaluation panel \(x_1',\ldots,x_m'\) and eligible reference \(h^*\in S\), let \(W(h)=\{i:h(x_i')\ne h^*(x_i')\}\). Following \citet{marx2020}, ambiguity and discrepancy are
+\begin{align}
+ A(S) &= \frac{1}{m}\left|\bigcup_{h\in S} W(h)\right|,\\
+ D(S;h^*) &= \frac{1}{m}\max_{h\in S}|W(h)|.
+\end{align}
+For binary predictions, a row is ambiguous exactly when both labels occur in \(S\). Ambiguity is therefore independent of which eligible reference we use. Discrepancy depends on the reference.
+
+Write \(A_j(c)=A(S_j(c))\). On the same evaluation inputs,
+\begin{equation}
+\begin{split}
+ A_P(c_L)-A_L(c_L)
+   ={}& [A_P(c_L)-A_P(c_P)]\\
+      &{}+[A_P(c_P)-A_L(c_L)].
+\end{split}
+\label{eq:decomposition}
+\end{equation}
+The first term on the right is ambiguity removed by tightening. The second is the class-relative contrast. With the same training labels and loss, nesting gives \(e_P^*\le e_L^*\) and \(S_L(c_L)\subseteq S_P(c_L)\). Thus the left side is nonnegative, and \(S_P(c_P)\subseteq S_P(c_L)\) makes the removal term nonnegative. The relative contrast can have either sign. The decomposition is algebraic and the ordering follows from set inclusion. We estimate the magnitudes and locations of disagreement empirically.
+
+\subsection{Data and Paired Comparisons}
+\paragraph{Synthetic design.}
+We draw two standard normal features with correlation 0.25 and a Bernoulli label with probability
+\[
+p_\gamma(x)=\sigma(b_\gamma+1.5x_1+x_2+\gamma x_1x_2).
+\]
+We choose \(b_\gamma\) by numerical integration and root finding to set population prevalence to 0.5. Each of 20 independent development draws contains 400 training and 400 validation observations. The classes share these observations, and strengths within each draw share features and label uniforms. All primary fits use the same independently generated 8,000 test inputs and clean labels. The primary cell uses \(\gamma=2\), zero label flips, \(\epsilon=.02\), and a quarter-step grid. A second independently generated evaluation panel holds the eligible sets and references fixed. We report paired, unadjusted 95\% Student \(t\) intervals across development draws, conditional on the evaluation panel.
+
+\paragraph{Credit Default.}
+We use the UCI Default of Credit Card Clients dataset \citep{yeh2009}, with 30,000 records. The main features are most recent repayment status (\texttt{PAY\_0}) and the logarithm of one plus the credit limit (\texttt{LIMIT\_BAL}). We use 20 seeded stratified 60/20/20 splits. In each split we standardize the main features with training means and standard deviations before forming the product. The splits overlap within one dataset. We report paired contrasts and observed ranges over these splits.
+
+\subsection{Search Audit}
+We audit both caps and all four tolerances on the new Credit splits at half- and quarter-step and on the primary synthetic panel at quarter-step with clean labels at \(\gamma=0,2\). For each case and class, we generate 40 uniform random permutations of its canonical candidates excluding the exact reference. The class-specific streams are independent. We screen nested prefixes against the exact cap and add the exact reference for free. Fixed counts are 20, 100, 400, or 1,600 proposals, clipped to the available class size. Fixed fractions are 1\%, 5\%, 25\%, and 100\%, rounded up. The known cap and reference isolate candidate coverage from optimum discovery.
+
+A feasible subset containing the reference lower-bounds each class's exact ambiguity and discrepancy. Longer prefixes retain previous witnesses, so each class's estimates are nondecreasing. Their difference can move in either direction. An opposite sign to the exact difference in integer disagreement counts is a strict reversal. A sampled tie with a nonzero exact difference is a missed ordering. Frequencies are descriptive over 40 paired orders for each of 20 splits or draws.
+
+\section{Results}
+\begin{table*}[t]
+\centering
+\caption{Primary comparisons with a 2 pp excess training-error tolerance on the quarter-step grid. Results are mean paired differences in percentage points. Synthetic brackets are paired 95\% \(t\) intervals conditional on the evaluation panel. Credit brackets are observed ranges over overlapping splits.}
+\label{tab:main}
+\begin{tabular}{lll}
+\toprule
+Setting & Contrast & Mean [lower, upper] \\
+\midrule
+\input{artifacts/main_table.tex}
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{artifacts/cap_policy.pdf}
+\caption{Exact ambiguity across tolerances on the primary synthetic panel at \(\gamma=2\). Each line averages the same 20 draws. The vertical gap between the product curves is the ambiguity removed by tightening.}
+\label{fig:caps}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.92\textwidth]{artifacts/disagreement_regions.png}
+\caption{Spatial distribution of ambiguity at the primary setting. Color shows mean ambiguity frequency across development draws and evaluation inputs within each bin. The cyan line is the Bayes decision boundary. Blank bins contain fewer than three evaluation points.}
+\label{fig:space}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.95\textwidth]{artifacts/sampling_reliability.pdf}
+\caption{Uniform fixed-count search on Credit, quarter-step and 2 pp tolerance. Left, mean sampled ambiguity and exact class means. Right, strict reversals and sampled ties relative to the exact positive class contrast. Each point uses 20 splits and 40 paired orders per split.}
+\label{fig:search}
+\end{figure*}
+
+\subsection{Changing the Cap Changes the Comparison}
+At the primary setting, the product class reduced mean training error from 26.02\% to 22.31\%. Clean test accuracy rose from 72.82\% to 75.94\%. Expected correctness under known label probabilities gave a similar gain of 3.08 pp [2.53, 3.62]. With \(\gamma=0\), the accuracy contrast was \(-0.05\) pp [\(-0.29\), 0.20].
+
+At the common cap, ambiguity rose from 28.07\% to 70.38\%. Tightening the product cap brought it to 39.08\%. The product class retained a mean 11.26\% of its common-cap candidates and 1.42\% of previously eligible linear candidates. Tightening removed ambiguity in all 20 draws, and relative-cap ambiguity was higher for the product in 16 draws. Table~\ref{tab:main} reports the paired effects in Equation~\ref{eq:decomposition}. The class-relative discrepancy gain was 2.14 pp [\(-1.72\), 5.99]. At the common cap with the linear reference fixed, discrepancy rose by 20.16 pp [17.51, 22.82].
+
+The ambiguity removed by tightening remained large across all four tested tolerances (Figure~\ref{fig:caps}). The relative contrast ranged from 1.41 pp at zero allowance, with an interval spanning zero, to 14.54 pp at a 4 pp allowance. On paired draws, the quarter-step relative contrast was 5.28 pp higher than at half-step. The next refinement changed it by 0.78 pp [\(-0.85\), 2.42]. The second evaluation panel preserved the pattern (Table~\ref{tab:grid}). Stronger simulated interactions coincided with larger clean accuracy gains and more ambiguity removed by tightening. The strength sweep also changes intrinsic uncertainty and boundary geometry.
+
+\subsection{Tightening Clears Disagreement Away from the Boundary}
+Define the near-boundary band by \(\lvert p_\gamma(x)-0.5\rvert\le 0.10\). Under class-relative caps, moving from linear to product increased ambiguity from 56.76\% to 95.50\% near the boundary and from 22.97\% to 29.06\% elsewhere. Within the product class, tightening reduced ambiguity by 4.50 pp within the near band and by 36.06 pp outside it. On average across draws, 98.11\% of rows that lost ambiguity were outside the band, which contains 84.93\% of the evaluation inputs. Figure~\ref{fig:space} shows the spatial pattern.
+
+
+
+\subsection{Equal Reference Fit Can Hide Differences in Ambiguity}
+On Credit, both classes attained equal training optima and produced identical held-out reference predictions on all 20 splits at both resolutions. Their mean test accuracy was 82.04\%, compared with 77.88\% for the majority baseline. Equal optima make the two cap policies coincide. At quarter-step and 2 pp tolerance, linear and product ambiguity averaged 21.65\% and 26.10\%. The expanded class had a positive gain across all splits (Table~\ref{tab:main}). The example uses two features and an observational label.
+
+\subsection{Incomplete Search Can Reverse the Ordering}
+On quarter-step Credit, the sampled ambiguity ordering reversed in 453/800, 579/800, and 702/800 paired orders at 100, 400, and 1,600 additional candidates per class (Figure~\ref{fig:search}). At 400 proposals, mean underestimation was 8.75 pp for linear and 15.83 pp for product. Both classes' estimates improved as the count grew. From 100 to 1,600 proposals, the linear estimate recovered more ambiguity than the product estimate, widening the difference in underestimation.
+
+At 400 proposals, the search visited 9.92\% of the linear nonreference candidates and 0.52\% of the product candidates. The product class had more eligible candidates in total, but their share of its nonreference universe averaged 1.15\%, compared with 2.12\% for linear. The mean numbers of accepted proposals, excluding the supplied reference, were 4.62 and 8.53, respectively. Accepted candidates can also repeat an observed prediction pattern.
+
+At 25\% coverage, the protocol used 1,009 linear and 19,064 product proposals and recovered Credit's ambiguity ordering in all 800 trials. The synthetic relative-cap comparison at \(\gamma=2\) still reversed in 71/800 trials at that fraction. Equal fractions can reduce a coverage imbalance, with different proposal counts and no guarantee of recovering the ordering.
+
+
+
+\section{Discussion and Limitations}
+A common cap measures which disagreements become attainable when a model family expands at the same fit threshold. Class-relative caps measure which disagreements remain close to each family's best fit. The 31.30 pp reduction in the primary experiment quantifies how much these questions can diverge.
+
+The estimates depend on the 0--1 loss, coefficient grammar, training draws, and held-out inputs. Agreement across grids is evidence within the specified finite grammars. Finer grids can add disagreement witnesses and lower the empirical optimum. Convergence to an unrestricted continuous class remains open. Sharing evaluation inputs pairs the synthetic comparisons while conditioning their uncertainty on one panel. The second panel checks sensitivity to that choice while holding development draws fixed. Credit split ranges describe one dataset with dependent partitions and a restricted feature pair. The outcome is predictive variation. Credit's causal structure, fairness, and explanation quality remain outside its scope.
+
+The search audit isolates candidate undercoverage by supplying exact thresholds and references. Practical searches can also misestimate the optimum or propose candidates nonuniformly. The reversal frequencies describe the tested scheme. Reporting absolute caps and search coverage makes the corresponding empirical comparisons interpretable.
+
+\section{Conclusion}
+In these nested finite classes, adding a useful interaction increased ambiguity under a shared training-error cap. Anchoring each class to its own optimum removed most of that increase while leaving a positive relative contrast at the primary tolerance. Cap tightening cleared ambiguity mainly away from the true boundary. Uniform incomplete search sometimes recovered the opposite class ordering even as both estimates moved toward their exact values.
+
+\section*{Impact Statement}
+The method audits predictions that are sensitive to model selection among near-optimal classifiers. The Credit analysis illustrates the audit on a public benchmark. Deployment suitability and subgroup effects require separate evaluation.
+
+\section*{AI Assistance}
+OpenAI Codex assisted with experimental implementation, validation, literature synthesis, and manuscript preparation.
+
+\bibliographystyle{icml2026}
+\bibliography{references}
+\onecolumn
+\appendix
+
+\section{Grid, Panel, and Interaction Sensitivity}
+\label{app:grid}
+\begin{table}[!ht]
+\centering
+\caption{Primary synthetic contrasts across grids and evaluation panels. Brackets are conditional paired 95\% \(t\) intervals across the same 20 development draws. Units are pp.}
+\label{tab:grid}
+\begin{tabular}{lcccc}
+\toprule
+Grid and panel & Accuracy gain & Common gain & Removed by tightening & Relative gain \\
+\midrule
+\input{artifacts/grid_table.tex}
+\end{tabular}
+\end{table}
+At quarter-step and 2 pp tolerance, clean accuracy gains over \(\gamma=0,0.5,1,1.5,2\) were \(-0.05, 0.13, 0.89, 1.68, 3.12\) pp. Ambiguity removed by tightening was \(5.91, 9.59, 15.08, 25.14, 31.30\) pp, respectively. The change in accuracy gain from \(\gamma=0\) to \(2\) was 3.16 pp [2.62, 3.71]. The change in relative ambiguity gain was 5.61 pp [\(-0.73\), 11.95]. On the primary panel, Bayes expected accuracy ranged from 77.05\% to 77.90\% across the five conditions.
+
+At half-step on Credit the mean ambiguity gain at 2 pp was 5.54 pp, with an observed split range of [3.17, 8.73]. At zero tolerance the mean Credit ambiguity gain was below 0.03 pp at both steps.
+
+\section{Training-Label Noise}
+\begin{table}[!ht]
+\centering
+\caption{Ambiguity change (pp) from zero to 30\% independent flips at a nominal 2 pp relative tolerance. Brackets are paired 95\% \(t\) intervals across draws after averaging the two masks within each draw.}
+\label{tab:noise}
+\begin{tabular}{lrr}
+\toprule
+Condition & Fixed allowance & Scaled allowance \\
+\midrule
+\input{artifacts/noise_table.tex}
+\end{tabular}
+\end{table}
+We apply symmetric flips to training labels at rates \(q\in\{0,.05,.15,.30\}\), preserving clean validation and evaluation labels. We use two independent flip masks per draw, nested over rates within each mask. With independent symmetric flips, conditioning on whether a label flips gives \(R_q(h)=q+(1-2q)R_0(h)\) for population 0--1 risk. Scaling the tolerance by \(1-2q\) preserves the corresponding population excess-risk allowance for \(q<.5\) \citep{semenova2023}. Empirical loss and membership can also change. At \(q=.30\) and \(n=400\), the fixed 2 pp rule admits 8 additional errors and the scaled rule admits 3 after flooring.
+
+Table~\ref{tab:noise} shows that the endpoint contrast is sensitive to the cap. For linear classifiers at \(\gamma=0\), ambiguity increased by 2.86 pp [0.74, 4.99] even at zero tolerance. At \(q=.30\), their set had 28.82\% mean Jaccard overlap with the clean set at fixed 2 pp allowance. The references under two masks disagreed on 12.94\% of the test inputs at \(\gamma=0\), a between-fit metric. The fixed-allowance noise-by-interaction ambiguity contrasts were 5.89 pp [\(-0.64\), 12.43] for linear and \(-0.73\) pp [\(-7.90\), 6.44] for product.
+
+\clearpage
+\section{Additional Search Results}
+\begin{table}[!ht]
+\centering
+\caption{Quarter-step Credit search at a 2 pp tolerance. Each row uses 800 paired orders. Counts exclude the free exact reference. The class means at full coverage are the exact means.}
+\label{tab:search}
+\begin{tabular}{lrrrr}
+\toprule
+Budget rule & Proposals L/P & Mean ambiguity L/P (\%) & Strict reversals & Sampled ties \\
+\midrule
+\input{artifacts/search_table.tex}
+\end{tabular}
+\end{table}
+Table~\ref{tab:search} gives the count and fractional budgets. At 400 proposals, the linear and product 90th-percentile ambiguity gaps were 12.97 and 19.35 pp. A practical tie band of 0.5 pp still yielded 548/800 ambiguity reversals. Mean discrepancy underestimation was 1.17 and 1.35 pp, respectively, with 271/800 strict reversals. In the quarter-step synthetic primary cell, 400 proposals reversed the ambiguity ordering in 483/800 relative-cap searches and 0/800 common-cap searches.
+
+\section{Implementation and Reproduction}
+The implementation scores models in batches, packs predicted labels into bit vectors, and uses integer error counts for thresholds. Ambiguity uses the union of disagreement masks and discrepancy uses the largest Hamming distance to the reference. Canonicalization uses integer greatest common divisors. Observational duplicates can be counted separately as unique joint vectors on training, validation, and evaluation rows.
+
+The protocol fixes development seeds 29201--29220, synthetic evaluation seeds 29301 and 29302, and Credit split seeds 29401--29420. Pilot cases are bridge checks and are excluded from Phase 2 estimates. Phase 2 archives per-cell integer counts, eligible candidate IDs, ambiguity masks, reference predictions, split row IDs, and per-budget sampled counts. The reproduction guide identifies the frozen configurations and commands for rebuilding the exhibits.
+
+Validation checked 9,856 exact cells and 204,800 paired search rows. Separate dense re-enumeration audited 140 exact cells, including an eighth-step fit, and independently replayed 576 paired searches from proposal seeds. The runner records full coverage using the exact endpoint. Independent replay verifies the sampled path on selected cases, including full coverage. A clean rerun reproduced the raw outputs and the Phase 2 derived tables and figures.
+
+\end{document}
