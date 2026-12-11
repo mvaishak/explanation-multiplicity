@@ -1,0 +1,41 @@
+{
+  "status": "STOP 3 approved frozen configuration, November 27 2026",
+  "confirmatory": {
+    "synthetic_training_seeds_inclusive": [31001, 31100],
+    "replicates": 100,
+    "evaluation_seed": 31101,
+    "evaluation_n": 8000,
+    "integration_seeds": [31201, 31301],
+    "integration_n_per_panel": 400000,
+    "gammas": [0, 2],
+    "noise": 0,
+    "train_n": 400,
+    "validation_n": 400,
+    "rho": 0.25,
+    "prevalence": 0.5,
+    "linear_signal": [1.5, 1.0],
+    "grid_radius": 8,
+    "coefficient_step": 0.25,
+    "epsilon_bp": 200,
+    "tau_normalized": 0.000001,
+    "score_sd_ddof": 0,
+    "baseline": "training_feature_mean",
+    "conditioning": "training_selected_linear_reference_label",
+    "feature_weights": [0.5, 0.5],
+    "credit_split_seeds_inclusive": [29401, 29420]
+  },
+  "pilot": {
+    "training_seeds_inclusive": [31401, 31405],
+    "evaluation_seed": 31451,
+    "integration_seeds": [31461, 31462]
+  },
+  "reserved_archived": {
+    "synthetic_pilot_seeds_inclusive": [29101, 29105],
+    "pilot_evaluation_seed": 29106,
+    "credit_pilot_seed": 29107,
+    "phase2_synthetic_seeds_inclusive": [29201, 29220],
+    "phase2_evaluation_seeds": [29301, 29302],
+    "phase2_credit_seeds_inclusive": [29401, 29420],
+    "phase2_search_master_seed": 29501
+  }
+}

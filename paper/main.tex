@@ -1,234 +1,184 @@
 \documentclass{article}
-\usepackage{microtype}
-\usepackage{graphicx}
-\usepackage{booktabs}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb,xcolor}
 \usepackage[hyperfootnotes=false]{hyperref}
-\usepackage[preprint]{icml2026}
-\usepackage{amsmath,amssymb}
-
-\icmltitlerunning{Training-Error Caps and Predictive Multiplicity}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\dblfloatpagefraction}{0.7}
+\usepackage[accepted]{icml2024}
+\makeatletter\renewcommand{\ICML@appearing}{}\makeatother
+\hypersetup{pdfsubject={DSC 291 course project},pdfauthor={Vaishak Menon}}
+\icmltitlerunning{Feature interactions and attribution disagreement}
 \begin{document}
-\twocolumn[
-\icmltitle{How Training-Error Caps Shape Predictive Multiplicity Across Nested Classifiers}
-\begin{icmlauthorlist}
-\icmlauthor{Vaishak Menon}{ucsd}
-\end{icmlauthorlist}
+\twocolumn[\icmltitle{Feature Interactions and Attribution Disagreement in Finite Classifier Families}
+\begin{icmlauthorlist}\icmlauthor{Vaishak Menon}{ucsd}\end{icmlauthorlist}
 \icmlaffiliation{ucsd}{University of California San Diego}
-\icmlcorrespondingauthor{Vaishak Menon}{vamenon@ucsd.edu}
-\icmlkeywords{predictive multiplicity, Rashomon sets, interpretable machine learning}
-\vskip 0.3in
-]
+\icmlcorrespondingauthor{Vaishak Menon}{vamenon@ucsd.edu}\vskip .3in]
 \printAffiliationsAndNotice{}
-
 \begin{abstract}
-Comparisons of predictive multiplicity depend on which models count as near-optimal and how thoroughly those models are searched. We enumerate two nested finite classifier classes that differ by one interaction feature, comparing a shared absolute training-error cap with class-relative caps. Across 20 synthetic draws at the primary setting, representing the interaction in the data generator improved clean test accuracy by 3.12 percentage points and increased ambiguity by 42.31 points under the common cap. Tightening the expanded class's cap removed 31.30 points of ambiguity, leaving an 11.01-point increase. On a restricted Credit Default task, uniform search at 400 proposals per class reversed the exact ambiguity ordering in 579 of 800 paired searches. These estimates describe the tested finite grids, data, and proposal scheme.
+Classifiers that fit the same data equally well can explain the same prediction differently. I study when this happens in a small, fully enumerable setting: two-feature linear classifiers, the same classifiers with a bilinear interaction term, and a control that instead adds an independent nuisance feature. For each family I enumerate every candidate on a coefficient grid, keep those within a fixed training-error allowance of the family's best, and compute Integrated Gradients (IG) against a training-mean baseline. Across 100 synthetic runs, two eligible Interaction models that predict the same class give an original feature opposite IG signs 6.65\% of the time; for Linear and Nuisance the rate is zero. Closed-form IG explains why: the interaction term makes each feature's attribution depend on the other feature, so its sign flips along a line set by the coefficients, even when every main coefficient is positive. The Nuisance control raises predictive ambiguity without changing these signs, so disagreement in predictions and disagreement in explanations are distinct. On real credit data, Interaction models again disagree more than Linear ones (21.6\% versus 15.0\%). An explanation of one selected model can therefore hide how equally good alternatives use the same features.
 \end{abstract}
-
 \section{Introduction}
-Two classifiers can have similar validation accuracy while assigning different labels to the same individual. Predictive multiplicity quantifies how often model selection can change predictions among models that fit nearly equally well \citep{marx2020}.
+A model is usually explained only after it has been selected. Yet many models can fit the same data about equally well, an observation \citet{breiman2001} called the Rashomon effect. Such models can make different predictions, which \citet{marx2020} call predictive multiplicity, and they can explain a prediction differently even when they agree on it \citep{brunet2022,laberge2023}. When that happens, the explanation a user sees describes one acceptable model, not the data.
 
-Adding the product of two predictors to a linear score lets the effect of each predictor depend on the other. This can improve fit when the label mechanism includes an interaction. Comparing multiplicity across the two classes requires deciding which alternatives qualify.
+Table~\ref{tab:example} shows a concrete pair from this study. Both classifiers make 88 training errors and predict class zero for the same input, yet their normalized IG values for the second feature are $-0.0411$ and $+0.0725$. One says the feature pushed the score down relative to the baseline; the other says it pushed the score up. (The sign describes a baseline-relative contribution to the score, not a causal effect.)
 
-A \textbf{common absolute cap} asks what disagreement the larger class permits at the same minimum acceptable training performance. Because the larger class contains the smaller one, all previously eligible models remain available and ambiguity can only stay fixed or increase. \textbf{Class-relative caps} ask what disagreement each class permits among models close to its own best fit. When the product class achieves lower training error, the same excess allowance yields a stricter absolute cap and can remove candidates admitted at the common cap. The two policies answer different model-selection questions.
+This pair is not an accident. For a linear score, the IG of feature $j$ is $\beta_j(x_j-b_j)$, so its sign is fixed once the sign of $\beta_j$ is: if every eligible model agrees on that sign, their explanations cannot disagree. A bilinear term changes this. The attribution of $x_1$ becomes $(x_1-b_1)[\beta_1+\tfrac12\beta_3(x_2+b_2)]$, which changes sign at $x_2=-2\beta_1/\beta_3-b_2$. Eligible models with different ratios $\beta_1/\beta_3$ put this line in different places, and points between the lines receive opposite signs. The remaining question is empirical: once eligibility is enforced, how much of the data falls in that band?
 
-For illustration, suppose the best linear and product classifiers have training errors of 26\% and 22\%. With a 2 percentage-point allowance, a common cap anchored to the linear optimum admits models with up to 28\% error in either class. Class-relative caps keep the 28\% limit for linear but lower the product limit to 24\%. A product model with 27\% error counts in only the common-cap comparison.
+I answer it by exact enumeration over finite coefficient grids, which removes search error from the comparison. Linear is the baseline; Interaction adds $x_1x_2$; Nuisance adds an independent feature with the same marginal distribution as $x_1x_2$, matching Interaction's extra coefficient and candidate count. The contributions are:
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item An exact three-family comparison in which eligible Interaction models that share a prediction disagree on original-feature IG signs 6.65\% of the time (6.95\% even where every eligible Interaction model predicts the same class), against zero for Linear and Nuisance in the primary setting.
+\item Closed-form IG for each family that predicts where sign flips occur, checked against a worked eligible pair and the spatial pattern in Figure~\ref{fig:space}.
+\item A separation of prediction and explanation disagreement: Nuisance raises predictive ambiguity by 7.4 percentage points over Linear without changing original-feature signs.
+\item Sensitivity analyses over the eligibility rule, the data generator, and the grid, plus a real-data comparison on UCI Credit in which Interaction again disagrees more than Linear (+6.58 percentage points), and in which Linear itself disagrees once eligible coefficients differ in sign.
+\end{itemize}
 
-We ask how these cap policies change measured ambiguity after a classifier gains an interaction feature, and how reliably incomplete search recovers that comparison. We (1) quantify the common-cap change, the reduction from tightening, and the remaining class-relative gap on paired draws, (2) use exact finite-class measurements to locate changes in ambiguity relative to a known Bayes boundary, and (3) measure ranking errors from uniform search at equal counts and equal fractions of differently sized classes.
+\section{Related work}
+\citet{marx2020} define ambiguity over near-optimal classifiers as the share of points at which a good model differs from a reference prediction. \citet{hsu2022} study predictive multiplicity for probabilistic classifiers, while \citet{damour2022} describe underspecification in which predictors satisfying standard validation criteria differ on downstream behavior. This study uses reference-based ambiguity and label-conditioned attribution signs.
 
-\section{Background and Related Work}
-\citet{marx2020} introduce hard-label ambiguity and discrepancy and develop exact integer-programming methods. They show that an ad hoc pool of penalized logistic models can substantially understate multiplicity. Our search audit extends that comparison empirically. We hold exact caps and references fixed and measure how often partial searches of two nested finite classes reverse their exact ordering. \citet{hsu2022} introduce an information-theoretic measure for probability outputs and discuss the underestimation that follows from incomplete sets. Later work develops dropout-based exploration for neural networks or analyzes sampling barriers for extreme predictions in regression \citep{hsu2024,nguyen2026}. Our reversal rates concern a uniform candidate proposal scheme.
+Variable importance can vary among well-performing models. \citet{fisher2019} use model class reliance to bound variable importance across such models, and \citet{dong2020} study variable-importance clouds for the set of good models. \citet{ewald2026} construct CASHomon sets across model classes and hyperparameters and compare global permutation importance. Here I use training-error thresholds and local IG signs.
 
-\citet{watsondaniels2023} bound the variation in predicted probabilities under a loss constraint and study its concentration near decision boundaries and outliers. We measure variation in binary labels and ask which areas lose ambiguity when the error cap tightens. \citet{brunet2022} study explanatory multiplicity, including differences in local attributions among models with similar predictive performance. Our outcome is label disagreement. SHAP values and explanation stability are outside our evaluation.
+\citet{laberge2023} examine attribution-sign consensus across a Rashomon set, including a condition on the common sign of a prediction gap. The exact relationship between their consensus condition and the strict opposite-sign measure here is given in Appendix~\ref{app:consensus}.
 
-\citet{fisher2019} distinguish relative and absolute loss constraints for model class reliance. \citet{ewald2026} compare near-optimal sets anchored at a cross-family optimum with within-class tree sets and discuss how changing the reference changes eligibility. Their comparison uses multiple families and measures probabilistic disagreement. We use a subtraction identity to isolate the cap change, holding data, 0--1 loss, and the expanded class fixed while measuring exact hard-label ambiguity on the same inputs.
+\citet{brunet2022} measure contradicting directions among top-$k$ Shapley explanations over model pairs and report explanation disagreement with high predictive agreement. The pairwise opposite-sign probability adapts that direction comparison for each original feature, using uniform draws with replacement from a finite eligible set and no top-$k$ selection. Their ridge analysis links coefficient signs to linear Shapley signs under its stated loss and regularization. \citet{krishna2024} instead examine disagreement among explanation methods for a given model, a different source of variation. I use straight-path IG as defined by \citet{sundararajan2017} and hold that attribution method fixed. With one fixed baseline, IG for these scores coincides with single-reference Shapley values, the quantity that SHAP averages over a background distribution \citep{lundberg2017}. \citet{kumar2020} show that Shapley-based attributions depend on choices such as the reference distribution, so I report signs under one declared baseline rather than as properties of the data.
 
 \section{Methodology}
-\subsection{Finite Classes and Eligibility}
-Let \(\mathcal H_L\) contain the classifiers obtained by thresholding \(\beta_0+\beta_1x_1+\beta_2x_2\) at zero, assigning class 1 at equality. Let \(\mathcal H_P\) add \(\beta_3x_1x_2\). Each coefficient ranges over a grid on \([-2,2]\). The primary step is \(1/4\), with \(1/2\) and \(1/8\) used for sensitivity checks. We normalize positive scalar multiples to the same primitive integer coefficient vector and merge the zero score with the positive constant. We retain distinct canonical vectors even if their predictions coincide on the observed rows. The three grids have 578, 4,034, and 29,378 linear candidates and 5,856, 76,256, and 1,085,440 product candidates, respectively. Setting \(\beta_3=0\) embeds the linear class in the product class.
+\subsection{Finite classifier families}\label{sec:families}
+I compare a linear score with two extensions. Interaction lets the contribution of one original feature depend on the other. Nuisance adds an independent input $z$. For $x=(x_1,x_2)$, the scores are
+\begin{align}f_L(x)&=\beta_0+\beta_1x_1+\beta_2x_2,\nonumber\\ f_I(x)&=f_L(x)+\beta_3x_1x_2,\label{eq:scores}\\f_N(x,z)&=f_L(x)+\beta_3z.\nonumber\end{align}
+Each classifier predicts $h_f=\mathbf1[f\geq0]$. The coefficient grid is $\{-2,-1.75,\ldots,2\}^d$, with $d=3$ for Linear and $d=4$ for Interaction and Nuisance. Positive multiples are collapsed into unique candidates; Appendix~\ref{app:enumeration} gives the canonicalization and constant-score rules. The resulting universes have 4,034 Linear and 76,256 Interaction or Nuisance candidates. Enumeration identifies every candidate that meets the error threshold, avoiding an incomplete search within this finite grid. I weight unique candidates equally. This choice depends on the grid; it defines neither a posterior distribution nor a continuous Rashomon volume.
 
-Let \(e(h)\) count training errors on \(n\) examples and \(e_j^*=\min_{h\in\mathcal H_j}e(h)\). The reference \(h_j^*\) minimizes training errors, then validation errors among training ties, then uses the first canonical coefficient vector in lexicographic order. For integer cap \(c\), let \(S_j(c)=\{h\in\mathcal H_j:e(h)\le c\}\). With excess tolerance \(\epsilon\in\{0,.01,.02,.04\}\), the class-relative cap is \(c_j=e_j^*+\lfloor n\epsilon\rfloor\). The common cap is \(c_L\) for both classes. The product reference remains fixed as its cap changes. We enumerate every candidate and apply the inclusive integer threshold.
+\subsection{Model eligibility}
+The family-specific threshold allows errors relative to each family's best training performance. The shared threshold uses Linear's best performance for every family. Let $E_m(f)$ count errors among $m$ training labels and $e_F^*=\min_{f\in F}E_m(f)$. The allowance $\epsilon=0.02$ admits $\lfloor\epsilon m\rfloor$ more errors, or eight when $m=400$. Define
+\begin{align}\label{eq:sets}S_F^{\rm rel}&=\{f\in F:E_m(f)\leq e_F^*+\lfloor\epsilon m\rfloor\},\\ S_F^{\rm com}&=\{f\in F:E_m(f)\leq e_L^*+\lfloor\epsilon m\rfloor\}.\nonumber\end{align}
+Both augmented families contain Linear at $\beta_3=0$. Thus $e_I^*,e_N^*\leq e_L^*$ and $S_L^{\rm rel}\subseteq S_I^{\rm com},S_N^{\rm com}$. A shared threshold fixes the absolute requirement; a family-specific threshold follows each family's own optimum. Among models with the lowest training error, the reference minimizes validation errors, with the first canonical ID breaking remaining ties. The Linear reference supplies the shared evaluation label used below.
 
-The Phase 2 protocol sets the primary tolerance to \(\epsilon=.02\), a small nonzero allowance of exactly eight extra errors on 400 synthetic training examples. At zero tolerance, each relative-cap set contains only its exact minimizers, while the common cap equals the linear minimum error count. We also examine 1 and 4 percentage points to see how the comparison changes as more errors are allowed. These are experimental operating points.
+Predictive ambiguity $A(S)$ is the fraction of evaluation points where some eligible model predicts differently from the selected reference, following \citet{marx2020}. Appendix~\ref{app:cap} gives the earlier decomposition of ambiguity under the two thresholds.
 
-\subsection{Disagreement and Cap Decomposition}
-For an evaluation panel \(x_1',\ldots,x_m'\) and eligible reference \(h^*\in S\), let \(W(h)=\{i:h(x_i')\ne h^*(x_i')\}\). Following \citet{marx2020}, ambiguity and discrepancy are
-\begin{align}
- A(S) &= \frac{1}{m}\left|\bigcup_{h\in S} W(h)\right|,\\
- D(S;h^*) &= \frac{1}{m}\max_{h\in S}|W(h)|.
-\end{align}
-For binary predictions, a row is ambiguous exactly when both labels occur in \(S\). Ambiguity is therefore independent of which eligible reference we use. Discrepancy depends on the reference.
+\subsection{Integrated Gradients}\label{sec:measures}
+Integrated Gradients (IG) measures each feature's contribution to the change in score between an input and a baseline. I use the vector $b$ of training-feature means as the baseline, with training mean $b_z$ for Nuisance. It integrates each score gradient along the straight path from $b$ to the evaluation point \citep{sundararajan2017}. With $\Delta_j=x_j-b_j$, exact integration gives
+\begin{align}\label{eq:ig}\mathrm{IG}^{L}_j&=\beta_j\Delta_j,\quad j\in\{1,2\},\nonumber\\\mathrm{IG}^{I}_1&=\Delta_1[\beta_1+\tfrac12\beta_3(x_2+b_2)],\\\mathrm{IG}^{I}_2&=\Delta_2[\beta_2+\tfrac12\beta_3(x_1+b_1)],\nonumber\\\mathrm{IG}^{N}_j&=\beta_j\Delta_j,\quad\mathrm{IG}^{N}_z=\beta_3(z-b_z).\nonumber\end{align}
+For Interaction, the factor multiplying $\Delta_1$ depends on $x_2$ and its baseline; the second feature has the symmetric dependence. This gives the cross term a direct route to a sign change.
 
-Write \(A_j(c)=A(S_j(c))\). On the same evaluation inputs,
-\begin{equation}
-\begin{split}
- A_P(c_L)-A_L(c_L)
-   ={}& [A_P(c_L)-A_P(c_P)]\\
-      &{}+[A_P(c_P)-A_L(c_L)].
-\end{split}
-\label{eq:decomposition}
-\end{equation}
-The left side of Equation~\ref{eq:decomposition} is the \textbf{common-cap gain}, the change from linear to product at the same absolute error cap. The first term on the right is the \textbf{removal from tightening}, the ambiguity that disappears within the product class when it must meet its own cap. The last term is the \textbf{class-relative difference}, the change from linear to product when each class uses its own optimum.
+The raw IG attributions sum to $f(x)-f(b)$, including $z$ for Nuisance. Before comparing signs, I normalize each attribution by its model's training-score standard deviation ($\mathrm{ddof}=0$); constant scores have zero IG and a safe divisor of one. A normalized value is positive above $\tau=10^{-6}$, negative below $-\tau$, and otherwise zero. These signs describe baseline-relative score changes, not causal effects or probability changes.
 
-On the same training data and loss, nesting gives \(e_P^*\le e_L^*\) and \(S_L(c_L)\subseteq S_P(c_L)\), so the common-cap gain is nonnegative. Since \(c_P\le c_L\), tightening also gives a nonnegative removal term. The relative comparison can have either sign when the optima differ. When they tie, the relative and common comparisons coincide. We measure the size of each term. The common-cap gain counts the effect of making product classifiers available at the shared threshold, whether or not the underlying label mechanism includes an interaction.
+\subsection{Attribution disagreement}
+The pairwise measure asks: if I draw two eligible models predicting the required class, how often do their attribution signs oppose each other? Positive and negative values beyond the tolerance count as opposite signs; numerical zeros form a third category.
 
-\subsection{Data and Paired Comparisons}
-\paragraph{Synthetic design.}
-We draw two standard normal features with correlation 0.25 and a Bernoulli label with probability
-\[
-p_\gamma(x)=\sigma(b_\gamma+1.5x_1+x_2+\gamma x_1x_2).
-\]
-We choose \(b_\gamma\) by numerical integration and root finding to set population prevalence to 0.5. Each of 20 independent development draws contains 400 training and 400 validation observations. The classes share these observations, and strengths within each draw share features and label uniforms. All primary fits use the same independently generated 8,000 test inputs and clean labels. The primary cell uses \(\gamma=2\), zero label flips, \(\epsilon=.02\), and a quarter-step grid. A second evaluation panel uses the same sets and references. We report paired, unadjusted 95\% Student \(t\) intervals across development draws, conditional on the evaluation panel.
+Let $a(x)$ be the training-selected Linear reference label and $C_F(x)=\{f\in S_F:h_f(x)=a(x)\}$. On a point with nonempty $C_F(x)$, let $p_{Fj+}$ and $p_{Fj-}$ be fractions of eligible models with strictly positive and negative normalized $\mathrm{IG}_j$. Two uniform independent draws with replacement have opposite strict signs with probability
+\begin{equation}\label{eq:pair}D_{Fj}(x)=2p_{Fj+}(x)p_{Fj-}(x).\end{equation}
+Pairwise disagreement measures how common an opposing pair is, rather than the fraction of points that admit any opposing pair. Existential disagreement asks only whether both signs occur: $X_{Fj}(x)=\mathbf1[p_{Fj+}>0\land p_{Fj-}>0]$. I average the two original features equally, then matched points within seed, then seeds equally. Nuisance $\mathrm{IG}_z$ is separate. Zero strict disagreement permits different magnitudes and zero signs. For these scores and a fixed baseline, IG equals single-reference Shapley attribution; Appendix~\ref{app:example} derives the marginal averages. Undefined conditioned subsets are never counted as zero.
 
-\paragraph{Credit Default.}
-We use 30,000 records from UCI Default of Credit Card Clients \citep{yeh2009}. The frozen pilot protocol specifies two predictors, recent repayment status (\texttt{PAY\_0}) and the logarithm of one plus the credit limit (\texttt{LIMIT\_BAL}). The Phase 2 protocol retains this pair before running the new splits. The two-predictor design makes exhaustive enumeration feasible. The project record gives no feature-pair screening history or selection rationale beyond specifying the pair.
+Three-family contrasts require nonempty $C_F(x)$ in every family. Predictive ambiguity uses each full eligible set and the entire panel. Within-Interaction unanimity uses points where every eligible Interaction model predicts the same label, without three-family matching.
 
-We use 20 seeded, stratified 60/20/20 splits. Within each split we standardize both predictors using training means and standard deviations before forming the product. We report paired contrasts and observed ranges across splits. The partitions overlap and describe variability within this dataset.
+\section{Experimental design}\label{sec:design}
+Synthetic $(x_1,x_2)$ are standard normal with correlation $0.25$. Labels follow $\mathrm{Bernoulli}(\sigma(b_\gamma+1.5x_1+x_2+\gamma x_1x_2))$, where $b_\gamma$ is calibrated to prevalence $0.5$. I test $\gamma\in\{0,2\}$. The independent nuisance $z$ is the product of a second correlated normal pair with the same correlation. It matches the marginal distribution of $x_1x_2$ and is independent of the label by construction. This control matches the added coefficient and candidate count, but does not establish matched effective complexity or attribution structure.
 
-\subsection{Search Audit}
-We audit both caps and all four tolerances on the new Credit splits at half- and quarter-step and on the primary synthetic panel at quarter-step with clean labels at \(\gamma=0,2\). For each case and class, we generate 40 uniform random permutations of its canonical candidates excluding the exact reference. The class-specific streams are independent. We screen nested prefixes against the exact cap and add the exact reference for free. Fixed counts are 20, 100, 400, or 1,600 proposals, clipped to the available class size. Fixed fractions are 1\%, 5\%, 25\%, and 100\%, rounded up. The known cap and reference isolate candidate coverage from optimum discovery.
+The primary analysis has 100 paired training seeds, each with 400 training and 400 validation rows. Generator conditions share features and label uniforms within seed. No artificial label flips are applied in the primary analysis. All use one fixed 8,000-point evaluation panel. I exactly enumerate quarter-step grids under both cap policies. Per-seed differences are paired before descriptive, unadjusted 95\% Student $t$ intervals. These intervals condition on the fixed panel. No formal hypothesis tests were conducted.
 
-A feasible subset containing the reference lower-bounds each class's exact ambiguity and discrepancy. Longer prefixes retain previous witnesses, so each class's estimates are nondecreasing. Their difference can move in either direction. An opposite sign to the exact difference in integer disagreement counts is a strict reversal. A sampled tie with a nonzero exact difference is a missed ordering. Frequencies are descriptive over 40 paired orders for each of 20 splits or draws.
+I also use 20 seeded stratified 60/20/20 splits of the 30,000-row UCI Default of Credit Card Clients data \citep{yeh2009}. The predictors are repayment status (\texttt{PAY\_0}) and $\log(1+\texttt{LIMIT\_BAL})$, standardized using training-split statistics before forming their product. On each split I enumerate Linear and Interaction with the same grid and allowance; Nuisance was not run. With 18,000 training rows the allowance admits 360 extra errors. Splits overlap, so I treat this feature pair as one illustration, not as a representative real-data setting.
 
-\section{Results}
-\begin{table*}[t]
-\centering
-\caption{Primary comparisons at a 2 pp allowance on the quarter-step grid. Values are mean paired differences in percentage points. The panels distinguish conditional synthetic 95\% \(t\) intervals from Credit split ranges. Credit ranges describe the observed overlapping splits.}
-\label{tab:main}
-\begin{tabular}{lll}
-\toprule
-Setting & Contrast & Mean [lower, upper] \\
-\midrule
-\input{artifacts/main_table.tex}
-\end{tabular}
-\end{table*}
+For a separate eligibility check, candidate risks average two Monte Carlo panels of 400,000 draws each. For each draw, the known synthetic label probability contributes $p(x)$ when the classifier predicts zero and $1-p(x)$ when it predicts one; averaging these losses estimates classification risk. Estimated population eligibility uses each family's minimum estimated risk plus $0.02$; intersection eligibility requires both training-relative and estimated population membership. Comparison across these policies uses points matched under all nine family-by-policy sets. Panel agreement measures numerical stability, not accuracy against exact population risk. An exploratory grid uses $\{-2,-1.5,\ldots,2\}^d$ at half-step and reuses archived training samples with grid-specific references and matched points; a comparison using the same quarter-step reference and common evaluation points separates that conditioning change.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{artifacts/cap_policy.pdf}
-\caption{Mean exact ambiguity across 20 paired synthetic draws at \(\gamma=2\). The tolerance is excess training error above the selected cap anchor. The linear curve uses the linear optimum under either policy. At the common cap the product class contains every eligible linear classifier, so its curve cannot fall below the linear curve. The gap between the two product curves is the ambiguity removed by tightening.}
-\label{fig:caps}
-\end{figure}
+\begin{figure*}[t]\centering\includegraphics[width=.86\textwidth]{artifacts/seed31001_feature_space_simple.pdf}\caption{One run (seed 31001, $\gamma=2$): predictions and attribution signs across 8,000 evaluation points. Dark points indicate ambiguity in (a) and unanimity in (d); these panels are exact complements. Panels (b,c) show pairwise opposite-sign probabilities for each original feature among eligible Interaction models predicting the Linear reference's class. Red crosses mark points with no such model. IG uses the training-mean baseline, score-SD normalization, and tolerance $10^{-6}$. The dashed curve is the Bayes boundary. Appendix~\ref{app:spatial} retains the detailed version with analytical zero crossings.}\label{fig:space}\end{figure*}
+\section{Results}\label{sec:results}
+\subsection{Opposing signs despite shared predictions}
+Table~\ref{tab:primary} gives the main result. Among eligible models that predict the Linear reference's class, Interaction models give an original feature opposite IG signs 6.65\% of the time; Linear and Nuisance never do. Both planned contrasts therefore equal $+6.65$ percentage points [6.33, 6.98]. They use the points where all three families have such a model, about 7,821 of 8,000 per seed (98\%).
+\begin{table*}[t]\centering\small\caption{Primary synthetic results: $\gamma=2$, family-specific error threshold, quarter-step grid, 2 percentage point allowance. Pairwise values average the two original features on points nonempty after shared-label conditioning in all three families (mean 7,821.21/8,000). Predictive ambiguity uses each full eligible set and all 8,000 panel points. Results average 100 paired seeds; brackets are descriptive unadjusted paired 95\% Student $t$ intervals in percentage points. The identical contrasts share the same Interaction values and zero comparators.}\label{tab:primary}\begin{tabular}{lrrl}\toprule Family or contrast & Original-feature pairwise (\%) & Predictive ambiguity (\%) & Contrast [95\% interval] (pp)\\\midrule Linear & 0.000 & 26.997 & ---\\ Interaction & 6.651 & 35.053 & ---\\ Nuisance, original features & 0.000 & 34.388 & ---\\ Interaction $-$ Linear & & & +6.651 [6.325, 6.976]\\ Interaction $-$ Nuisance & & & +6.651 [6.325, 6.976]\\\bottomrule\end{tabular}\end{table*}
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=.92\textwidth]{artifacts/disagreement_regions.png}
-\caption{Spatial ambiguity in the primary synthetic setting. Each bin shows the mean frequency with which both labels are attainable, averaged over the 20 development draws and evaluation points in the bin. The solid contour is the Bayes boundary \(p_\gamma(x)=0.5\). Dashed contours mark the band \(0.4\le p_\gamma(x)\le 0.6\). Gray bins contain fewer than three evaluation points and are excluded from the color scale.}
-\label{fig:space}
-\end{figure*}
+The disagreement does not depend on points where Interaction models disagree about the prediction itself. On points where every eligible Interaction model predicts the same class (about 5,196 per seed), the rate is 6.95\%. Table~\ref{tab:example} shows one such case: two models with 88 training errors each, both predicting class zero, with opposite signs for $x_2$. Appendix~\ref{app:example} works through the calculation from Eq.~\ref{eq:ig}.
+\begin{table}[t]\centering\small\caption{Two eligible Interaction models at the same input (seed 31001, row 1). Shared errors and predictions coexist with opposite IG signs. This selected example illustrates the mechanism; it is not a frequency estimate. Full values appear in Appendix~\ref{app:example}.}\label{tab:example}\begin{tabular}{lrr}\toprule & Model A & Model B\\\midrule Training errors & 88 & 88\\ Predicted class & 0 & 0\\ Normalized IG$_2$ & $-0.0411$ & $+0.0725$\\ Attribution direction & Negative & Positive\\\bottomrule\end{tabular}\end{table}
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=.95\textwidth]{artifacts/sampling_reliability.pdf}
-\caption{Uniform fixed-count search on Credit at quarter-step and a 2 pp allowance. Left, dashed lines are exact class means. Each sampled set is a subset of its exact eligible set, so sampled ambiguity is a lower bound. Equal proposal counts cover different fractions of the classes. Right, empirical frequencies of strict reversals and ties relative to the exact positive product-minus-linear contrast. Different amounts of underestimation can reverse that contrast. Each budget uses 20 splits and 40 paired orders per split.}
-\label{fig:search}
-\end{figure*}
+\subsection{Why only Interaction disagrees}
+Eq.~\ref{eq:ig} predicts this pattern. In Linear and Nuisance, an original feature's attribution is its coefficient times its displacement from the baseline, so opposite signs require eligible coefficients of opposite sign. None occur: in the primary setting, no eligible $\beta_1$ or $\beta_2$ is negative in any family. In Interaction, the factor multiplying $\Delta_1$ also contains $\tfrac12\beta_3(x_2+b_2)$, which can make it negative while $\beta_1$ is positive. Restricting Interaction to models with positive main coefficients leaves disagreement nearly unchanged (6.47\% versus 6.65\%), so the interaction term, not a sign change in $\beta_1$ or $\beta_2$, produces the result.
 
-\subsection{Changing the Cap Changes the Comparison}
-With a true interaction, the expanded class reduced mean training error from 26.02\% to 22.31\% and improved clean test accuracy by 3.12 pp (Table~\ref{tab:main}). Expected correctness under the known label probabilities gave a similar gain of 3.08 pp [2.53, 3.62]. At \(\gamma=0\), the clean accuracy contrast was \(-0.05\) pp [\(-0.29\), 0.20], yet the common-cap ambiguity gain was 11.31 pp [9.91, 12.71]. Making the feature available can increase disagreement even without a corresponding improvement in prediction.
+Figure~\ref{fig:space} shows where this happens in one run. Disagreement for $x_1$ forms a horizontal band and disagreement for $x_2$ a vertical band, as the zero crossings $x_2=-2\beta_1/\beta_3-b_2$ and $x_1=-2\beta_2/\beta_3-b_1$ predict. Appendix~\ref{app:spatial} overlays these crossings for three eligible models.
 
-At \(\gamma=2\), mean ambiguity rose from 28.07\% for linear to 70.38\% for product under the same cap. The product class's better optimum made its relative cap stricter. It retained a mean 11.26\% of the product candidates admitted under the common cap and 1.42\% of the previously eligible linear candidates. Ambiguity fell to 39.08\%, leaving a positive 11.01 pp relative contrast. Tightening removed ambiguity in all 20 draws, while the relative contrast was positive in 16. Thus better performance for the selected reference and greater disagreement among its near-optimal alternatives can coexist. The relative discrepancy contrast was 2.14 pp [\(-1.72\), 5.99]. With the linear reference fixed at the common cap, discrepancy rose 20.16 pp [17.51, 22.82].
+\subsection{Prediction and explanation disagreement differ}
+Nuisance raises predictive ambiguity over Linear by 7.39 percentage points [6.48, 8.31] but leaves original-feature signs unchanged (Table~\ref{tab:primary}). Its added feature behaves differently: eligible models give $z$ opposite IG signs 18.05\% of the time, and at 98.34\% of points at least one eligible pair disagrees (Table~\ref{tab:nuisance}). A plausible reason is that $z$ carries no label information, so eligible models include small nuisance coefficients of both signs; I did not test this. Predictive multiplicity alone would therefore miss both the stability of the original features and the instability of $z$.
+\begin{table}[t]\centering\small\caption{Nuisance own-feature $\mathrm{IG}_z$ disagreement at $\gamma=2$ with family-specific eligibility. Values average 100 seeds on each grid's shared-label-conditioned matched points: 7,821.21/8,000 at quarter-step and 7,791.05/8,000 at half-step. Half-step is exploratory.}\label{tab:nuisance}\begin{tabular}{lrr}\toprule Grid & Pairwise (\%) & Existential (\%)\\\midrule Quarter-step & 18.047 & 98.336\\ Half-step & 9.562 & 81.020\\\bottomrule\end{tabular}\end{table}
 
-The size of the remaining gap depended on the tolerance and grid. At zero allowance, the class-relative ambiguity difference was 1.41 pp [\(-1.39\), 4.21]. At a 4 pp allowance, it was 14.54 pp (Figure~\ref{fig:caps}). On paired draws, refining from half- to quarter-step increased the primary relative contrast by 5.28 pp. Refining to eighth-step changed it by 0.78 pp [\(-0.85\), 2.42]. The large removal from tightening persisted on all three grids and the second evaluation panel (Table~\ref{tab:grid}). The strength sweep in Appendix~\ref{app:grid} shows sensitivity to stronger interactions, with changes in Bayes error and boundary geometry alongside changes in fit.
+\subsection{Sensitivity to eligibility, generator, and grid}
+Table~\ref{tab:sensitivity} collects the Interaction result under each condition I varied. The rate changes, but it stays positive throughout.
+\begin{table}[t]\centering\small\caption{Interaction original-feature pairwise disagreement at $\gamma=2$ unless noted. Rows other than the primary one use their own reference and matched points, so differences between rows are not same-point effects. Brackets are descriptive paired 95\% intervals for the change from the primary row, in percentage points.}\label{tab:sensitivity}\begin{tabular}{lr}\toprule Condition & Pairwise (\%)\\\midrule Primary (family-specific, quarter-step) & 6.651\\ Positive main coefficients only & 6.467\\ Shared threshold & 8.990\\ Half-step grid {\scriptsize[+0.06, +0.44]} & 6.899\\ No interaction in generator ($\gamma=0$) {\scriptsize[$-5.91$, $-5.14$]} & 1.127\\\bottomrule\end{tabular}\end{table}
 
-\subsection{Where Tightening Removes Ambiguity}
-Near the Bayes boundary, opposite labels can have similar expected error. An aggregate training-error cap can also admit models that disagree far from the Bayes boundary.
+\textbf{Generator.} Without an interaction in the data ($\gamma=0$), Interaction models still disagree 1.13\% of the time. Adding it raises the rate by 5.52 percentage points [5.14, 5.91], and the change is positive in 99 of 100 seeds. Changing $\gamma$ also changes labels, fits, eligible sets, and references, so this comparison does not isolate the effect of an informative interaction.
 
-We use the known conditional probabilities to separate the band \(\lvert p_\gamma(x)-0.5\rvert\le 0.10\) from the rest of the panel. At class-relative caps, ambiguity increased from 56.76\% to 95.50\% inside the band and from 22.97\% to 29.06\% outside it when adding the product. Tightening within the product class removed 4.50 pp of ambiguity within the band and 36.06 pp outside it. Outside points made up 84.93\% of the panel and, on average across draws, 98.11\% of the rows where ambiguity was removed. The within-region rates show that removal was concentrated outside the band even after accounting for its greater size.
+\textbf{Eligibility.} Using Linear's best error as a shared threshold raises the rate to 8.99\%. On points matched across all nine family-by-policy sets, training-relative, estimated-population, and intersection eligibility give 6.71\%, 7.52\%, and 5.95\% (Appendix~\ref{app:population}).
 
-The tighter cap excludes candidate decision boundaries that exceed the new training-error limit. On these draws, the retained boundaries still disagreed near the true boundary, with substantially less disagreement elsewhere (Figure~\ref{fig:space}). This localization uses known synthetic conditional probabilities. The corresponding true boundary is unavailable for Credit Default.
+\textbf{Grid.} The coarser half-step grid gives 6.90\%, a change of $+0.25$ percentage points [0.06, 0.44]; holding the reference and evaluation points fixed gives a similar $+0.23$ (Appendix~\ref{app:grid}). Nuisance's own-feature disagreement is more grid-sensitive, falling from 18.05\% to 9.56\% (Table~\ref{tab:nuisance}).
 
-\subsection{Equal Reference Fit Can Hide Differences in Ambiguity}
-On Credit, both classes reached equal training optima and produced identical held-out reference predictions on all 20 splits at both resolutions. Mean test accuracy was 82.04\%, compared with 77.88\% for the majority baseline. Equal optima collapse the two cap policies into one. At quarter-step and a 2 pp allowance, ambiguity averaged 21.65\% for linear and 26.10\% for product, with a positive difference on every split (Table~\ref{tab:main}).
+\textbf{Nuisance exception.} In one $\gamma=0$ shared-threshold seed, Nuisance shows 0.095\% original-feature disagreement (Appendix~\ref{app:diagnostics}), so its zero in the primary setting is not guaranteed.
 
-A pair of selected classifiers can agree on every prediction while their eligible alternatives offer different labels. Credit illustrates this distinction for a fixed feature pair. The underlying default mechanism remains unknown.
+Appendix~\ref{app:cap} gives an earlier analysis of how the threshold choice affects predictive ambiguity.
 
-\subsection{Incomplete Search Can Reverse the Ordering}
-On quarter-step Credit, the exact product-minus-linear ambiguity contrast was positive on all 20 splits. The sampled ordering reversed in 453/800, 579/800, and 702/800 paired orders at 100, 400, and 1,600 proposals per class (Figure~\ref{fig:search}). At 400 proposals, linear and product underestimation averaged 8.75 and 15.83 pp, respectively. Each class's estimate is nondecreasing along a nested proposal order, yet the estimated difference is the exact difference plus the linear shortfall minus the product shortfall. Between 100 and 1,600 proposals the linear estimate recovered faster in this setting, widening the gap between the shortfalls.
+\subsection{Real data}
+Table~\ref{tab:credit} repeats the Linear--Interaction comparison on the 20 Credit splits; both families have eligible models predicting the reference label at every evaluation row. The synthetic pattern recurs. Interaction disagrees more: 21.61\% versus 15.04\% averaged over the two features, a paired difference of $+6.58$ percentage points [6.33, 6.83] that is positive in all 20 splits. The mechanism is also the same. Every eligible model in both families gives \texttt{PAY\_0} a positive coefficient, so Linear models never disagree on its sign, yet Interaction models do at 0.21\% of points.
+\begin{table}[t]\centering\footnotesize\caption{UCI Credit, 20 overlapping splits, family-specific eligibility. Pairwise opposite-sign probability (\%) per feature and their mean, and predictive ambiguity (\%). Brackets are descriptive paired 95\% intervals over splits, in percentage points.}\label{tab:credit}\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrr}\toprule & \texttt{PAY\_0} & Credit limit & Mean & Ambiguity\\\midrule Linear & 0.000 & 30.070 & 15.035 & 21.652\\ Interaction & 0.214 & 43.012 & 21.613 & 26.103\\\midrule Difference & +0.214 & +12.942 & +6.578 & +4.451\\ & {\scriptsize[0.15, 0.28]} & {\scriptsize[12.41, 13.47]} & {\scriptsize[6.33, 6.83]} & {\scriptsize[4.29, 4.61]}\\\bottomrule\end{tabular}\end{table}
 
-At 400 proposals, equal counts cover 9.92\% of the linear nonreference universe and 0.52\% of the product universe. The product class has more eligible candidates in total, but a smaller eligible fraction among nonreference candidates (1.15\% versus 2.12\% for linear). On average, 4.62 product proposals and 8.53 linear proposals passed the cap, excluding the free reference. How much ambiguity they recover also depends on which disagreements those candidates witness.
+Unlike the synthetic case, Linear also disagrees. Eligible Linear models give transformed credit limit coefficients of both signs (on average 21 positive, 54 negative, and 11 zero), so its attribution sign disagrees 30.07\% of the time; Interaction raises this to 43.01\%. The interaction term does not improve fit: in every split the best Interaction model makes exactly as many training errors as the best Linear one. The added disagreement therefore comes from a larger set of equally good models (876 versus 86 eligible on average), not from a better model. Because the splits overlap, these intervals describe this dataset rather than independent replications.
 
-Equal-fraction search gives comparable fractional coverage at different proposal counts. At 25\%, Credit used 1,009 linear proposals and 19,064 product proposals and recovered the correct ordering in all 800 trials. The synthetic relative-cap comparison at \(\gamma=2\) still reversed in 71/800 trials at the same fractions, so equal fractional coverage alone cannot certify an ordering. Full enumeration accounts for all eligible candidates and gives the exact comparison for the declared finite classes.
 
-\section{Discussion and Limitations}
-\paragraph{Match the cap to the comparison.}
-Use a shared cap to compare families at the same performance requirement and class-relative caps to compare alternatives near each family's best fit. Reporting both can quantify the effect of tightening. State the loss, each reference's empirical risk, the excess allowance, the absolute caps, and the cap policy.
+\section{Discussion and limitations}
+An explanation of one selected classifier can hide opposite contributions among equally acceptable alternatives. In these families the cause is specific and predictable: an interaction term lets a feature's attribution sign depend on another feature, so disagreement concentrates in bands set by the eligible coefficients. The same ordering holds on real credit data. Linear models can also disagree there, but only when eligible models disagree on a coefficient's sign, which is consistent with \citet{brunet2022}'s analysis of linear Shapley signs. When explanation stability matters, these results support examining attributions across the eligible set rather than for one model, and, for interaction models, reporting where along the other feature the sign is ambiguous.
 
-\paragraph{Report how alternatives were found.}
-Report how candidates were generated, how many were proposed and eligible, and the universe size and searched fraction when known. With the cap and reference fixed, subset estimates are lower bounds. Their ordering can differ from the exact ordering. Searches that also estimate the optimum introduce additional uncertainty.
+The findings have several limits.
 
-\paragraph{Interpret accuracy and ambiguity together.}
-Reference accuracy measures the selected classifier. Ambiguity measures where eligible alternatives disagree. Better synthetic reference accuracy coexisted with higher ambiguity at the primary tolerance. On Credit, even identical reference predictions left differences among the alternatives.
+\textbf{Design.} The study uses two features and finite grids in which each unique candidate is weighted equally; this is neither a posterior nor a continuous Rashomon set, and two grids do not establish convergence. Nuisance matches Interaction's extra coefficient, candidate count, and added-term marginal distribution, but not its effective complexity or attribution structure. Strong original-feature signals may restrict which coefficient signs are eligible; I did not isolate this.
 
-\paragraph{Scope.}
-The relative contrast depends on tolerance and coefficient resolution. The unrestricted real-coefficient comparison remains open. Synthetic intervals condition on one evaluation panel from one generator. Credit ranges describe overlapping splits of one dataset with two features. Reversal frequencies apply to uniform proposals with known caps and a free reference. Optimization-guided search, deployment outcomes, and explanation stability remain open.
+\textbf{Attribution and measurement.} IG depends on the score, baseline, normalization, and tolerance. Strict sign disagreement ignores magnitude differences and zero-versus-nonzero differences, and the Shapley equality holds only for these scores with one fixed baseline. Pairwise disagreement can fall when the eligible set grows; existential disagreement is monotone only when points, conditioning, and attribution choices are held fixed. \citet{laberge2023}'s common gap-sign condition differs from the shared-label condition used here.
+
+\textbf{Eligibility and statistics.} Eligibility mainly uses training error; population risk is estimated by Monte Carlo, and its precision check passed by a small margin (Appendix~\ref{app:population}). Intervals are descriptive, unadjusted, and conditional on one fixed evaluation panel; I ran no formal tests.
+
+\textbf{Real data and verification.} Credit provides one illustrative feature pair on overlapping splits, analyzed for Linear and Interaction but not Nuisance. A second implementation reproduced the enumeration, eligibility, and IG summaries for one saved run and the primary contrasts, but both came from the same workflow, so this is not independent replication (Appendix~\ref{app:verification}).
 
 \section{Conclusion}
-Expanding a classifier family changes which predictions are possible. When the expanded family fits better, changing the cap anchor can also remove many of those alternatives. The tested interaction improved accuracy and increased exact ambiguity at the primary tolerance under either policy, with a substantially smaller increase at class-relative caps. Incomplete search introduced a second source of distortion. A defensible comparison needs to state both the eligibility rule and what the search actually covered.
-
+Shared predictions can coexist with opposing attribution signs in these finite eligible sets. The interaction term permits a sign change through the other feature's value, even with positive main coefficients. Nuisance increases predictive ambiguity while retaining stable original-feature signs in the primary condition, yet has disagreement on its own feature. Eligibility, the generator, and the tested grid change the measured rates, and on real credit data Interaction again disagrees more than Linear. An explanation of one selected classifier therefore leaves open how other acceptable classifiers use the same inputs.
 \section*{Impact Statement}
-The method audits predictions that are sensitive to model selection among near-optimal classifiers. The Credit analysis illustrates the audit on a public benchmark. Deployment suitability and subgroup effects require separate evaluation.
+This work studies how much explanations of a single selected classifier can differ from those of equally accurate alternatives. Its main practical implication is cautionary: feature attributions used to justify or audit individual decisions may reflect the choice of model rather than the data. It uses synthetic data and a public credit dataset and introduces no new deployable system.
 
-\section*{AI Assistance}
-OpenAI Codex assisted with experimental implementation, validation, literature synthesis, and manuscript preparation.
-
-\bibliographystyle{icml2026}
-\bibliography{references}
-\onecolumn
-\appendix
-
-\section{Grid, Panel, and Interaction Sensitivity}
-\label{app:grid}
-\begin{table}[!ht]
-\centering
-\caption{Primary synthetic contrasts across grids and evaluation panels. Brackets are conditional paired 95\% \(t\) intervals across the same 20 development draws. Units are pp.}
-\label{tab:grid}
-\begin{tabular}{lcccc}
-\toprule
-Grid and panel & Accuracy gain & Common gain & Removed by tightening & Relative gain \\
-\midrule
-\input{artifacts/grid_table.tex}
-\end{tabular}
-\end{table}
-At quarter-step and 2 pp tolerance, clean accuracy gains over \(\gamma=0,0.5,1,1.5,2\) were \(-0.05, 0.13, 0.89, 1.68, 3.12\) pp. Ambiguity removed by tightening was \(5.91, 9.59, 15.08, 25.14, 31.30\) pp, respectively. The change in accuracy gain from \(\gamma=0\) to \(2\) was 3.16 pp [2.62, 3.71]. The change in relative ambiguity gain was 5.61 pp [\(-0.73\), 11.95]. On the primary panel, Bayes expected accuracy ranged from 77.05\% to 77.90\% across the five conditions.
-
-At half-step on Credit the mean ambiguity gain at 2 pp was 5.54 pp, with an observed split range of [3.17, 8.73]. At zero tolerance the mean Credit ambiguity gain was below 0.03 pp at both steps.
-
-\section{Training-Label Noise}
-\begin{table}[!ht]
-\centering
-\caption{Ambiguity change (pp) from zero to 30\% independent flips at a nominal 2 pp relative tolerance. Brackets are paired 95\% \(t\) intervals across draws after averaging the two masks within each draw.}
-\label{tab:noise}
-\begin{tabular}{lrr}
-\toprule
-Condition & Fixed allowance & Scaled allowance \\
-\midrule
-\input{artifacts/noise_table.tex}
-\end{tabular}
-\end{table}
-We apply symmetric flips to training labels at rates \(q\in\{0,.05,.15,.30\}\), preserving clean validation and evaluation labels. We use two independent flip masks per draw, nested over rates within each mask. With independent symmetric flips, conditioning on whether a label flips gives \(R_q(h)=q+(1-2q)R_0(h)\) for population 0--1 risk. Scaling the tolerance by \(1-2q\) preserves the corresponding population excess-risk allowance for \(q<.5\) \citep{semenova2023}. Empirical loss and membership can also change. At \(q=.30\) and \(n=400\), the fixed 2 pp rule admits 8 additional errors and the scaled rule admits 3 after flooring.
-
-Table~\ref{tab:noise} shows that the endpoint contrast is sensitive to the cap. For linear classifiers at \(\gamma=0\), ambiguity increased by 2.86 pp [0.74, 4.99] even at zero tolerance. At \(q=.30\), their set had 28.82\% mean Jaccard overlap with the clean set at fixed 2 pp allowance. The references under two masks disagreed on 12.94\% of the test inputs at \(\gamma=0\), a between-fit metric. The fixed-allowance noise-by-interaction ambiguity contrasts were 5.89 pp [\(-0.64\), 12.43] for linear and \(-0.73\) pp [\(-7.90\), 6.44] for product.
-
+\bibliographystyle{icml2024}\bibliography{references}
 \clearpage
-\section{Additional Search Results}
-\begin{table}[!ht]
-\centering
-\caption{Quarter-step Credit search at a 2 pp tolerance. Each row uses 800 paired orders. Counts exclude the free exact reference. The class means at full coverage are the exact means.}
-\label{tab:search}
-\begin{tabular}{lrrrr}
-\toprule
-Budget rule & Proposals L/P & Mean ambiguity L/P (\%) & Strict reversals & Sampled ties \\
-\midrule
-\input{artifacts/search_table.tex}
-\end{tabular}
-\end{table}
-Table~\ref{tab:search} gives the count and fractional budgets. At 400 proposals, the linear and product 90th-percentile ambiguity gaps were 12.97 and 19.35 pp. A practical tie band of 0.5 pp still yielded 548/800 ambiguity reversals. Mean discrepancy underestimation was 1.17 and 1.35 pp, respectively, with 271/800 strict reversals. In the quarter-step synthetic primary cell, 400 proposals reversed the ambiguity ordering in 483/800 relative-cap searches and 0/800 common-cap searches.
+\appendix
+\raggedbottom
+\small
+\section{Relation to sign consensus}\label{app:consensus}
+Their sign-consistent set treats zero as a sign value. For the same model set and attribution values, this study's existential strict positive-versus-negative event is contained in the absence of their sign consensus. The numerical tolerance additionally groups tiny values with zero. The conditioning requires an identical binary predicted label rather than a shared gap sign, so the compared subsets need not coincide.
+\section{Enumeration details}\label{app:enumeration}
+The implementation enumerates the equivalent integer vectors from $-8$ to $8$, then divides each nonzero vector by the greatest common divisor of its absolute entries. Positive multiples therefore share one canonical representative. The zero vector is replaced by a positive constant score because both predict the positive class; the negative constant remains distinct.
+\section{Worked eligible-model calculation}\label{app:example}
+At seed 31001, row 1, $x=(-1.5067300807,0.8046187737)$ and $b=(0.0479844245,-0.0075227564)$, so $\Delta_2=0.8121415301$ and $(x_1+b_1)/2=-0.7293728281$. Candidate 34306 has coefficients $(-1,2,4,6)$, second IG factor $-0.3762369688$, raw IG $-0.3055576676$, training-score SD $7.4403600813$, and normalized IG $-0.0410675914$. Candidate 35804 has $(-1,7,7,8)$, factor $1.165017375$, raw IG $0.9461589935$, SD $13.0559423466$, and normalized IG $+0.0724696057$. Both have 88 training errors and negative scores, hence class-zero predictions. The archived worked-example JSON stores the full-precision values. For a fixed-baseline Shapley calculation, the bilinear term's contribution to feature 1 is the average of $\beta_3(x_1-b_1)b_2$ and $\beta_3(x_1-b_1)x_2$, giving $\beta_3\Delta_1(x_2+b_2)/2$. Feature 2 receives $\beta_3\Delta_2(x_1+b_1)/2$ by averaging its two marginal contributions. These amounts generally differ. Linear terms go wholly to their own features. This verifies the stated equality for the declared scores and one fixed baseline.
+\section{Additional diagnostics}\label{app:diagnostics}
+The positive-main restriction retains 99.970\% of original matched points and positive Interaction disagreement in all 100 seeds. No primary-condition eligible original-feature $\beta_1$ or $\beta_2$ coefficient is negative in any family. Under $\gamma=0$ shared-threshold eligibility, Nuisance seed 31080 has 0.095358\% original-feature disagreement on 8,000 matched points. Credit's feature-specific Linear values are 0\% for \texttt{PAY\_0} and 30.070179\% for transformed credit limit across 20 overlapping splits.
+\begin{table}[H]\centering\small\caption{Mean family-specific eligible-model counts at $\gamma=2$ on the quarter-step grid across 100 paired seeds. The universe sizes are 4,034 Linear and 76,256 for each augmented family.}\label{tab:eligible}\begin{tabular}{lr}\toprule Family & Mean eligible models\\\midrule Linear & 79.80\\ Interaction & 192.02\\ Nuisance & 259.07\\\bottomrule\end{tabular}\end{table}
+\section{Estimated population and grid checks}\label{app:population}
+\begin{table}[H]\centering\small\caption{Interaction original-feature conditioned pairwise disagreement on points matched across all nine family-by-policy sets: mean 96.7205\% of 8,000 panel points across 100 seeds. Population eligibility is estimated.}\begin{tabular}{lr}\toprule Eligibility & Pairwise (\%)\\\midrule Training relative & 6.709\\ Estimated population & 7.515\\ Intersection & 5.946\\\bottomrule\end{tabular}\end{table}
+The $\gamma=2$ Linear 99th-percentile between-panel candidate-risk difference was 0.0019941846 against 0.002, a margin of 0.0000058154. Each panel used 400,000 draws. The check passed by a small margin; panel agreement supports numerical stability without establishing exact population-risk eligibility.
+\section{Exploratory coefficient-grid check}\label{app:grid}
+\begin{table}[H]\centering\footnotesize\caption{Archived $\gamma=2$ family-specific comparison over 100 paired seeds. Grid-specific rows use their own anchors and matched points; fixed-anchor rows use the quarter-step anchor and common points. Intervals are descriptive unadjusted paired 95\% Student $t$ intervals.}\begin{tabular}{p{.46\columnwidth}p{.42\columnwidth}}\toprule Interaction pair & Value\\\midrule Quarter-step, own points & 6.651\%\\ Half-step, own points & 6.899\%\\ Paired half minus quarter & +0.248 [0.056, 0.440] pp\\ Quarter-step, common points & 6.689\%\\ Half-step, common points & 6.917\%\\ Paired common-point change & +0.228 [0.022, 0.434] pp\\\bottomrule\end{tabular}\end{table}
+Mean own-grid matching is 7,821.21 and 7,791.05 of 8,000 points; common matching retains 7,760.71. Nuisance own-feature pairwise change is $-8.485$ percentage points [$-9.500,-7.470$], from 18.047\% to 9.562\%. These comparisons are exploratory and concern two finite grids.
+\section{Earlier ambiguity decomposition}\label{app:cap}
+The cap decomposition is
+\begin{align}\label{eq:decomp}A(S_I^{\rm com})-A(S_L^{\rm rel})&=[A(S_I^{\rm com})-A(S_I^{\rm rel})]\\&\quad+[A(S_I^{\rm rel})-A(S_L^{\rm rel})].\nonumber\end{align}
+Its terms are shared-threshold gain, removal from tightening, and family-specific difference. This is an accounting identity. Nesting guarantees nonnegative shared-threshold gain and removal; empirical component sizes are not guaranteed. The family-specific difference can have either sign.
 
-\section{Implementation and Reproduction}
-The implementation scores models in batches, packs predicted labels into bit vectors, and uses integer error counts for thresholds. Ambiguity uses the union of disagreement masks and discrepancy uses the largest Hamming distance to the reference. Canonicalization uses integer greatest common divisors. Observational duplicates can be counted separately as unique joint vectors on training, validation, and evaluation rows.
 
-The protocol fixes development seeds 29201--29220, synthetic evaluation seeds 29301 and 29302, and Credit split seeds 29401--29420. Pilot cases are bridge checks and are excluded from Phase 2 estimates. Phase 2 archives per-cell integer counts, eligible candidate IDs, ambiguity masks, reference predictions, split row IDs, and per-budget sampled counts. The reproduction guide identifies the frozen configurations and commands for rebuilding the exhibits.
+The earlier experiment measures how the error threshold changes predictive ambiguity. Across 20 earlier paired synthetic draws, Interaction's shared-threshold ambiguity gain is 42.313 percentage points; tightening removes 31.304 and leaves 11.009 relative points. These are observed components of Eq.~\ref{eq:decomp}. The $|p_\gamma(x)-0.5|\leq0.10$ Bayes-probability band holds 1,206 of 8,000 panel points (approximately 15.1\%). The outside region holds approximately 84.9\% of points and accounts for 98.11\% of removed ambiguous rows. This localization describes that synthetic panel; Credit has no known Bayes boundary. Table~\ref{tab:cap} comes from the earlier 20-draw synthetic experiment; Tables~\ref{tab:primary}, \ref{tab:nuisance}, and \ref{tab:eligible} and the $\gamma$ comparison use the 100 new paired seeds.
+\begin{table}[t]\centering\small\caption{Predictive ambiguity cap decomposition for the earlier $\gamma=2$ synthetic experiment: quarter-step grid, 2 percentage point allowance, 20 paired draws, fixed 8,000-point panel. Means and descriptive unadjusted paired 95\% Student $t$ intervals are percentage points.}\label{tab:cap}\begin{tabular}{lr}\toprule Component & Mean [95\% interval] (pp)\\\midrule Common-cap gain & 42.313 [39.594, 45.032]\\ Removed by tightening & 31.304 [26.023, 36.584]\\ Class-relative gain & 11.009 [5.061, 16.958]\\\bottomrule\end{tabular}\end{table}
 
-Validation checked 9,856 exact cells and 204,800 paired search rows. Separate dense re-enumeration audited 140 exact cells, including an eighth-step fit, and independently replayed 576 paired searches from proposal seeds. The runner records full coverage using the exact endpoint. Independent replay verifies the sampled path on selected cases, including full coverage. A clean rerun reproduced the raw outputs and the Phase 2 derived tables and figures.
 
+
+
+\section{Verification procedure}\label{app:verification}
+The separate verifier rebuilt the coefficient grid, training-error thresholds, eligible membership, baseline, score standard deviations, and attribution summaries for seed 31001. It also recalculated both primary contrast means and intervals over the saved seed summaries. It did not import the production reduction. Checks of pointwise matched membership and sign counts used the source-hash-matched original reducer because the archive stored aggregate counts rather than those full arrays. The original analysis and these checks were produced in the same AI-assisted development workflow (see the note on AI tool use), so they are not independent implementations. They establish numerical agreement between the two, not external replication.
+\section{Earlier predictive-multiplicity checks}\label{app:earlier}
+The archived label-noise and interaction-strength sweeps are secondary. At zero allowance, ambiguity changed 2.86 percentage points [0.74, 4.99] from no flips to 30\% training-label flips for Linear at $\gamma=0$. The strength sweep changed clean accuracy gain from $-0.05$ to 3.12 points between $\gamma=0$ and $\gamma=2$. Both alter the prediction problem and eligible sets.
+
+In the archived Credit uniform-search audit, 400 proposals per family reversed exact ambiguity ordering in 579/800 paired orders. Counts covered 9.92\% of Linear's and 0.52\% of Interaction's nonreference candidate universes. Equal 25\% proposal fractions yielded 0/800 reversals. The same 20 overlapping splits were reused across 40 paired orders each. Each search received an oracle exact cap and a free exact reference. These 800 comparisons are dependent repeated orders.
+\clearpage
+\onecolumn
+\section{Detailed spatial display}\label{app:spatial}
+\begin{figure}[H]\centering\includegraphics[width=.86\textwidth]{artifacts/seed31001_feature_space_2x2.pdf}\caption{Detailed version of Figure~\ref{fig:space}, with unchanged data and conditioning. Colored lines are analytical IG-factor zero crossings for three eligible models ranked by $\beta_3/\beta_2$ (ties by ID); line order differs between feature panels. The display describes one run.}\end{figure}
+
+\section*{Note on AI tool use}
+I used Claude Opus 5.5 (Anthropic) to brainstorm the idea for this project and to help me study the reference papers used in this work. I used Codex (OpenAI) to run the experiments. I also used Claude to review a draft of this paper against the course requirements, to revise the abstract, introduction, Results, and Discussion text, to add three references to course readings \citep{breiman2001,lundberg2017,kumar2020}, and to compute the Credit Linear--Interaction comparison in Table~\ref{tab:credit} from the saved experiment outputs. I checked the numbers, citations, and claims in the final text against the saved outputs and the cited papers, and I am responsible for any remaining errors.
 \end{document}
