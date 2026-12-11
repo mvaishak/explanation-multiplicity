@@ -1,0 +1,355 @@
+{
+  "status": "passed",
+  "configuration_sha256": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382",
+  "risk_manifest_sha256": "4122ad919c5b962f2dd65c5baf01af3a71de8c658d518fd2c3e0a0a30ea5d150",
+  "counts": {
+    "synthetic": 200,
+    "credit": 20
+  },
+  "risk": {
+    "0": {
+      "linear": {
+        "panel_optima": [
+          0.2217452810828068,
+          0.2220766482225059
+        ],
+        "panel_thresholds": [
+          0.2417452810828068,
+          0.24207664822250588
+        ],
+        "combined_threshold": 0.24191096465265635,
+        "eligible_panel_counts": [
+          144,
+          144
+        ],
+        "optimum_difference": 0.0003313671396990847,
+        "risk_diff_p99": 0.0018595099498349343,
+        "risk_diff_max": 0.002109956986986572,
+        "membership_symmetric_difference": 0,
+        "membership_difference_fraction": 0.0,
+        "near_threshold_count": 19,
+        "near_threshold_switches": 0,
+        "combined_optimum": 0.22191096465265636,
+        "combined_eligible": 144,
+        "passed": true
+      },
+      "interaction": {
+        "panel_optima": [
+          0.2217452810828068,
+          0.2220766482225059
+        ],
+        "panel_thresholds": [
+          0.2417452810828068,
+          0.24207664822250588
+        ],
+        "combined_threshold": 0.24191096465265635,
+        "eligible_panel_counts": [
+          1371,
+          1363
+        ],
+        "optimum_difference": 0.0003313671396990847,
+        "risk_diff_p99": 0.001775627988142528,
+        "risk_diff_max": 0.0024953924071178246,
+        "membership_symmetric_difference": 14,
+        "membership_difference_fraction": 0.010189228529839884,
+        "near_threshold_count": 338,
+        "near_threshold_switches": 14,
+        "combined_optimum": 0.22191096465265636,
+        "combined_eligible": 1365,
+        "passed": true
+      },
+      "nuisance": {
+        "panel_optima": [
+          0.2217452810828068,
+          0.2220766482225059
+        ],
+        "panel_thresholds": [
+          0.2417452810828068,
+          0.24207664822250588
+        ],
+        "combined_threshold": 0.24191096465265635,
+        "eligible_panel_counts": [
+          654,
+          661
+        ],
+        "optimum_difference": 0.0003313671396990847,
+        "risk_diff_p99": 0.001939545687787142,
+        "risk_diff_max": 0.0028715961630534914,
+        "membership_symmetric_difference": 11,
+        "membership_difference_fraction": 0.016591251885369532,
+        "near_threshold_count": 182,
+        "near_threshold_switches": 11,
+        "combined_optimum": 0.22191096465265636,
+        "combined_eligible": 657,
+        "passed": true
+      }
+    },
+    "2": {
+      "linear": {
+        "panel_optima": [
+          0.265316893940146,
+          0.2655194096648879
+        ],
+        "panel_thresholds": [
+          0.28531689394014603,
+          0.2855194096648879
+        ],
+        "combined_threshold": 0.28541985795364344,
+        "eligible_panel_counts": [
+          137,
+          140
+        ],
+        "optimum_difference": 0.00020251572474189183,
+        "risk_diff_p99": 0.001994184611299818,
+        "risk_diff_max": 0.0021959847704098867,
+        "membership_symmetric_difference": 3,
+        "membership_difference_fraction": 0.02142857142857143,
+        "near_threshold_count": 32,
+        "near_threshold_switches": 3,
+        "combined_optimum": 0.2654198579536434,
+        "combined_eligible": 138,
+        "passed": true
+      },
+      "interaction": {
+        "panel_optima": [
+          0.22792214164872254,
+          0.22801650820919023
+        ],
+        "panel_thresholds": [
+          0.24792214164872253,
+          0.24801650820919022
+        ],
+        "combined_threshold": 0.24796932492895638,
+        "eligible_panel_counts": [
+          472,
+          479
+        ],
+        "optimum_difference": 9.436656046768466e-05,
+        "risk_diff_p99": 0.00194757412272073,
+        "risk_diff_max": 0.0027453689563209926,
+        "membership_symmetric_difference": 7,
+        "membership_difference_fraction": 0.014613778705636743,
+        "near_threshold_count": 194,
+        "near_threshold_switches": 7,
+        "combined_optimum": 0.22796932492895639,
+        "combined_eligible": 473,
+        "passed": true
+      },
+      "nuisance": {
+        "panel_optima": [
+          0.265316893940146,
+          0.2655194096648879
+        ],
+        "panel_thresholds": [
+          0.28531689394014603,
+          0.2855194096648879
+        ],
+        "combined_threshold": 0.28541985795364344,
+        "eligible_panel_counts": [
+          627,
+          640
+        ],
+        "optimum_difference": 0.00020251572474189183,
+        "risk_diff_p99": 0.0018249562014914177,
+        "risk_diff_max": 0.0022774767330482337,
+        "membership_symmetric_difference": 13,
+        "membership_difference_fraction": 0.0203125,
+        "near_threshold_count": 206,
+        "near_threshold_switches": 13,
+        "combined_optimum": 0.2654198579536434,
+        "combined_eligible": 635,
+        "passed": true
+      }
+    }
+  },
+  "primary": {
+    "interaction_minus_linear": {
+      "difference_percentage_points": {
+        "n": 100,
+        "mean": 6.650716112978141,
+        "min": 3.388824885298308,
+        "q25": 5.559671995681397,
+        "median": 6.483658883734444,
+        "q75": 7.767269112873104,
+        "max": 10.610273889297414,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "ci95_percentage_points": [
+        6.325443414057061,
+        6.97598881189922
+      ],
+      "interaction_mean": 0.0665071611297814,
+      "comparison_mean": 0.0,
+      "coverage": {
+        "n": 100,
+        "mean": 0.97765125,
+        "ci95": [
+          0.9737999214989537,
+          0.9815025785010463
+        ],
+        "min": 0.92,
+        "q25": 0.966375,
+        "median": 0.98175,
+        "q75": 0.9929375,
+        "max": 1.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "matched_count": {
+        "n": 100,
+        "mean": 7821.21,
+        "ci95": [
+          7790.39937199163,
+          7852.02062800837
+        ],
+        "min": 7360.0,
+        "q25": 7731.0,
+        "median": 7854.0,
+        "q75": 7943.5,
+        "max": 8000.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "empty_counts": {
+        "linear": 0,
+        "interaction": 17879,
+        "nuisance": 0
+      },
+      "singleton_counts": {
+        "linear": 0,
+        "interaction": 4015,
+        "nuisance": 0
+      },
+      "near_zero": {
+        "linear": 0.0002017184443108272,
+        "interaction": 1.4949359417661923e-05,
+        "nuisance": 7.150556999847179e-05
+      }
+    },
+    "interaction_minus_nuisance": {
+      "difference_percentage_points": {
+        "n": 100,
+        "mean": 6.650716112978141,
+        "min": 3.388824885298308,
+        "q25": 5.559671995681397,
+        "median": 6.483658883734444,
+        "q75": 7.767269112873104,
+        "max": 10.610273889297414,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "ci95_percentage_points": [
+        6.325443414057061,
+        6.97598881189922
+      ],
+      "interaction_mean": 0.0665071611297814,
+      "comparison_mean": 0.0,
+      "coverage": {
+        "n": 100,
+        "mean": 0.97765125,
+        "ci95": [
+          0.9737999214989537,
+          0.9815025785010463
+        ],
+        "min": 0.92,
+        "q25": 0.966375,
+        "median": 0.98175,
+        "q75": 0.9929375,
+        "max": 1.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "matched_count": {
+        "n": 100,
+        "mean": 7821.21,
+        "ci95": [
+          7790.39937199163,
+          7852.02062800837
+        ],
+        "min": 7360.0,
+        "q25": 7731.0,
+        "median": 7854.0,
+        "q75": 7943.5,
+        "max": 8000.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 100
+      },
+      "empty_counts": {
+        "linear": 0,
+        "interaction": 17879,
+        "nuisance": 0
+      },
+      "singleton_counts": {
+        "linear": 0,
+        "interaction": 4015,
+        "nuisance": 0
+      },
+      "near_zero": {
+        "linear": 0.0002017184443108272,
+        "interaction": 1.4949359417661923e-05,
+        "nuisance": 7.150556999847179e-05
+      }
+    }
+  },
+  "reference_cases": [
+    {
+      "seed": 31001,
+      "gamma": 0,
+      "family": "linear",
+      "candidate_count": 20,
+      "point_count": 30
+    },
+    {
+      "seed": 31001,
+      "gamma": 0,
+      "family": "interaction",
+      "candidate_count": 20,
+      "point_count": 30
+    },
+    {
+      "seed": 31001,
+      "gamma": 0,
+      "family": "nuisance",
+      "candidate_count": 20,
+      "point_count": 30
+    },
+    {
+      "seed": 31001,
+      "gamma": 2,
+      "family": "linear",
+      "candidate_count": 20,
+      "point_count": 30
+    },
+    {
+      "seed": 31001,
+      "gamma": 2,
+      "family": "interaction",
+      "candidate_count": 20,
+      "point_count": 30
+    },
+    {
+      "seed": 31001,
+      "gamma": 2,
+      "family": "nuisance",
+      "candidate_count": 20,
+      "point_count": 30
+    }
+  ],
+  "runtime": {
+    "synthetic": {
+      "seconds": 225.35319416700077,
+      "peak_rss_mb": 521.328125
+    },
+    "credit": {
+      "seconds": 69.84464920800383,
+      "peak_rss_mb": 342.71875
+    }
+  }
+}

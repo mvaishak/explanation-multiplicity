@@ -1,0 +1,13 @@
+{
+  "pilot_seed": 31401,
+  "seconds": 3.1855775829972117,
+  "peak_rss_mb": 291.546875,
+  "source_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+  "candidate_counts": {
+    "linear": 4034,
+    "interaction": 76256
+  },
+  "coverage_count": 6000,
+  "coverage_fraction": 1.0,
+  "train_only_standardization_check": true
+}

@@ -1,0 +1,17 @@
+{
+  "pilot_seed": 31401,
+  "evaluation_seed": 31451,
+  "gamma": 2,
+  "seconds": 1.0858021669992013,
+  "repeat_seconds": 1.0456692500010831,
+  "peak_rss_mb": 360.71875,
+  "relative_coverage": 0.970875,
+  "all_definitions_coverage": 0.970625,
+  "candidate_counts": {
+    "linear": 4034,
+    "interaction": 76256,
+    "nuisance": 76256
+  },
+  "optimum_ordering_passed": true,
+  "deterministic_repeat_passed": true
+}

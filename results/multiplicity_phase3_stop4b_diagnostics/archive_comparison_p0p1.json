@@ -1,0 +1,20 @@
+{
+  "before_count": 239,
+  "after_count": 239,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "extras_before": {
+    "multiplicity_pilot/phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382",
+    "docs/multiplicity_phase3_results.md": "33f9aadcd64911c8295675df001f40869962f087122feea79cb89ed7bae8c178"
+  },
+  "extras_after": {
+    "multiplicity_pilot/phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382",
+    "docs/multiplicity_phase3_results.md": "33f9aadcd64911c8295675df001f40869962f087122feea79cb89ed7bae8c178"
+  },
+  "extras_equal": true,
+  "phase2_hash_command": "shasum -a 256 -c results/multiplicity_phase2/protocol.sha256",
+  "current_commit": "24210bb64a7b9dadfaee0645f5c80a419f1a1d84",
+  "current_status": "?? .DS_Store\n?? .serena/\n?? \"DSC 291 Presentation.pptx.pdf\"\n?? \"DSC 291 \\342\\200\\224 Paper 2.pptx.pdf\"\n?? \"DSC-291 Presentation .pptx.pdf\"\n?? \"DSC291 RiskSLIM (10.15).pdf\"\n?? DSC291_Presentation_102526.pptx.pdf\n?? \"Feature Attribution Evaluation \\342\\200\\224 Team Draft.pdf\"\n?? \"Interpretable Decision Sets (3).pptx.pdf\"\n?? LIME_Paper_Leading_DSC291.pdf\n?? \"Paper 11_ SHAP.pdf\"\n?? README.md\n?? cbm-claims-and-evidence.pptx.pdf\n?? cbm_pilot/\n?? docs/.DS_Store\n?? docs/experimental_protocol.md\n?? docs/experimental_protocol_rare_rule.md\n?? docs/final_paper_outline.md\n?? docs/final_project_comparison.md\n?? docs/final_project_execution_plan.md\n?? docs/final_project_selection.md\n?? docs/final_research_decision.md\n?? docs/go_no_go.md\n?? docs/heldout_results.md\n?? docs/human_annotation_feasibility.md\n?? docs/human_vote_protocol.md\n?? docs/independent_project_review.md\n?? docs/independent_validation.md\n?? docs/literature_and_novelty.md\n?? docs/literature_review.md\n?? docs/multiplicity_phase3_results.md\n?? docs/multiplicity_phase3_stage3_validation.md\n?? docs/pilot_results.md\n?? docs/plans/human-vote-validation.md\n?? docs/plans/multiplicity_phase3.md\n?? docs/plans/rare-rule-pilot.md\n?? docs/plans/reliability-pilot.md\n?? docs/rare_rule_decision.md\n?? docs/rare_rule_literature.md\n?? docs/rare_rule_pilot_results.md\n?? docs/rare_rule_protocol.md\n?? docs/rare_rule_validation.md\n?? docs/validation_report.md\n?? human_vote_config.json\n?? multiplicity_pilot/phase3.py\n?? multiplicity_pilot/phase3_cli.py\n?? multiplicity_pilot/phase3_config.json\n?? multiplicity_pilot/phase3_risk.py\n?? multiplicity_pilot/phase3_run.py\n?? multiplicity_pilot/phase3_stop4b_diagnostics.py\n?? multiplicity_pilot/phase3_validate.py\n?? pilot_config.json\n?? rare_rule_pilot/\n?? requirements.txt\n?? results/.DS_Store\n?? results/analysis_metadata.json\n?? results/audit.log\n?? results/cebab_diagnostics.csv\n?? results/cebab_estimates.csv\n?? results/cebab_metrics.csv\n?? results/cebab_predictions.npz\n?? results/cebab_run.json\n?? results/cebab_run.log\n?? results/cebab_tuning.csv\n?? results/figures/\n?? results/human_vote/\n?? results/joint_audit.csv\n?? results/multiplicity_phase3_confirm/\n?? results/multiplicity_phase3_pilot/\n?? results/multiplicity_phase3_stop4b_diagnostics/\n?? results/paired_contrasts.csv\n?? results/rare_rule/\n?? results/reliability_summary.csv\n?? results/stress_contrasts.csv\n?? results/summary.csv\n?? results/synthetic_diagnostics.csv\n?? results/synthetic_estimates.csv\n?? results/synthetic_metrics.csv\n?? results/synthetic_run.json\n?? results/synthetic_run.log\n?? results/synthetic_tuning.csv\n?? results/tests.log\n?? tests/test_core.py\n?? tests/test_human_vote.py\n?? tests/test_multiplicity_phase3.py\n?? tests/test_rare_rule.py\n",
+  "preserved": true
+}

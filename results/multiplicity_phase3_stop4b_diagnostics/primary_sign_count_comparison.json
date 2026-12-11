@@ -1,0 +1,22 @@
+{
+  "seed": 31001,
+  "gamma": 2,
+  "policy": "relative",
+  "checks": {
+    "linear": {
+      "exact_sign_counts_equal": true,
+      "points": 8000,
+      "eligible": 142
+    },
+    "interaction": {
+      "exact_sign_counts_equal": true,
+      "points": 8000,
+      "eligible": 167
+    },
+    "nuisance": {
+      "exact_sign_counts_equal": true,
+      "points": 8000,
+      "eligible": 426
+    }
+  }
+}

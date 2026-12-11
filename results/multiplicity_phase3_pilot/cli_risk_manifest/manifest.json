@@ -1,0 +1,309 @@
+{
+  "n": 400000,
+  "seeds": [
+    31461,
+    31462
+  ],
+  "radius": 8,
+  "conditions": {
+    "0": {
+      "linear": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "linear",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "2560e79427df0864d1355ccd4e500eaac87e99e14abf0080ffd3de831f796c4d",
+        "path": "linear_gamma0.npz",
+        "bytes": 60698,
+        "precision": {
+          "optimum_difference": 0.0001135950376352779,
+          "risk_diff_p99": 0.0013967283048083963,
+          "risk_diff_max": 0.0017692554515209569,
+          "membership_symmetric_difference": 2,
+          "membership_difference_fraction": 0.013888888888888888,
+          "near_threshold_count": 18,
+          "near_threshold_switches": 2,
+          "combined_optimum": 0.2220606476781019,
+          "combined_eligible": 144,
+          "passed": true
+        }
+      },
+      "interaction": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "interaction",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "a5ea09505c9841bc980d70c3f5dfbce5cacee5cb8ea9a7251ea92de8186e8b4d",
+        "path": "interaction_gamma0.npz",
+        "bytes": 1135037,
+        "precision": {
+          "optimum_difference": 0.0001135950376352779,
+          "risk_diff_p99": 0.0013017132207764348,
+          "risk_diff_max": 0.002108632812090616,
+          "membership_symmetric_difference": 21,
+          "membership_difference_fraction": 0.015195369030390739,
+          "near_threshold_count": 339,
+          "near_threshold_switches": 21,
+          "combined_optimum": 0.2220606476781019,
+          "combined_eligible": 1370,
+          "passed": true
+        }
+      },
+      "nuisance": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "nuisance",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "1062bdf21a9f62065883a2e55f0dbaa42a05781272b97d03f4de61f33a25ae99",
+        "path": "nuisance_gamma0.npz",
+        "bytes": 1134492,
+        "precision": {
+          "optimum_difference": 0.0001135950376352779,
+          "risk_diff_p99": 0.001353742353572046,
+          "risk_diff_max": 0.0018874766852173819,
+          "membership_symmetric_difference": 9,
+          "membership_difference_fraction": 0.013677811550151976,
+          "near_threshold_count": 182,
+          "near_threshold_switches": 9,
+          "combined_optimum": 0.2220606476781019,
+          "combined_eligible": 653,
+          "passed": true
+        }
+      }
+    },
+    "2": {
+      "linear": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "linear",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "831b6da7e91cda038af2ba22dfa161aa3be9eb08007c476fde15dc8995d3a9cf",
+        "path": "linear_gamma2.npz",
+        "bytes": 60482,
+        "precision": {
+          "optimum_difference": 0.00040639281009657857,
+          "risk_diff_p99": 0.0013306291182745666,
+          "risk_diff_max": 0.0015965789388197038,
+          "membership_symmetric_difference": 0,
+          "membership_difference_fraction": 0.0,
+          "near_threshold_count": 30,
+          "near_threshold_switches": 0,
+          "combined_optimum": 0.2646203287919295,
+          "combined_eligible": 140,
+          "passed": true
+        }
+      },
+      "interaction": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "interaction",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "68d61b6194a86e02a6471600ac33d2f0aa27c750193ec050d578a33df7a2eefc",
+        "path": "interaction_gamma2.npz",
+        "bytes": 1136109,
+        "precision": {
+          "optimum_difference": 0.00036341970465442186,
+          "risk_diff_p99": 0.0013378343137778442,
+          "risk_diff_max": 0.001990223639573907,
+          "membership_symmetric_difference": 12,
+          "membership_difference_fraction": 0.024242424242424242,
+          "near_threshold_count": 203,
+          "near_threshold_switches": 12,
+          "combined_optimum": 0.22791692447461243,
+          "combined_eligible": 490,
+          "passed": true
+        }
+      },
+      "nuisance": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+              "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+              "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+            }
+          },
+          "family": "nuisance",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31461,
+            31462
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "275390b2ee7218f27aba6cf12144906e1f077abe186b6cd8d18491e9bdd66323",
+        "path": "nuisance_gamma2.npz",
+        "bytes": 1130929,
+        "precision": {
+          "optimum_difference": 0.00040639281009657857,
+          "risk_diff_p99": 0.0013513738741105646,
+          "risk_diff_max": 0.001791574949829955,
+          "membership_symmetric_difference": 6,
+          "membership_difference_fraction": 0.009287925696594427,
+          "near_threshold_count": 207,
+          "near_threshold_switches": 6,
+          "combined_optimum": 0.2646203287919295,
+          "combined_eligible": 644,
+          "passed": true
+        }
+      }
+    }
+  },
+  "all_precision_passed": true
+}

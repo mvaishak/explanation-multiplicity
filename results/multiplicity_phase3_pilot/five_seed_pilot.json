@@ -1,0 +1,81 @@
+{
+  "records": [
+    {
+      "seed": 31401,
+      "gamma": 0,
+      "seconds": 0.7542787909987965,
+      "relative_coverage": 1.0,
+      "all_definitions_coverage": 1.0
+    },
+    {
+      "seed": 31401,
+      "gamma": 2,
+      "seconds": 1.0432774590008194,
+      "relative_coverage": 0.970875,
+      "all_definitions_coverage": 0.970625
+    },
+    {
+      "seed": 31402,
+      "gamma": 0,
+      "seconds": 0.6661849169977359,
+      "relative_coverage": 1.0,
+      "all_definitions_coverage": 1.0
+    },
+    {
+      "seed": 31402,
+      "gamma": 2,
+      "seconds": 1.0244460410031024,
+      "relative_coverage": 0.952875,
+      "all_definitions_coverage": 0.949
+    },
+    {
+      "seed": 31403,
+      "gamma": 0,
+      "seconds": 0.8276666669989936,
+      "relative_coverage": 1.0,
+      "all_definitions_coverage": 1.0
+    },
+    {
+      "seed": 31403,
+      "gamma": 2,
+      "seconds": 1.4865724589981255,
+      "relative_coverage": 0.986,
+      "all_definitions_coverage": 0.977875
+    },
+    {
+      "seed": 31404,
+      "gamma": 0,
+      "seconds": 1.0525418329998502,
+      "relative_coverage": 1.0,
+      "all_definitions_coverage": 1.0
+    },
+    {
+      "seed": 31404,
+      "gamma": 2,
+      "seconds": 1.200280874996679,
+      "relative_coverage": 0.9905,
+      "all_definitions_coverage": 0.986
+    },
+    {
+      "seed": 31405,
+      "gamma": 0,
+      "seconds": 0.8776230410003336,
+      "relative_coverage": 1.0,
+      "all_definitions_coverage": 0.999
+    },
+    {
+      "seed": 31405,
+      "gamma": 2,
+      "seconds": 1.0690814169938676,
+      "relative_coverage": 0.9905,
+      "all_definitions_coverage": 0.98025
+    }
+  ],
+  "total_seconds": 10.002158875002351,
+  "peak_rss_mb": 445.640625,
+  "embedding_error_equality": true,
+  "common_cap_inclusion": true,
+  "decomposition": true,
+  "pairwise_range": true,
+  "matched_nonempty": true
+}

@@ -1,0 +1,21 @@
+{
+  "n": 100,
+  "baseline": "zero_vector",
+  "gamma": 2,
+  "policy": "relative",
+  "eval_seed": 31101,
+  "training_seed_range": [
+    31001,
+    31100
+  ],
+  "mean_pair": {
+    "linear": 0.0,
+    "interaction": 0.06662440142245096,
+    "nuisance": 0.0
+  },
+  "mean_contrasts": {
+    "interaction_minus_linear": 0.06662440142245096,
+    "interaction_minus_nuisance": 0.06662440142245096
+  },
+  "mean_coverage": 0.97765125
+}

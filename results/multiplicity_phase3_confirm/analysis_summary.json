@@ -1,0 +1,3180 @@
+{
+  "synthetic": {
+    "0": {
+      "relative": {
+        "coverage": {
+          "mean": 0.99997125,
+          "min": 0.997125,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 76.23,
+              "min": 18,
+              "max": 153,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.29047,
+              "min": 0.134,
+              "max": 0.441375,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.00024310310638032726,
+              "min": 0.0,
+              "max": 0.016679167343101244,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5676.24,
+              "min": 4469,
+              "max": 6928,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 452.5,
+              "min": 93,
+              "max": 1208,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.35083375,
+              "min": 0.20075,
+              "max": 0.503,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.01126501481435744,
+              "min": 4.5504763544536276e-05,
+              "max": 0.046959100611761215,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.1668100661276169,
+              "min": 0.0015,
+              "max": 0.392,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 3.988863615714592e-05,
+              "min": 0.0,
+              "max": 0.0025704939148644013,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.01155224205843988,
+              "min": 4.6444559228650134e-05,
+              "max": 0.04786275906032986,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.011552805185824421,
+              "min": 4.6444559228650134e-05,
+              "max": 0.04786275906032986,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5193.33,
+              "min": 3976,
+              "max": 6394,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.01352251892943418,
+              "min": 5.693433036538789e-05,
+              "max": 0.054383559824602065,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.20356549231281396,
+              "min": 0.001876759461995621,
+              "max": 0.5138329979879276,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0.23,
+              "min": 0,
+              "max": 23,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.36,
+              "min": 0,
+              "max": 30,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.00246144888672851,
+                "min": 6.420058430789286e-05,
+                "max": 0.012241093433399726,
+                "null_count": 0
+              },
+              {
+                "mean": 0.020068580741986367,
+                "min": 0.0,
+                "max": 0.0938059077554153,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 266.3,
+              "min": 51,
+              "max": 975,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.366575,
+              "min": 0.182375,
+              "max": 0.528625,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.00011105841701418817,
+              "min": 0.0,
+              "max": 0.007263132060774586,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5067.4,
+              "min": 3771,
+              "max": 6541,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.34,
+              "min": 0,
+              "max": 34,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "common": {
+        "coverage": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 76.23,
+              "min": 18,
+              "max": 153,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.29047,
+              "min": 0.134,
+              "max": 0.441375,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.00024310310638032726,
+              "min": 0.0,
+              "max": 0.016679167343101244,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5676.24,
+              "min": 4469,
+              "max": 6928,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 701.66,
+              "min": 132,
+              "max": 1644,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.396195,
+              "min": 0.20075,
+              "max": 0.53825,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.013266020303937892,
+              "min": 4.5504763544536276e-05,
+              "max": 0.050184730654193356,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.20974625,
+              "min": 0.0015,
+              "max": 0.4554375,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 3.464634322344865e-05,
+              "min": 0.0,
+              "max": 0.0022444736431938895,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.013637284913407223,
+              "min": 4.6444559228650134e-05,
+              "max": 0.05109534566136738,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.013637284913407223,
+              "min": 4.6444559228650134e-05,
+              "max": 0.05109534566136738,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 4830.44,
+              "min": 3694,
+              "max": 6394,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.015946556104110794,
+              "min": 5.693433036538789e-05,
+              "max": 0.05918625835833566,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.2566515638876236,
+              "min": 0.001876759461995621,
+              "max": 0.5135350318471338,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.003291265870771402,
+                "min": 9.100952708907255e-05,
+                "max": 0.011977995887823162,
+                "null_count": 0
+              },
+              {
+                "mean": 0.023240774737104383,
+                "min": 0.0,
+                "max": 0.10021648896713212,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 389.09,
+              "min": 56,
+              "max": 1299,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.39991,
+              "min": 0.233125,
+              "max": 0.563125,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 9.535845819551479e-06,
+              "min": 0.0,
+              "max": 0.0009535845819551479,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0037956250000000004,
+              "min": 0.0,
+              "max": 0.3795625,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.00015805984323536532,
+              "min": 0.0,
+              "max": 0.007263132060774586,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 1.1297300063375098e-05,
+              "min": 0.0,
+              "max": 0.0011297300063375097,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 1.1297300063375098e-05,
+              "min": 0.0,
+              "max": 0.0011297300063375097,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 4800.72,
+              "min": 3495,
+              "max": 6135,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 1.1297300063375098e-05,
+              "min": 0.0,
+              "max": 0.0011297300063375097,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.005,
+              "min": 0.0,
+              "max": 0.5,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 1.9071691639102958e-05,
+                "min": 0.0,
+                "max": 0.0019071691639102957,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "population": {
+        "coverage": {
+          "mean": 0.999555,
+          "min": 0.979625,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 144,
+              "min": 144,
+              "max": 144,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.3325,
+              "min": 0.3325,
+              "max": 0.3325,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.325665653790654e-06,
+              "min": 0.0,
+              "max": 7.736013986013986e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5340,
+              "min": 5340,
+              "max": 5340,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 3.56,
+              "min": 0,
+              "max": 163,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.81,
+              "min": 0,
+              "max": 26,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 1365,
+              "min": 1365,
+              "max": 1365,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.39725,
+              "min": 0.39725,
+              "max": 0.39725,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.010166890203353101,
+              "min": 0.009275106894760679,
+              "max": 0.010434923233033636,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.16778577151652566,
+              "min": 0.14922802092637488,
+              "max": 0.17211975745325922,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 5.45372053944064e-06,
+              "min": 0.0,
+              "max": 7.804352510234863e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.01027044452763354,
+              "min": 0.010199319727891155,
+              "max": 0.01048202941137007,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.010270931640652771,
+              "min": 0.010120973588492418,
+              "max": 0.01048202941137007,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 4822,
+              "min": 4822,
+              "max": 4822,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.01260706261841717,
+              "min": 0.012504457482830418,
+              "max": 0.012879725767269581,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.21501347988386563,
+              "min": 0.213604313562837,
+              "max": 0.21671505599336374,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 1.18,
+              "min": 0,
+              "max": 71,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.09,
+              "min": 0,
+              "max": 5,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0016935731305225516,
+                "min": 0.001533172471462298,
+                "max": 0.001919664531213721,
+                "null_count": 0
+              },
+              {
+                "mean": 0.018640207276183655,
+                "min": 0.01683060716504652,
+                "max": 0.01907561088568407,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 657,
+              "min": 657,
+              "max": 657,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.39875,
+              "min": 0.39875,
+              "max": 0.39875,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.2765392807204555e-06,
+              "min": 0.0,
+              "max": 7.480468749999999e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 4810,
+              "min": 4810,
+              "max": 4810,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 1.92,
+              "min": 0,
+              "max": 114,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.37,
+              "min": 0,
+              "max": 14,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "intersection": {
+        "coverage": {
+          "mean": 0.99944125,
+          "min": 0.9735,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 62.1,
+              "min": 18,
+              "max": 121,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.24681125,
+              "min": 0.134,
+              "max": 0.31925,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.268482999047024e-06,
+              "min": 0.0,
+              "max": 8.072916666666667e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 6025.51,
+              "min": 5446,
+              "max": 6928,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 3.58,
+              "min": 0,
+              "max": 163,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.96,
+              "min": 0,
+              "max": 32,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 350.54,
+              "min": 84,
+              "max": 866,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.2976775,
+              "min": 0.196,
+              "max": 0.375875,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.006623678602567536,
+              "min": 4.5504763544536276e-05,
+              "max": 0.021532473928572802,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.09749799886957178,
+              "min": 0.0015,
+              "max": 0.1701875,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.90225031205062e-06,
+              "min": 0.0,
+              "max": 7.994538834951457e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.006721023012596905,
+              "min": 4.6444559228650134e-05,
+              "max": 0.02166263696056327,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.006723855736556794,
+              "min": 4.6444559228650134e-05,
+              "max": 0.02166263696056327,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5618.58,
+              "min": 4993,
+              "max": 6432,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.007956131441325464,
+              "min": 5.693433036538789e-05,
+              "max": 0.024702548071295218,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.1195059054809587,
+              "min": 0.001876759461995621,
+              "max": 0.21528186996660775,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 2.62,
+              "min": 0,
+              "max": 189,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.51,
+              "min": 0,
+              "max": 21,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0008378300506346291,
+                "min": 2.817677813618581e-05,
+                "max": 0.00315756262359155,
+                "null_count": 0
+              },
+              {
+                "mean": 0.012409527154500442,
+                "min": 0.0,
+                "max": 0.04296036448796594,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 178.53,
+              "min": 45,
+              "max": 429,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.302995,
+              "min": 0.182375,
+              "max": 0.37275,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.218147265761759e-06,
+              "min": 0.0,
+              "max": 7.741116751269035e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5576.04,
+              "min": 5018,
+              "max": 6541,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 2.39,
+              "min": 0,
+              "max": 115,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 1.02,
+              "min": 0,
+              "max": 34,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "all_definitions": {
+        "coverage": {
+          "mean": 0.99944125,
+          "min": 0.9735,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "relative": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.29047,
+                "min": 0.134,
+                "max": 0.441375,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.01127086778289593,
+                "min": 4.5504763544536276e-05,
+                "max": 0.046959100611761215,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.16685827446734766,
+                "min": 0.0015,
+                "max": 0.392,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.35083375,
+                "min": 0.20075,
+                "max": 0.503,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.366575,
+                "min": 0.182375,
+                "max": 0.528625,
+                "null_count": 0
+              }
+            }
+          },
+          "population": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.3325,
+                "min": 0.3325,
+                "max": 0.3325,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.010166685787562753,
+                "min": 0.009333463371114464,
+                "max": 0.010434923233033636,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.16779160061967743,
+                "min": 0.15016692347200822,
+                "max": 0.17229387961557915,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.39725,
+                "min": 0.39725,
+                "max": 0.39725,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.39875,
+                "min": 0.39875,
+                "max": 0.39875,
+                "null_count": 0
+              }
+            }
+          },
+          "intersection": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.24681125,
+                "min": 0.134,
+                "max": 0.31925,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.006623678602567536,
+                "min": 4.5504763544536276e-05,
+                "max": 0.021532473928572802,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.09749799886957178,
+                "min": 0.0015,
+                "max": 0.1701875,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.2976775,
+                "min": 0.196,
+                "max": 0.375875,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.302995,
+                "min": 0.182375,
+                "max": 0.37275,
+                "null_count": 0
+              }
+            }
+          }
+        }
+      },
+      "fits": {
+        "linear": {
+          "optimum": {
+            "mean": 84.47,
+            "min": 66,
+            "max": 100,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 92.47,
+            "min": 74,
+            "max": 108,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 76.23,
+            "min": 18,
+            "max": 153,
+            "null_count": 0
+          }
+        },
+        "interaction": {
+          "optimum": {
+            "mean": 82.76,
+            "min": 64,
+            "max": 97,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 90.76,
+            "min": 72,
+            "max": 105,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 452.5,
+            "min": 93,
+            "max": 1208,
+            "null_count": 0
+          }
+        },
+        "nuisance": {
+          "optimum": {
+            "mean": 83.19,
+            "min": 66,
+            "max": 98,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 91.19,
+            "min": 74,
+            "max": 106,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 266.3,
+            "min": 51,
+            "max": 975,
+            "null_count": 0
+          }
+        }
+      },
+      "contrasts": {
+        "interaction_minus_linear": {
+          "mean": 0.01126501481435744,
+          "min": 4.5504763544536276e-05,
+          "max": 0.046959100611761215,
+          "null_count": 0
+        },
+        "interaction_minus_nuisance": {
+          "mean": 0.01126501481435744,
+          "min": 4.5504763544536276e-05,
+          "max": 0.046959100611761215,
+          "null_count": 0
+        }
+      }
+    },
+    "2": {
+      "relative": {
+        "coverage": {
+          "mean": 0.97765125,
+          "min": 0.92,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 79.8,
+              "min": 14,
+              "max": 173,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.2699675,
+              "min": 0.100375,
+              "max": 0.4625,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.0002017184443108272,
+              "min": 0.0,
+              "max": 0.013050232222972018,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5840.26,
+              "min": 4300,
+              "max": 7197,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 192.02,
+              "min": 16,
+              "max": 755,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.3505275,
+              "min": 0.18675,
+              "max": 0.49325,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0665071611297814,
+              "min": 0.03388824885298308,
+              "max": 0.10610273889297414,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.2676115145250257,
+              "min": 0.11538461538461539,
+              "max": 0.4689375,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 1.4949359417661927e-05,
+              "min": 0.0,
+              "max": 0.00014937970307097822,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.07360852914708675,
+              "min": 0.037916855816912204,
+              "max": 0.11951376154050733,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0729474778069069,
+              "min": 0.0367332523704594,
+              "max": 0.11951376154050733,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5195.78,
+              "min": 4054,
+              "max": 6506,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.06952305969678543,
+              "min": 0.03418063714026727,
+              "max": 0.11042812937550228,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.2706460933186543,
+              "min": 0.13917921918229326,
+              "max": 0.4569460390355913,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 178.79,
+              "min": 0,
+              "max": 640,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 40.15,
+              "min": 0,
+              "max": 493,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.04420519020437156,
+                "min": 0.005677190848360323,
+                "max": 0.13634864674385705,
+                "null_count": 0
+              },
+              {
+                "mean": 0.08880913205519124,
+                "min": 0.035830610920396556,
+                "max": 0.16258672525764076,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 259.07,
+              "min": 57,
+              "max": 869,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.343875,
+              "min": 0.1965,
+              "max": 0.494125,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 7.150556999847179e-05,
+              "min": 0.0,
+              "max": 0.004355178028035595,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5249,
+              "min": 4047,
+              "max": 6428,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "common": {
+        "coverage": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 79.8,
+              "min": 14,
+              "max": 173,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.2699675,
+              "min": 0.100375,
+              "max": 0.4625,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 0.00020137515023057085,
+              "min": 0.0,
+              "max": 0.013180639695133313,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5840.26,
+              "min": 4300,
+              "max": 7197,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 2356.27,
+              "min": 1004,
+              "max": 5297,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.6921925,
+              "min": 0.482125,
+              "max": 0.884375,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.08990138295467677,
+              "min": 0.048286813156334714,
+              "max": 0.13511971611492118,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.504284375,
+              "min": 0.32625,
+              "max": 0.7133125,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 1.733827438314606e-05,
+              "min": 0.0,
+              "max": 0.0004925520778429395,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.10347094222807722,
+              "min": 0.05436717903146775,
+              "max": 0.16804458403777658,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.10347094222807722,
+              "min": 0.05436717903146775,
+              "max": 0.16804458403777658,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 2462.46,
+              "min": 925,
+              "max": 4143,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.07316379640038989,
+              "min": 0.03299208742526383,
+              "max": 0.11276357753245117,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.3417330563758864,
+              "min": 0.13915635029802842,
+              "max": 0.6065715520968439,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0662708452175286,
+                "min": 0.02610983402047502,
+                "max": 0.1594702303189966,
+                "null_count": 0
+              },
+              {
+                "mean": 0.11353192069182494,
+                "min": 0.051702500781576365,
+                "max": 0.19437606167214794,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 373.69,
+              "min": 57,
+              "max": 1130,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.3748075,
+              "min": 0.1965,
+              "max": 0.612125,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 8.904379302065044e-05,
+              "min": 0.0,
+              "max": 0.004405008182910608,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5001.54,
+              "min": 3103,
+              "max": 6428,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "population": {
+        "coverage": {
+          "mean": 0.98416625,
+          "min": 0.94625,
+          "max": 0.992875,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 138,
+              "min": 138,
+              "max": 138,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.305875,
+              "min": 0.305875,
+              "max": 0.305875,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.105157847780924e-06,
+              "min": 0.0,
+              "max": 7.26661294892031e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5553,
+              "min": 5553,
+              "max": 5553,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 3.1,
+              "min": 0,
+              "max": 135,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 1.69,
+              "min": 0,
+              "max": 40,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 473,
+              "min": 473,
+              "max": 473,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.3985,
+              "min": 0.3985,
+              "max": 0.3985,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.07549670242173281,
+              "min": 0.06591031131062677,
+              "max": 0.08685763330628103,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.30544806185822654,
+              "min": 0.2738808825404923,
+              "max": 0.3404590742842729,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 1.4390243221548895e-05,
+              "min": 0.0,
+              "max": 0.00012367589734929346,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.08250332868671473,
+              "min": 0.07226365938255656,
+              "max": 0.09341706204828162,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.08184532390819656,
+              "min": 0.07237914398499823,
+              "max": 0.09252701501284388,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 4812,
+              "min": 4812,
+              "max": 4812,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.08002694370471888,
+              "min": 0.06940336992652245,
+              "max": 0.09126049035239749,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.30302888611803824,
+              "min": 0.2752493765586035,
+              "max": 0.32959268495428096,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 124.19,
+              "min": 57,
+              "max": 307,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 9.47,
+              "min": 3,
+              "max": 18,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.05152186647611131,
+                "min": 0.03704718220934297,
+                "max": 0.06800309404934334,
+                "null_count": 0
+              },
+              {
+                "mean": 0.09947153836735431,
+                "min": 0.08467479847130524,
+                "max": 0.11083740000858769,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 635,
+              "min": 635,
+              "max": 635,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.36825,
+              "min": 0.36825,
+              "max": 0.36825,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.080918765789369e-06,
+              "min": 0.0,
+              "max": 7.046434504140905e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5054,
+              "min": 5054,
+              "max": 5054,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 1.66,
+              "min": 0,
+              "max": 63,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 0.62,
+              "min": 0,
+              "max": 15,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "intersection": {
+        "coverage": {
+          "mean": 0.967205,
+          "min": 0.8935,
+          "max": 0.99025,
+          "null_count": 0
+        },
+        "families": {
+          "linear": {
+            "eligible_count": {
+              "mean": 66.46,
+              "min": 7,
+              "max": 116,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.22640625,
+              "min": 0.100375,
+              "max": 0.3015,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.290971097295206e-06,
+              "min": 0.0,
+              "max": 6.812838286411721e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 6188.75,
+              "min": 5588,
+              "max": 7197,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 4.59,
+              "min": 0,
+              "max": 141,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 2.19,
+              "min": 0,
+              "max": 52,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          },
+          "interaction": {
+            "eligible_count": {
+              "mean": 129.54,
+              "min": 8,
+              "max": 279,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.29254625,
+              "min": 0.1255,
+              "max": 0.3775,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0594648494389201,
+              "min": 0.03442028533337156,
+              "max": 0.08337083861928374,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.2278920176466996,
+              "min": 0.10200027401013838,
+              "max": 0.33684941889843356,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 1.6029094036999462e-05,
+              "min": 0.0,
+              "max": 0.00015223919450358403,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.06514030509203532,
+              "min": 0.03796028645833333,
+              "max": 0.09417019139886579,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.06444650340823177,
+              "min": 0.036614623835445156,
+              "max": 0.09268536892878601,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5659.63,
+              "min": 4980,
+              "max": 6996,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.06292843204431531,
+              "min": 0.033169284659762835,
+              "max": 0.0936251661620954,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.23991164400454126,
+              "min": 0.11556603773584906,
+              "max": 0.35509188361408883,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 259.96,
+              "min": 78,
+              "max": 852,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 38.01,
+              "min": 6,
+              "max": 525,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0387658489753238,
+                "min": 0.0020711143296428948,
+                "max": 0.06324662321527108,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0801638499025164,
+                "min": 0.03954788899478356,
+                "max": 0.1167216294079237,
+                "null_count": 0
+              }
+            ]
+          },
+          "nuisance": {
+            "eligible_count": {
+              "mean": 185.97,
+              "min": 32,
+              "max": 472,
+              "null_count": 0
+            },
+            "predictive_ambiguity_full": {
+              "mean": 0.2837125,
+              "min": 0.16075,
+              "max": 0.351875,
+              "null_count": 0
+            },
+            "conditioned_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "conditioned_matched_zero": {
+              "mean": 4.274529835336243e-06,
+              "min": 0.0,
+              "max": 6.877453377263733e-05,
+              "null_count": 0
+            },
+            "unconditional_full_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unconditional_matched_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_count": {
+              "mean": 5730.3,
+              "min": 5185,
+              "max": 6714,
+              "null_count": 0
+            },
+            "unanimous_pair": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "unanimous_existential": {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            "empty_count": {
+              "mean": 2.97,
+              "min": 0,
+              "max": 109,
+              "null_count": 0
+            },
+            "singleton_count": {
+              "mean": 1.02,
+              "min": 0,
+              "max": 29,
+              "null_count": 0
+            },
+            "conditioned_pair_features": [
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              }
+            ]
+          }
+        }
+      },
+      "all_definitions": {
+        "coverage": {
+          "mean": 0.967205,
+          "min": 0.8935,
+          "max": 0.99025,
+          "null_count": 0
+        },
+        "families": {
+          "relative": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.2699675,
+                "min": 0.100375,
+                "max": 0.4625,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.06708968538382476,
+                "min": 0.034765749748066496,
+                "max": 0.10831129723806067,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.2701208453367412,
+                "min": 0.11837237977805179,
+                "max": 0.4749168159713335,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.3505275,
+                "min": 0.18675,
+                "max": 0.49325,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.343875,
+                "min": 0.1965,
+                "max": 0.494125,
+                "null_count": 0
+              }
+            }
+          },
+          "population": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.305875,
+                "min": 0.305875,
+                "max": 0.305875,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.0751452752846208,
+                "min": 0.06327646790340082,
+                "max": 0.08697220215554323,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.305070819420697,
+                "min": 0.26209069735580215,
+                "max": 0.34652197357778375,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.3985,
+                "min": 0.3985,
+                "max": 0.3985,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.36825,
+                "min": 0.36825,
+                "max": 0.36825,
+                "null_count": 0
+              }
+            }
+          },
+          "intersection": {
+            "linear": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.22640625,
+                "min": 0.100375,
+                "max": 0.3015,
+                "null_count": 0
+              }
+            },
+            "interaction": {
+              "conditioned_matched_pair": {
+                "mean": 0.0594648494389201,
+                "min": 0.03442028533337156,
+                "max": 0.08337083861928374,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.2278920176466996,
+                "min": 0.10200027401013838,
+                "max": 0.33684941889843356,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.29254625,
+                "min": 0.1255,
+                "max": 0.3775,
+                "null_count": 0
+              }
+            },
+            "nuisance": {
+              "conditioned_matched_pair": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "conditioned_matched_existential": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "null_count": 0
+              },
+              "predictive_ambiguity_full": {
+                "mean": 0.2837125,
+                "min": 0.16075,
+                "max": 0.351875,
+                "null_count": 0
+              }
+            }
+          }
+        }
+      },
+      "fits": {
+        "linear": {
+          "optimum": {
+            "mean": 101.25,
+            "min": 81,
+            "max": 120,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 109.25,
+            "min": 89,
+            "max": 128,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 79.8,
+            "min": 14,
+            "max": 173,
+            "null_count": 0
+          }
+        },
+        "interaction": {
+          "optimum": {
+            "mean": 84.85,
+            "min": 64,
+            "max": 103,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 92.85,
+            "min": 72,
+            "max": 111,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 192.02,
+            "min": 16,
+            "max": 755,
+            "null_count": 0
+          }
+        },
+        "nuisance": {
+          "optimum": {
+            "mean": 100.03,
+            "min": 81,
+            "max": 117,
+            "null_count": 0
+          },
+          "cap_errors": {
+            "mean": 108.03,
+            "min": 89,
+            "max": 125,
+            "null_count": 0
+          },
+          "eligible_count": {
+            "mean": 259.07,
+            "min": 57,
+            "max": 869,
+            "null_count": 0
+          }
+        }
+      },
+      "contrasts": {
+        "interaction_minus_linear": {
+          "mean": 0.0665071611297814,
+          "min": 0.03388824885298308,
+          "max": 0.10610273889297414,
+          "null_count": 0
+        },
+        "interaction_minus_nuisance": {
+          "mean": 0.0665071611297814,
+          "min": 0.03388824885298308,
+          "max": 0.10610273889297414,
+          "null_count": 0
+        }
+      }
+    }
+  },
+  "credit": {
+    "relative": {
+      "coverage": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "null_count": 0
+      },
+      "families": {
+        "linear": {
+          "eligible_count": {
+            "mean": 86.45,
+            "min": 82,
+            "max": 93,
+            "null_count": 0
+          },
+          "predictive_ambiguity_full": {
+            "mean": 0.21651666666666666,
+            "min": 0.2075,
+            "max": 0.2305,
+            "null_count": 0
+          },
+          "conditioned_matched_pair": {
+            "mean": 0.1503508933647015,
+            "min": 0.14248298504575407,
+            "max": 0.16557918063481883,
+            "null_count": 0
+          },
+          "conditioned_matched_existential": {
+            "mean": 0.4999208333333333,
+            "min": 0.4984166666666667,
+            "max": 0.5,
+            "null_count": 0
+          },
+          "conditioned_matched_zero": {
+            "mean": 0.06717207376296652,
+            "min": 0.062235018350992447,
+            "max": 0.07056117640043026,
+            "null_count": 0
+          },
+          "unconditional_full_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unconditional_matched_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unanimous_count": {
+            "mean": 4700.9,
+            "min": 4617,
+            "max": 4755,
+            "null_count": 0
+          },
+          "unanimous_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unanimous_existential": {
+            "mean": 0.5,
+            "min": 0.5,
+            "max": 0.5,
+            "null_count": 0
+          },
+          "empty_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "singleton_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "conditioned_pair_features": [
+            {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            {
+              "mean": 0.300701786729403,
+              "min": 0.28496597009150815,
+              "max": 0.33115836126963766,
+              "null_count": 0
+            }
+          ]
+        },
+        "interaction": {
+          "eligible_count": {
+            "mean": 876.1,
+            "min": 722,
+            "max": 999,
+            "null_count": 0
+          },
+          "predictive_ambiguity_full": {
+            "mean": 0.261025,
+            "min": 0.2505,
+            "max": 0.273,
+            "null_count": 0
+          },
+          "conditioned_matched_pair": {
+            "mean": 0.2161300414070402,
+            "min": 0.2121391916055046,
+            "max": 0.22476372105524745,
+            "null_count": 0
+          },
+          "conditioned_matched_existential": {
+            "mean": 0.5785166666666667,
+            "min": 0.51575,
+            "max": 0.6389166666666667,
+            "null_count": 0
+          },
+          "conditioned_matched_zero": {
+            "mean": 0.006951873376515326,
+            "min": 0.006087612590049015,
+            "max": 0.008178232171376613,
+            "null_count": 0
+          },
+          "unconditional_full_pair": {
+            "mean": 0.21424209739426925,
+            "min": 0.20898461274086902,
+            "max": 0.22408095682967444,
+            "null_count": 0
+          },
+          "unconditional_matched_pair": {
+            "mean": 0.21424209739426925,
+            "min": 0.20898461274086902,
+            "max": 0.22408095682967444,
+            "null_count": 0
+          },
+          "unanimous_count": {
+            "mean": 4433.85,
+            "min": 4362,
+            "max": 4497,
+            "null_count": 0
+          },
+          "unanimous_pair": {
+            "mean": 0.2246231186968506,
+            "min": 0.2206917848501167,
+            "max": 0.23242915138927916,
+            "null_count": 0
+          },
+          "unanimous_existential": {
+            "mean": 0.5798834212309154,
+            "min": 0.5082022471910113,
+            "max": 0.6538897709231118,
+            "null_count": 0
+          },
+          "empty_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "singleton_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "conditioned_pair_features": [
+            {
+              "mean": 0.0021381793837164085,
+              "min": 0.00020088910911105599,
+              "max": 0.0057393737997495885,
+              "null_count": 0
+            },
+            {
+              "mean": 0.430121903430364,
+              "min": 0.4186613271290595,
+              "max": 0.4493265530013838,
+              "null_count": 0
+            }
+          ]
+        }
+      }
+    },
+    "common": {
+      "coverage": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "null_count": 0
+      },
+      "families": {
+        "linear": {
+          "eligible_count": {
+            "mean": 86.45,
+            "min": 82,
+            "max": 93,
+            "null_count": 0
+          },
+          "predictive_ambiguity_full": {
+            "mean": 0.21651666666666666,
+            "min": 0.2075,
+            "max": 0.2305,
+            "null_count": 0
+          },
+          "conditioned_matched_pair": {
+            "mean": 0.1503508933647015,
+            "min": 0.14248298504575407,
+            "max": 0.16557918063481883,
+            "null_count": 0
+          },
+          "conditioned_matched_existential": {
+            "mean": 0.4999208333333333,
+            "min": 0.4984166666666667,
+            "max": 0.5,
+            "null_count": 0
+          },
+          "conditioned_matched_zero": {
+            "mean": 0.06717207376296652,
+            "min": 0.062235018350992447,
+            "max": 0.07056117640043026,
+            "null_count": 0
+          },
+          "unconditional_full_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unconditional_matched_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unanimous_count": {
+            "mean": 4700.9,
+            "min": 4617,
+            "max": 4755,
+            "null_count": 0
+          },
+          "unanimous_pair": {
+            "mean": 0.15316508377474258,
+            "min": 0.14463667820069206,
+            "max": 0.17012345679012347,
+            "null_count": 0
+          },
+          "unanimous_existential": {
+            "mean": 0.5,
+            "min": 0.5,
+            "max": 0.5,
+            "null_count": 0
+          },
+          "empty_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "singleton_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "conditioned_pair_features": [
+            {
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "null_count": 0
+            },
+            {
+              "mean": 0.300701786729403,
+              "min": 0.28496597009150815,
+              "max": 0.33115836126963766,
+              "null_count": 0
+            }
+          ]
+        },
+        "interaction": {
+          "eligible_count": {
+            "mean": 876.1,
+            "min": 722,
+            "max": 999,
+            "null_count": 0
+          },
+          "predictive_ambiguity_full": {
+            "mean": 0.261025,
+            "min": 0.2505,
+            "max": 0.273,
+            "null_count": 0
+          },
+          "conditioned_matched_pair": {
+            "mean": 0.2161300414070402,
+            "min": 0.2121391916055046,
+            "max": 0.22476372105524745,
+            "null_count": 0
+          },
+          "conditioned_matched_existential": {
+            "mean": 0.5785166666666667,
+            "min": 0.51575,
+            "max": 0.6389166666666667,
+            "null_count": 0
+          },
+          "conditioned_matched_zero": {
+            "mean": 0.006951873376515326,
+            "min": 0.006087612590049015,
+            "max": 0.008178232171376613,
+            "null_count": 0
+          },
+          "unconditional_full_pair": {
+            "mean": 0.21424209739426925,
+            "min": 0.20898461274086902,
+            "max": 0.22408095682967444,
+            "null_count": 0
+          },
+          "unconditional_matched_pair": {
+            "mean": 0.21424209739426925,
+            "min": 0.20898461274086902,
+            "max": 0.22408095682967444,
+            "null_count": 0
+          },
+          "unanimous_count": {
+            "mean": 4433.85,
+            "min": 4362,
+            "max": 4497,
+            "null_count": 0
+          },
+          "unanimous_pair": {
+            "mean": 0.2246231186968506,
+            "min": 0.2206917848501167,
+            "max": 0.23242915138927916,
+            "null_count": 0
+          },
+          "unanimous_existential": {
+            "mean": 0.5798834212309154,
+            "min": 0.5082022471910113,
+            "max": 0.6538897709231118,
+            "null_count": 0
+          },
+          "empty_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "singleton_count": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "null_count": 0
+          },
+          "conditioned_pair_features": [
+            {
+              "mean": 0.0021381793837164085,
+              "min": 0.00020088910911105599,
+              "max": 0.0057393737997495885,
+              "null_count": 0
+            },
+            {
+              "mean": 0.430121903430364,
+              "min": 0.4186613271290595,
+              "max": 0.4493265530013838,
+              "null_count": 0
+            }
+          ]
+        }
+      }
+    },
+    "fits": {
+      "linear": {
+        "optimum": {
+          "mean": 3249.9,
+          "min": 3201,
+          "max": 3292,
+          "null_count": 0
+        },
+        "cap_errors": {
+          "mean": 3609.9,
+          "min": 3561,
+          "max": 3652,
+          "null_count": 0
+        },
+        "eligible_count": {
+          "mean": 86.45,
+          "min": 82,
+          "max": 93,
+          "null_count": 0
+        }
+      },
+      "interaction": {
+        "optimum": {
+          "mean": 3249.9,
+          "min": 3201,
+          "max": 3292,
+          "null_count": 0
+        },
+        "cap_errors": {
+          "mean": 3609.9,
+          "min": 3561,
+          "max": 3652,
+          "null_count": 0
+        },
+        "eligible_count": {
+          "mean": 876.1,
+          "min": 722,
+          "max": 999,
+          "null_count": 0
+        }
+      }
+    },
+    "contrast": {
+      "mean": 0.0657791480423387,
+      "min": 0.05128310526191873,
+      "max": 0.07294005710820275,
+      "null_count": 0
+    }
+  },
+  "paired": {
+    "interaction_minus_linear_gamma2_minus_gamma0": {
+      "mean": 0.05524214631542396,
+      "min": -0.013070851758778132,
+      "max": 0.1026736676054367,
+      "null_count": 0
+    },
+    "interaction_minus_nuisance_gamma2_minus_gamma0": {
+      "mean": 0.05524214631542396,
+      "min": -0.013070851758778132,
+      "max": 0.1026736676054367,
+      "null_count": 0
+    }
+  }
+}

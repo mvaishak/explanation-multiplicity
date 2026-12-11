@@ -1,0 +1,327 @@
+{
+  "stage": "confirm",
+  "configuration_sha256": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382",
+  "n": 400000,
+  "seeds": [
+    31201,
+    31301
+  ],
+  "radius": 8,
+  "conditions": {
+    "0": {
+      "linear": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "linear",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "c28725441aa84ae34905ce979a99a1d79a5e23fad346dff099e936d2e710be72",
+        "path": "linear_gamma0.npz",
+        "bytes": 60666,
+        "file_sha256": "ecd6b8280591ed298fe50727aeb1fb313a7be18a3e812ad0ffee8d8d849d1d88",
+        "precision": {
+          "optimum_difference": 0.0003313671396990847,
+          "risk_diff_p99": 0.0018595099498349343,
+          "risk_diff_max": 0.002109956986986572,
+          "membership_symmetric_difference": 0,
+          "membership_difference_fraction": 0.0,
+          "near_threshold_count": 19,
+          "near_threshold_switches": 0,
+          "combined_optimum": 0.22191096465265636,
+          "combined_eligible": 144,
+          "passed": true
+        }
+      },
+      "interaction": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "interaction",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "f7463d19b7ecc24c32a263b45b6e2e2587ede280f82290382909a242f2937fb9",
+        "path": "interaction_gamma0.npz",
+        "bytes": 1135113,
+        "file_sha256": "18fe5b78b7ee7a78cea70a25219f0d249f0f4be414e0acb3d8a2db73b4f2ec92",
+        "precision": {
+          "optimum_difference": 0.0003313671396990847,
+          "risk_diff_p99": 0.001775627988142528,
+          "risk_diff_max": 0.0024953924071178246,
+          "membership_symmetric_difference": 14,
+          "membership_difference_fraction": 0.010189228529839884,
+          "near_threshold_count": 338,
+          "near_threshold_switches": 14,
+          "combined_optimum": 0.22191096465265636,
+          "combined_eligible": 1365,
+          "passed": true
+        }
+      },
+      "nuisance": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "nuisance",
+          "gamma": 0,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": 7.105427357601002e-15,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "8205ca6dd0bd7e3a43a403e4fa6c8839c3523f6d800e182e6f8866d967c8fd09",
+        "path": "nuisance_gamma0.npz",
+        "bytes": 1134360,
+        "file_sha256": "047c0ae2497dc8886f9adb72efa61138b0a8451b91904462c1e0e9c42b3955c1",
+        "precision": {
+          "optimum_difference": 0.0003313671396990847,
+          "risk_diff_p99": 0.001939545687787142,
+          "risk_diff_max": 0.0028715961630534914,
+          "membership_symmetric_difference": 11,
+          "membership_difference_fraction": 0.016591251885369532,
+          "near_threshold_count": 182,
+          "near_threshold_switches": 11,
+          "combined_optimum": 0.22191096465265636,
+          "combined_eligible": 657,
+          "passed": true
+        }
+      }
+    },
+    "2": {
+      "linear": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "linear",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "a56bf02439f886a65aa74806e25b99f1a73ca27a2a7e0b330f967b1c276c8191",
+        "path": "linear_gamma2.npz",
+        "bytes": 60465,
+        "file_sha256": "41eed27fa073509984ca8e247b93db5e9acc70300dfb7fbe95271a3512bfdbe6",
+        "precision": {
+          "optimum_difference": 0.00020251572474189183,
+          "risk_diff_p99": 0.001994184611299818,
+          "risk_diff_max": 0.0021959847704098867,
+          "membership_symmetric_difference": 3,
+          "membership_difference_fraction": 0.02142857142857143,
+          "near_threshold_count": 32,
+          "near_threshold_switches": 3,
+          "combined_optimum": 0.2654198579536434,
+          "combined_eligible": 138,
+          "passed": true
+        }
+      },
+      "interaction": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "interaction",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "914a823bde5473c6aba3e4955329335b09d62d4a6c91fea7f96f44b9761421b7",
+        "path": "interaction_gamma2.npz",
+        "bytes": 1136180,
+        "file_sha256": "46c0cc3331b62c33f437e7dffb9d001b7532591db45f90c9071921f0cdf464a2",
+        "precision": {
+          "optimum_difference": 9.436656046768466e-05,
+          "risk_diff_p99": 0.00194757412272073,
+          "risk_diff_max": 0.0027453689563209926,
+          "membership_symmetric_difference": 7,
+          "membership_difference_fraction": 0.014613778705636743,
+          "near_threshold_count": 194,
+          "near_threshold_switches": 7,
+          "combined_optimum": 0.22796932492895639,
+          "combined_eligible": 473,
+          "passed": true
+        }
+      },
+      "nuisance": {
+        "metadata": {
+          "identity": {
+            "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+            "source_sha256": {
+              "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+              "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+              "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+              "phase3_run.py": "814ee8dd0659566eb0aa5a582dbfba78105c0c0ececb76135fb57da700540425",
+              "phase3_cli.py": "337fe7d927f282041ad0d76e2449c7ff47aca8a3a0424aaf11f4fa8633189e08",
+              "phase3_config.json": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382"
+            }
+          },
+          "family": "nuisance",
+          "gamma": 2,
+          "noise": 0,
+          "n": 400000,
+          "seeds": [
+            31201,
+            31301
+          ],
+          "rho": 0.25,
+          "signal": [
+            1.5,
+            1.0
+          ],
+          "prevalence": 0.5,
+          "intercept": -0.06486129893097746,
+          "grid_radius": 8,
+          "tie": "score_ge_zero",
+          "nuisance_domain": 3,
+          "estimator_version": 1
+        },
+        "key": "1860e8832b98cd5c2207b19edb876eeb318434a158ad1bb7ade4651deaa5b419",
+        "path": "nuisance_gamma2.npz",
+        "bytes": 1130820,
+        "file_sha256": "e70cde6ec0cb945dbc61e0ff946b48dac713b183fdf3f1aeabab23534bd79113",
+        "precision": {
+          "optimum_difference": 0.00020251572474189183,
+          "risk_diff_p99": 0.0018249562014914177,
+          "risk_diff_max": 0.0022774767330482337,
+          "membership_symmetric_difference": 13,
+          "membership_difference_fraction": 0.0203125,
+          "near_threshold_count": 206,
+          "near_threshold_switches": 13,
+          "combined_optimum": 0.2654198579536434,
+          "combined_eligible": 635,
+          "passed": true
+        }
+      }
+    }
+  },
+  "timings_seconds": {
+    "31201_linear": 1.6946693329955451,
+    "31201_interaction": 34.725780459004454,
+    "31201_nuisance": 32.93080366600043,
+    "31301_linear": 1.7420832499992684,
+    "31301_interaction": 32.81043408400001,
+    "31301_nuisance": 32.71836737499689
+  },
+  "total_seconds": 136.80440349999844,
+  "peak_rss_mb": 138.453125,
+  "all_precision_passed": true
+}

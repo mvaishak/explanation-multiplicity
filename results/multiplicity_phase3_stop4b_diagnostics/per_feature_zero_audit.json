@@ -1,0 +1,726 @@
+{
+  "0": {
+    "relative": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "common": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 99,
+            "nonzero": 1,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 99,
+            "nonzero": 1,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 99,
+            "nonzero": 1,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "population": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "intersection": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    }
+  },
+  "2": {
+    "relative": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "common": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "population": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    },
+    "intersection": {
+      "linear": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      },
+      "nuisance": {
+        "unconditional_full": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "unconditional_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ],
+        "conditioned_matched": [
+          {
+            "feature": 1,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          },
+          {
+            "feature": 2,
+            "exact_zero": 100,
+            "nonzero": 0,
+            "undefined": 0
+          }
+        ]
+      }
+    }
+  }
+}

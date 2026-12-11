@@ -1,53 +1,55 @@
-# DSC 291 final paper reproduction
+# Paper reproduction
 
-**How Training-Error Caps Shape Predictive Multiplicity Across Nested Classifiers**
+**Feature Interactions and Attribution Disagreement in Finite Classifier Families**
 
-- [Compiled paper](main.pdf), [LaTeX source](main.tex), [bibliography](references.bib)
-- [Pre-revision PDF](versions/pre-revision-4f54777/main.pdf), [pre-revision source](versions/pre-revision-4f54777/main.tex), [revision log](../docs/paper_revision_log.md), [final review](../docs/paper_final_review.md)
-- [Scientific audit](../docs/final_scientific_audit.md), [frozen claim ledger](../docs/final_claim_ledger.md), [literature comparison](../docs/final_related_work.md), [evidence map](../docs/final_evidence_map.md)
-- [Paper figures, table rows, and recalculated values](artifacts/)
+[Compiled paper](main.pdf) | [LaTeX source](main.tex) | [Bibliography](references.bib)
 
-## Build from the delivered assets
+## Build the paper
 
-Use a LaTeX distribution with pdfLaTeX, latexmk, BibTeX, and the forloop package required by the ICML style. If the distribution lacks forloop.sty, install forloop through its package manager (for TeX Live, run tlmgr install forloop). The official author kit supplies the style, BibTeX style, and local algorithm and header dependencies included here.
+The current source uses the included ICML 2024 style files and two figure PDFs under `artifacts/`. Install a LaTeX distribution providing pdfLaTeX, BibTeX, and latexmk, then run:
 
-~~~bash
+```sh
 cd paper
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-~~~
+```
 
-The paper uses the unmodified [official ICML 2026 style](https://media.icml.cc/Conferences/ICML2026/Styles/icml2026.zip) in its attributed preprint mode. The archive SHA-256 is 8b29290f5828e176debb57ea9cc00252502973d55ea561a2f18a7f0a326bfc6c. The available course brief calls for a short paper in the ICML template, due December 12, 2026. A course-specific template release, exact page limit, author list, and AI-use policy remain unverified. The paper uses one author and includes an AI assistance disclosure.
+The December 10 manuscript is 10 pages. Earlier review reports describe earlier snapshots; their page counts and editorial findings don't certify the current manuscript. Course submission requirements remain unverified.
 
-## Regenerate the exhibits
+## Experiment environment
 
-From the workspace root, with uv and Python 3.13.7:
+From the repository root:
 
-~~~bash
-shasum -a 256 -c results/multiplicity_phase2/protocol.sha256
-shasum -a 256 -c paper/artifacts/claim_ledger.sha256
-uv run --no-project --python 3.13.7 \
-  --with-requirements multiplicity_pilot/requirements.txt \
-  python paper/build_artifacts.py
-~~~
+```sh
+uv venv --python 3.13.7
+uv pip install -r multiplicity_pilot/requirements.txt
+.venv/bin/python -m pytest -q tests/test_multiplicity.py tests/test_multiplicity_phase2.py tests/test_multiplicity_phase3.py
+```
 
-The builder reads exact.csv and sampling.csv.gz from [the Phase 2 directory](../results/multiplicity_phase2/), recalculates paired effects and search comparisons, and writes the paper assets. It redraws the spatial map from the archived evaluation coordinates and verified per-draw ambiguity masks. The [evidence map](../docs/final_evidence_map.md) gives the filters and source paths for each exhibit.
+Synthetic data are generated locally. Credit uses the public UCI Credit Default archive, downloaded by the runner into `data_cache/multiplicity/uci-credit.zip` and checked against a pinned SHA-256. The cache is excluded from Git.
 
-## Reproduce the study in a fresh directory
+## Saved evidence
 
-The [frozen protocol](../docs/plans/multiplicity_phase2.md), [Phase 2 settings](../multiplicity_pilot/phase2_config.json), and [pilot settings](../multiplicity_pilot/config.json) define the design. Synthetic data are generated locally. The runner uses the [UCI Credit Default archive](https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients), cached at data_cache/multiplicity/uci-credit.zip. It downloads the archive if needed and verifies SHA-256 56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602.
+The current results live in `results/multiplicity_phase3_confirm/`, `results/multiplicity_phase3_stop4b_diagnostics/`, and `results/multiplicity_phase3_p2/`. The confirmatory archive contains per-seed arrays and JSONL records, Credit splits, risk estimates, and validation summaries. Diagnostic and P2 folders include before/after SHA-256 manifests, independent checks, sensitivity results, and figure data.
 
-~~~bash
-export OPENBLAS_NUM_THREADS=1
-repeat_dir=$(mktemp -d)
-uv run --no-project --python 3.13.7 \
-  --with-requirements multiplicity_pilot/requirements.txt \
-  python -m multiplicity_pilot.phase2 --out "$repeat_dir"
-uv run --no-project --python 3.13.7 \
-  --with-requirements multiplicity_pilot/requirements.txt \
-  python -m multiplicity_pilot.phase2_summary "$repeat_dir"
-uv run --no-project --python 3.13.7 \
-  --with-requirements multiplicity_pilot/requirements.txt \
-  python -m multiplicity_pilot.phase2_verify results/multiplicity_phase2 --repeat "$repeat_dir"
-~~~
+The [Phase 3 protocol](../docs/plans/multiplicity_phase3.md), [configuration](../multiplicity_pilot/phase3_config.json), and [results report](../docs/multiplicity_phase3_results.md) define the run. Historical Phase 2 evidence remains in `results/multiplicity_phase2/`. Historical review documents and manuscript versions retain their original dates and scope.
 
-The verifier compares exact counts, sampled counts, splits, and unpacked archive content. It also checks membership, nesting and coverage invariants and independently replays selected development cases. [Phase 2 validation log](../results/multiplicity_phase2/validation.log) · [Summary reproduction log](../results/multiplicity_phase2/summary_reproduction.log)
+## Regenerate the displayed figures
+
+From the repository root, using the environment above:
+
+```sh
+.venv/bin/python paper/plot_readable_figure.py
+.venv/bin/python paper/plot_technical_figure.py
+```
+
+Both scripts read the committed `results/multiplicity_phase3_p2/figure/` data and selection metadata.
+
+## Repeat experiments
+
+The CLI exposes `risk`, `synthetic`, and `credit` subcommands:
+
+```sh
+.venv/bin/python -m multiplicity_pilot.phase3_cli --help
+```
+
+Use separate output directories to preserve the archived results. Confirmatory risk integration uses 400,000 observations per panel; synthetic runs use 100 replicates and the frozen settings. Rerunning the study can take substantial CPU time. The earlier `build_artifacts.py` generates historical Phase 2 exhibits; the current main figures use the plotting scripts above.

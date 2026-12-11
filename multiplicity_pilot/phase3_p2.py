@@ -22,11 +22,14 @@ OUT = ROOT / "results/multiplicity_phase3_p2"
 
 def archive_hashes() -> dict[str, str]:
     return {str(p.relative_to(CONFIRM)): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in sorted(CONFIRM.rglob("*")) if p.is_file()}
+            for p in sorted(CONFIRM.rglob("*")) if p.is_file() and p.name != ".DS_Store"}
 
 
 def assert_archive_unchanged() -> None:
     before = json.loads((OUT / "confirmatory_before_sha256.json").read_text())
+    # Finder metadata is outside the scientific archive. Keep historical manifests intact.
+    before = {name: digest for name, digest in before.items()
+              if Path(name).name != ".DS_Store"}
     current = archive_hashes()
     if before != current:
         raise AssertionError("Confirmatory archive differs from before manifest")

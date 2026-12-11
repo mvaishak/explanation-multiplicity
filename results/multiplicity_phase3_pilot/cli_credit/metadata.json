@@ -1,0 +1,43 @@
+{
+  "stage": "pilot",
+  "command": "credit",
+  "seeds": [
+    31401
+  ],
+  "identity": {
+    "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+    "source_sha256": {
+      "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+      "phase3.py": "c59c4a68a4ea2e0808d2f438cd428eb5b9a229824fc98a5f655f6d23c4d28aa2",
+      "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+      "phase3_run.py": "281a3bad70a25a8b20b9c09f0df8caac5f4ebdd230728645be3211bd425d8b84",
+      "phase3_cli.py": "fe3d9d76cc87daabe1afcef2c4e31424a855e0eff8b4e2a9c85cf49383f02377"
+    }
+  },
+  "seconds": 3.505805249995319,
+  "peak_rss_mb": 293.59375,
+  "records": 1,
+  "configuration": {
+    "grid_radius": 8,
+    "coefficient_step": 0.25,
+    "epsilon_bp": 200,
+    "train_n": null,
+    "validation_n": null,
+    "evaluation_n": 6000,
+    "evaluation_seed": null,
+    "population_cache": null,
+    "tau": 1e-06,
+    "score_sd_ddof": 0,
+    "baseline": "training_feature_mean",
+    "conditioning": "training_linear_reference_label",
+    "matched_rule": "all_families_nonempty",
+    "features": [
+      "x1",
+      "x2"
+    ],
+    "feature_weights": [
+      0.5,
+      0.5
+    ]
+  }
+}

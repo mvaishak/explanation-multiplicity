@@ -1,0 +1,76 @@
+{
+  "seed": 31001,
+  "gamma": 2,
+  "evaluation_row": 1,
+  "feature": 2,
+  "x": [
+    -1.5067300807341404,
+    0.8046187737491179
+  ],
+  "baseline": [
+    0.04798442445669051,
+    -0.007522756386826395
+  ],
+  "eligible_cap_errors": 88,
+  "reference_label": false,
+  "models": [
+    {
+      "candidate_id": 34306,
+      "coefficients": [
+        -1,
+        2,
+        4,
+        6
+      ],
+      "training_errors": 88,
+      "continuous_score": -8.069044926059089,
+      "prediction": false,
+      "raw_ig": [
+        -6.827199231050653,
+        -0.3055576675612137
+      ],
+      "score_sd": 7.440360081266725,
+      "normalized_ig": [
+        -0.9175898957148749,
+        -0.04106759138318375
+      ],
+      "strict_sign": [
+        -1,
+        -1
+      ],
+      "raw_completeness_residual": -8.881784197001252e-16,
+      "normalized_completeness_residual": -1.1102230246251565e-16,
+      "main_effect_factor": 4.0,
+      "interaction_factor": -4.37623696883235
+    },
+    {
+      "candidate_id": 35804,
+      "coefficients": [
+        -1,
+        7,
+        7,
+        8
+      ],
+      "training_errors": 88,
+      "continuous_score": -15.613525628344865,
+      "prediction": false,
+      "raw_ig": [
+        -15.840028497227806,
+        0.9461589934782886
+      ],
+      "score_sd": 13.055942346599675,
+      "normalized_ig": [
+        -1.2132428343139265,
+        0.0724696056676988
+      ],
+      "strict_sign": [
+        -1,
+        1
+      ],
+      "raw_completeness_residual": -1.7763568394002505e-15,
+      "normalized_completeness_residual": -2.220446049250313e-16,
+      "main_effect_factor": 7.0,
+      "interaction_factor": -5.8349826251098
+    }
+  ]
+}

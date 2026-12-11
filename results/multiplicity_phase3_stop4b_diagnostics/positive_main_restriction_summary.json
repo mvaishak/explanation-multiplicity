@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "description": "Post-confirmatory restriction to eligible Interaction candidates with strictly positive beta1 and beta2; keeps the original anchor and evaluates on original matched points where the restricted conditioned set is nonempty.",
+  "mean_restricted_pair": 0.06466735904764621,
+  "mean_original_pair": 0.0665071611297814,
+  "mean_positive_main_count": 189.94,
+  "min_restricted_coverage_of_original_matched": 0.9932496287295801,
+  "mean_restricted_coverage_of_original_matched": 0.9997036398592517,
+  "positive_replicates": 100
+}

@@ -1,0 +1,23 @@
+{
+  "stage": "post_confirmatory_exploratory",
+  "configuration_sha256": "66bc17373a0cfd45a5657d9b18f465966b77cac0fdb55cb473819fe06bcb9382",
+  "coefficient_step": 0.5,
+  "grid_radius": 4,
+  "raw_candidate_counts": {
+    "linear": 729,
+    "interaction": 6561,
+    "nuisance": 6561
+  },
+  "canonical_candidate_counts": {
+    "linear": 578,
+    "interaction": 5856,
+    "nuisance": 5856
+  },
+  "evaluation_seed": 31101,
+  "evaluation_n": 8000,
+  "seeds": [
+    31001,
+    31100
+  ],
+  "population_integration": false
+}

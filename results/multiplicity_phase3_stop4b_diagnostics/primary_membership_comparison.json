@@ -1,0 +1,19 @@
+{
+  "seed": 31001,
+  "gamma": 2,
+  "policy": "relative",
+  "source_sha256": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+  "exact_matched_membership_equal": true,
+  "matched_count": 7826,
+  "conditioned_counts": {
+    "linear": {
+      "conditioned_n_equal": true
+    },
+    "interaction": {
+      "conditioned_n_equal": true
+    },
+    "nuisance": {
+      "conditioned_n_equal": true
+    }
+  }
+}

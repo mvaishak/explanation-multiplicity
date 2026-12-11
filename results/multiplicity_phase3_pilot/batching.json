@@ -1,0 +1,30 @@
+[
+  {
+    "candidate_batch": 64,
+    "seconds": 1.005713749997085,
+    "peak_rss_mb": 100.9375,
+    "candidate_count": 76256,
+    "integration_rows": 10000
+  },
+  {
+    "candidate_batch": 128,
+    "seconds": 0.8988664580028853,
+    "peak_rss_mb": 106.46875,
+    "candidate_count": 76256,
+    "integration_rows": 10000
+  },
+  {
+    "candidate_batch": 256,
+    "seconds": 0.8766249170002993,
+    "peak_rss_mb": 114.484375,
+    "candidate_count": 76256,
+    "integration_rows": 10000
+  },
+  {
+    "candidate_batch": 512,
+    "seconds": 0.8968417910000426,
+    "peak_rss_mb": 138.078125,
+    "candidate_count": 76256,
+    "integration_rows": 10000
+  }
+]

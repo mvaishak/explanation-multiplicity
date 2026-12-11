@@ -1,0 +1,15 @@
+{
+  "before_file_count": 240,
+  "after_file_count": 240,
+  "prior_frozen_file_count": 239,
+  "before_manifest_sha256": "1c17b1092057c97d50599827b89fe17f27492ce0d665d4446e53866962b963d4",
+  "after_manifest_sha256": "1c17b1092057c97d50599827b89fe17f27492ce0d665d4446e53866962b963d4",
+  "prior_frozen_subset_sha256": "f18e7d411e46cf36b0850e73d4f098b3add02c136fe1ffc2d55f06ab7048b710",
+  "added_during_stage": [],
+  "removed_during_stage": [],
+  "changed_during_stage": [],
+  "extra_relative_to_prior_frozen_manifest": [
+    ".DS_Store"
+  ],
+  "changed_prior_frozen_files": []
+}

@@ -1,0 +1,44 @@
+{
+  "source_paired_csv": "results/multiplicity_phase3_p2/half_step/paired_seed_results.csv",
+  "units": "fractions; multiply by 100 for percentage points",
+  "half_minus_quarter_primary_contrast": {
+    "n": 100,
+    "mean": 0.002481135488234883,
+    "sd_ddof1": 0.009676710502551852,
+    "ci95": [
+      0.0005610661867591126,
+      0.004401204789710653
+    ],
+    "method": "paired descriptive Student t, two-sided, df=99"
+  },
+  "fixed_quarter_anchor_common_points": {
+    "n": 100,
+    "mean": 0.0022778435328756007,
+    "sd_ddof1": 0.01037369439705423,
+    "ci95": [
+      0.00021947750555439656,
+      0.0043362095601968045
+    ],
+    "method": "paired descriptive Student t, two-sided, df=99"
+  },
+  "half_minus_quarter_nuisance_igz_pair": {
+    "n": 100,
+    "mean": -0.08484937232960169,
+    "sd_ddof1": 0.05115570758861794,
+    "ci95": [
+      -0.09499977454637505,
+      -0.07469897011282832
+    ],
+    "method": "paired descriptive Student t, two-sided, df=99"
+  },
+  "seed31001_original_quarter_igz": {
+    "source": "results/multiplicity_phase3_stop4b_diagnostics/nuisance_attribution_replicates.jsonl",
+    "unconditional_full_pair": 0.024664418435495602,
+    "unconditional_full_denominator": 8000,
+    "conditioned_matched_pair": 0.027551742801209575,
+    "conditioned_matched_denominator": 7826,
+    "negative_beta3_unconditional": 6,
+    "eligible_unconditional": 426,
+    "sign_bound_unconditional": 0.027772267407260465
+  }
+}

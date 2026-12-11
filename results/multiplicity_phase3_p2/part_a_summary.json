@@ -1,0 +1,233 @@
+{
+  "stage": "post_confirmatory_exploratory",
+  "n_seeds": 100,
+  "half_step": {
+    "linear": {
+      "optimum": {
+        "mean": 102.78,
+        "min": 84.0,
+        "max": 122.0
+      },
+      "cap_errors": {
+        "mean": 110.78,
+        "min": 92.0,
+        "max": 130.0
+      },
+      "eligible_count": {
+        "mean": 14.7,
+        "min": 4.0,
+        "max": 29.0
+      },
+      "conditioned_matched_pair": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "conditioned_matched_existential": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "predictive_ambiguity_full": {
+        "mean": 0.24317874999999997,
+        "min": 0.087125,
+        "max": 0.4225
+      },
+      "reference_model_changed_seeds": 92
+    },
+    "interaction": {
+      "optimum": {
+        "mean": 87.5,
+        "min": 65.0,
+        "max": 111.0
+      },
+      "cap_errors": {
+        "mean": 95.5,
+        "min": 73.0,
+        "max": 119.0
+      },
+      "eligible_count": {
+        "mean": 29.9,
+        "min": 3.0,
+        "max": 128.0
+      },
+      "conditioned_matched_pair": {
+        "mean": 0.06898829661801627,
+        "min": 0.0184907795752613,
+        "max": 0.10936371551781582
+      },
+      "conditioned_matched_existential": {
+        "mean": 0.22992472229630778,
+        "min": 0.041267225883762734,
+        "max": 0.4196875
+      },
+      "predictive_ambiguity_full": {
+        "mean": 0.316735,
+        "min": 0.06325,
+        "max": 0.548625
+      },
+      "reference_model_changed_seeds": 90
+    },
+    "nuisance": {
+      "optimum": {
+        "mean": 102.13,
+        "min": 82.0,
+        "max": 118.0
+      },
+      "cap_errors": {
+        "mean": 110.13,
+        "min": 90.0,
+        "max": 126.0
+      },
+      "eligible_count": {
+        "mean": 33.49,
+        "min": 6.0,
+        "max": 86.0
+      },
+      "conditioned_matched_pair": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "conditioned_matched_existential": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "predictive_ambiguity_full": {
+        "mean": 0.31902125,
+        "min": 0.138125,
+        "max": 0.464
+      },
+      "reference_model_changed_seeds": 92
+    },
+    "interaction_minus_linear": 0.06898829661801627,
+    "interaction_minus_nuisance": 0.06898829661801627,
+    "half_matched": {
+      "mean": 7791.05,
+      "min": 6676,
+      "max": 8000
+    },
+    "quarter_matched": {
+      "mean": 7821.21,
+      "min": 7360,
+      "max": 8000
+    },
+    "common_matched": {
+      "mean": 7760.71,
+      "min": 6786,
+      "max": 8000
+    },
+    "reference_labels_changed_points": {
+      "mean": 295.18,
+      "min": 0,
+      "max": 1159
+    },
+    "matched_membership_changed_points": {
+      "mean": 179.8,
+      "min": 0,
+      "max": 1152
+    },
+    "half_nuisance_igz_pair": 0.09561895761500265,
+    "half_nuisance_igz_existential": 0.8101997012292442,
+    "reference_labels_changed_seeds": 92,
+    "matched_membership_changed_seeds": 90
+  },
+  "paired_half_minus_quarter": {
+    "linear_optimum": 1.53,
+    "linear_cap_errors": 1.53,
+    "linear_eligible_count": -65.1,
+    "linear_conditioned_matched_pair": 0.0,
+    "linear_conditioned_matched_existential": 0.0,
+    "linear_predictive_ambiguity_full": -0.026788749999999997,
+    "interaction_optimum": 2.65,
+    "interaction_cap_errors": 2.65,
+    "interaction_eligible_count": -162.12,
+    "interaction_conditioned_matched_pair": 0.002481135488234883,
+    "interaction_conditioned_matched_existential": -0.03768679222871787,
+    "interaction_predictive_ambiguity_full": -0.033792499999999996,
+    "nuisance_optimum": 2.1,
+    "nuisance_cap_errors": 2.1,
+    "nuisance_eligible_count": -225.58,
+    "nuisance_conditioned_matched_pair": 0.0,
+    "nuisance_conditioned_matched_existential": 0.0,
+    "nuisance_predictive_ambiguity_full": -0.024853750000000008,
+    "interaction_minus_linear": 0.002481135488234883,
+    "interaction_minus_nuisance": 0.002481135488234883,
+    "igz_pair_half_minus_quarter": -0.08484937232960169,
+    "igz_existential_half_minus_quarter": -0.17316315624003153,
+    "matched_count": -30.16
+  },
+  "fixed_quarter_anchor_common_points": {
+    "common_matched": 7760.71,
+    "quarter_interaction_pair_common": 0.06689422438814659,
+    "half_interaction_pair_common_fixed_anchor": 0.06917206792102217,
+    "common_fixed_anchor_pair_difference": 0.0022778435328756007,
+    "description": "Use the archived quarter-step Linear anchor for both grids; retain evaluation rows where all three families have a conditioned model under both grids."
+  },
+  "original_quarter_igz_distribution": {
+    "mean": 0.1804683299446043,
+    "min_q1_median_q3_max": [
+      0.0,
+      0.11735669431270089,
+      0.18366650366638293,
+      0.2308924625769695,
+      0.39779652530771625
+    ],
+    "population_skewness": 0.01770084841474492,
+    "above_mean_seeds": 51,
+    "top_ten": [
+      {
+        "seed": 31014,
+        "pair": 0.39779652530771625,
+        "eligible": 255
+      },
+      {
+        "seed": 31069,
+        "pair": 0.35359134718021973,
+        "eligible": 421
+      },
+      {
+        "seed": 31084,
+        "pair": 0.3434753030850821,
+        "eligible": 199
+      },
+      {
+        "seed": 31038,
+        "pair": 0.33389303522450353,
+        "eligible": 401
+      },
+      {
+        "seed": 31039,
+        "pair": 0.3123396296329306,
+        "eligible": 869
+      },
+      {
+        "seed": 31047,
+        "pair": 0.30912016913519985,
+        "eligible": 479
+      },
+      {
+        "seed": 31042,
+        "pair": 0.2997311743784513,
+        "eligible": 376
+      },
+      {
+        "seed": 31044,
+        "pair": 0.2839968915081799,
+        "eligible": 486
+      },
+      {
+        "seed": 31087,
+        "pair": 0.2761721630493878,
+        "eligible": 469
+      },
+      {
+        "seed": 31093,
+        "pair": 0.2734572089542064,
+        "eligible": 311
+      }
+    ],
+    "mean_without_top_ten": 0.16514732830005058
+  }
+}

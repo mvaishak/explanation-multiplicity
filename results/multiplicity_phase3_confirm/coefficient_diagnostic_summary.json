@@ -1,0 +1,20 @@
+{
+  "n": 100,
+  "gamma": 2,
+  "policy": "relative",
+  "description": "Unconditioned strict opposite-sign probability among original-feature raw coefficients in training-eligible canonical candidates. This is not the primary IG metric.",
+  "mean_coefficient_pair": {
+    "linear": [
+      0.0,
+      0.0
+    ],
+    "interaction": [
+      0.0002084678921581713,
+      0.003055401884702402
+    ],
+    "nuisance": [
+      0.0,
+      0.0
+    ]
+  }
+}

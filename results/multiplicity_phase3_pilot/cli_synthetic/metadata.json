@@ -1,0 +1,44 @@
+{
+  "stage": "pilot",
+  "command": "synthetic",
+  "seeds": [
+    31401
+  ],
+  "identity": {
+    "commit": "ddda0f9d2ed8536b530b5cf5d5f7b2d919e9e16f",
+    "source_sha256": {
+      "core.py": "f222f1ae814f782bd26738fe399068e2937e42c19d5745961cddd190b01e0395",
+      "phase3.py": "ba87fa58bf56b2b1db9990eb9957f537cf5e973c5a1f4772a1449bca4bf9d525",
+      "phase3_risk.py": "85134c45ded32b6a1147a6925144e70077d55d4e356b70eafb5e292a0effb681",
+      "phase3_run.py": "c8a44c6dbc63c1493e606e82a292061e995326187793382d76e12eca5e52ee1a",
+      "phase3_cli.py": "c9c6c9d9e23bf6aaf3f5dbb27a8109830b7816cd7c694d911a45f2ab4c5e43af",
+      "phase3_config.json": "09457f557fd00784cbb82ad87b293c28aa93dbe68728051bf9ee079398f8e4c7"
+    }
+  },
+  "seconds": 2.353479541001434,
+  "peak_rss_mb": 497.703125,
+  "records": 2,
+  "configuration": {
+    "grid_radius": 8,
+    "coefficient_step": 0.25,
+    "epsilon_bp": 200,
+    "train_n": 400,
+    "validation_n": 400,
+    "evaluation_n": 8000,
+    "evaluation_seed": 31451,
+    "population_cache": "results/multiplicity_phase3_pilot/cli_risk_manifest",
+    "tau": 1e-06,
+    "score_sd_ddof": 0,
+    "baseline": "training_feature_mean",
+    "conditioning": "training_linear_reference_label",
+    "matched_rule": "all_families_nonempty",
+    "features": [
+      "x1",
+      "x2"
+    ],
+    "feature_weights": [
+      0.5,
+      0.5
+    ]
+  }
+}

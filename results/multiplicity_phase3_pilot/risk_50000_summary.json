@@ -1,0 +1,88 @@
+{
+  "integration_n_each": 50000,
+  "seeds": [
+    31461,
+    31462
+  ],
+  "checks": {
+    "linear_gamma0": {
+      "optimum_difference": 0.00039313275259633684,
+      "risk_diff_p99": 0.003770939691482604,
+      "risk_diff_max": 0.004708307138294343,
+      "membership_symmetric_difference": 3,
+      "membership_difference_fraction": 0.020833333333333332,
+      "near_threshold_count": 19,
+      "near_threshold_switches": 3,
+      "combined_optimum": 0.222501692872843,
+      "combined_eligible": 143,
+      "passed": false,
+      "cache_bytes": 60535
+    },
+    "linear_gamma2": {
+      "optimum_difference": 0.00032148204565385363,
+      "risk_diff_p99": 0.003925357338817363,
+      "risk_diff_max": 0.00489579104033766,
+      "membership_symmetric_difference": 5,
+      "membership_difference_fraction": 0.03546099290780142,
+      "near_threshold_count": 33,
+      "near_threshold_switches": 5,
+      "combined_optimum": 0.26534557912266316,
+      "combined_eligible": 140,
+      "passed": false,
+      "cache_bytes": 60336
+    },
+    "interaction_gamma0": {
+      "optimum_difference": 0.00039313275259633684,
+      "risk_diff_p99": 0.003375543254165306,
+      "risk_diff_max": 0.004946773935515569,
+      "membership_symmetric_difference": 58,
+      "membership_difference_fraction": 0.041696621135873475,
+      "near_threshold_count": 335,
+      "near_threshold_switches": 58,
+      "combined_optimum": 0.222501692872843,
+      "combined_eligible": 1354,
+      "passed": false,
+      "cache_bytes": 1134890
+    },
+    "interaction_gamma2": {
+      "optimum_difference": 0.00046425385904577676,
+      "risk_diff_p99": 0.004039970808515117,
+      "risk_diff_max": 0.00520160514761403,
+      "membership_symmetric_difference": 25,
+      "membership_difference_fraction": 0.049800796812749,
+      "near_threshold_count": 196,
+      "near_threshold_switches": 25,
+      "combined_optimum": 0.22801671064632822,
+      "combined_eligible": 485,
+      "passed": false,
+      "cache_bytes": 1135851
+    },
+    "nuisance_gamma0": {
+      "optimum_difference": 0.00039313275259633684,
+      "risk_diff_p99": 0.0031456845328281524,
+      "risk_diff_max": 0.005057046194036685,
+      "membership_symmetric_difference": 25,
+      "membership_difference_fraction": 0.0380517503805175,
+      "near_threshold_count": 179,
+      "near_threshold_switches": 25,
+      "combined_optimum": 0.222501692872843,
+      "combined_eligible": 644,
+      "passed": false,
+      "cache_bytes": 1134473
+    },
+    "nuisance_gamma2": {
+      "optimum_difference": 0.00032148204565385363,
+      "risk_diff_p99": 0.003848506478921901,
+      "risk_diff_max": 0.005235241669795165,
+      "membership_symmetric_difference": 60,
+      "membership_difference_fraction": 0.08982035928143713,
+      "near_threshold_count": 210,
+      "near_threshold_switches": 60,
+      "combined_optimum": 0.26534557912266316,
+      "combined_eligible": 642,
+      "passed": false,
+      "cache_bytes": 1130393
+    }
+  },
+  "note": "Risk arrays survived the first pilot. Summary was reconstructed after a NumPy scalar JSON serialization failure; elapsed wall time in tool output was 17.3 seconds."
+}
