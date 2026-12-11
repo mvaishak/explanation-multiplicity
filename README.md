@@ -1,6 +1,6 @@
-# Feature interactions and attribution disagreement
+# Explanatory multiplicity
 
-DSC 291 course project: exact enumeration of finite Linear, Interaction, and Nuisance classifier families, with prediction and Integrated Gradients sign disagreement measured across eligible models.
+Exact enumeration of finite Linear, Interaction, and Nuisance classifier families, with prediction and Integrated Gradients sign disagreement measured across eligible models.
 
 Start with the [paper](paper/main.pdf), [source](paper/main.tex), and [reproduction guide](paper/README.md). The current manuscript includes later edits than the December 4 review reports.
 
