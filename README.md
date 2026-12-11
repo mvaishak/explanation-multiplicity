@@ -1,17 +1,23 @@
-# Explanatory multiplicity
+# Explanation multiplicity
 
-Exact enumeration of finite Linear, Interaction, and Nuisance classifier families, with prediction and Integrated Gradients sign disagreement measured across eligible models.
+Can classifiers with similar predictive performance make the same prediction while disagreeing about the direction of a feature's contribution?
 
-Start with the [paper](paper/main.pdf), [source](paper/main.tex), and [reproduction guide](paper/README.md). The current manuscript includes later edits than the December 4 review reports.
+This project examines explanation multiplicity through exact enumeration of finite classifier families and analytical Integrated Gradients (IG). It compares linear classifiers, classifiers with feature interactions, and classifiers with an independent nuisance feature.
 
-## Code and evidence
+Developed as a final research project for DSC 291: Explainable and Interpretable AI at UC San Diego.
 
-- `multiplicity_pilot/`: experiment runners, frozen configurations, summaries, and independent verification.
-- `tests/test_multiplicity*.py`: tests for the predictive multiplicity study and Phase 3 attribution calculations.
-- `results/multiplicity_phase3_confirm/`: 100-seed synthetic results, 20 Credit splits, risk estimates, and validation summaries.
-- `results/multiplicity_phase3_stop4b_diagnostics/`: independent verification and mechanism diagnostics.
-- `results/multiplicity_phase3_p2/`: grid sensitivity, summary results, and spatial figure data.
-- `docs/plans/multiplicity_phase3.md`: frozen Phase 3 protocol; `docs/multiplicity_phase3*` records the subsequent analysis.
-- `docs/manuscript*`: manuscript checkpoints and review records, dated at the time of each review.
+## Key findings
 
-Earlier predictive multiplicity analyses remain in `results/multiplicity/` and `results/multiplicity_phase2/`. Manuscript snapshots are preserved under `paper/versions/`.
+- Across 100 synthetic runs, Interaction models exhibit 6.65% pairwise attribution sign disagreement on the original features, compared with zero for Linear and Nuisance under the primary experimental condition.
+- Disagreement remains at 6.95% even where all eligible Interaction models predict the same class.
+- Feature interactions permit opposing attribution signs despite positive main-feature coefficients.
+- Predictive ambiguity can increase without corresponding increases in original-feature attribution sign disagreement.
+- On UCI Credit data, Interaction models exhibit 21.61% attribution sign disagreement, compared with 15.04% for Linear models.
+
+These findings are specific to the tested classifier families, coefficient grids, and eligibility rules.
+
+## Paper and reproduction
+
+- [Research paper](paper/main.pdf)
+- [LaTeX source](paper/main.tex)
+- [Reproduction guide](paper/README.md)
